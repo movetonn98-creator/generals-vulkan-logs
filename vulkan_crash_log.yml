@@ -1,0 +1,420 @@
+--------- beginning of events
+11-30 00:35:47.026 22321 22321 I wm_on_create_called: [134610166,com.termux.app.TermuxActivity,performCreate]
+11-30 00:35:47.029 22321 22321 I wm_on_start_called: [134610166,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:35:47.040 22321 22321 I wm_on_resume_called: [134610166,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:35:47.057 22321 22321 I wm_on_top_resumed_gained_called: [134610166,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:35:56.331 22321 22321 I wm_on_top_resumed_lost_called: [134610166,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:35:56.355 22321 22321 I wm_on_paused_called: [134610166,com.termux.app.TermuxActivity,performPause]
+11-30 00:35:56.453 22321 22321 I wm_on_stop_called: [134610166,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:35:58.712 22321 22321 I wm_on_restart_called: [134610166,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 00:35:58.715 22321 22321 I wm_on_start_called: [134610166,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:35:58.721 22321 22321 I wm_on_resume_called: [134610166,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:35:58.721 22321 22321 I wm_on_top_resumed_gained_called: [134610166,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 00:36:04.747 22321 22321 I wm_on_top_resumed_lost_called: [134610166,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:36:04.764 22321 22321 I wm_on_paused_called: [134610166,com.termux.app.TermuxActivity,performPause]
+11-30 00:36:04.860 22321 22321 I wm_on_stop_called: [134610166,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:36:12.173 22321 22321 I wm_on_restart_called: [134610166,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 00:36:12.174 22321 22321 I wm_on_start_called: [134610166,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:36:12.180 22321 22321 I wm_on_resume_called: [134610166,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:36:12.180 22321 22321 I wm_on_top_resumed_gained_called: [134610166,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 00:36:16.620 22321 22321 I wm_on_top_resumed_lost_called: [134610166,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:36:16.638 22321 22321 I wm_on_paused_called: [134610166,com.termux.app.TermuxActivity,performPause]
+11-30 00:36:16.738 22321 22321 I wm_on_stop_called: [134610166,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:36:33.643 22321 22321 I wm_on_restart_called: [134610166,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 00:36:33.645 22321 22321 I wm_on_start_called: [134610166,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:36:33.662 22321 22321 I wm_on_resume_called: [134610166,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:36:33.662 22321 22321 I wm_on_top_resumed_gained_called: [134610166,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 00:36:38.687 22321 22321 I wm_on_top_resumed_lost_called: [134610166,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:36:38.705 22321 22321 I wm_on_paused_called: [134610166,com.termux.app.TermuxActivity,performPause]
+11-30 00:36:38.798 22321 22321 I wm_on_stop_called: [134610166,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:36:52.110 22321 22321 I wm_on_destroy_called: [134610166,com.termux.app.TermuxActivity,performDestroy]
+11-30 00:41:00.879 22321 22321 I wm_on_create_called: [190209528,com.termux.app.TermuxActivity,performCreate]
+11-30 00:41:00.881 22321 22321 I wm_on_start_called: [190209528,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:41:00.886 22321 22321 I wm_on_resume_called: [190209528,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:41:00.893 22321 22321 I wm_on_top_resumed_gained_called: [190209528,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:41:09.091 22321 22321 I wm_on_top_resumed_lost_called: [190209528,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:41:09.126 22321 22321 I wm_on_paused_called: [190209528,com.termux.app.TermuxActivity,performPause]
+11-30 00:41:09.215 22321 22321 I wm_on_stop_called: [190209528,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:41:23.350 22321 22321 I wm_on_restart_called: [190209528,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 00:41:23.353 22321 22321 I wm_on_start_called: [190209528,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:41:23.357 22321 22321 I wm_on_resume_called: [190209528,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:41:23.357 22321 22321 I wm_on_top_resumed_gained_called: [190209528,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 00:41:28.292 22321 22321 I wm_on_top_resumed_lost_called: [190209528,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:41:28.306 22321 22321 I wm_on_paused_called: [190209528,com.termux.app.TermuxActivity,performPause]
+11-30 00:41:28.387 22321 22321 I wm_on_stop_called: [190209528,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:41:39.801 22321 22321 I wm_on_restart_called: [190209528,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 00:41:39.802 22321 22321 I wm_on_start_called: [190209528,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:41:39.814 22321 22321 I wm_on_resume_called: [190209528,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:41:39.814 22321 22321 I wm_on_top_resumed_gained_called: [190209528,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 00:41:44.339 22321 22321 I wm_on_top_resumed_lost_called: [190209528,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:41:44.357 22321 22321 I wm_on_paused_called: [190209528,com.termux.app.TermuxActivity,performPause]
+11-30 00:41:44.548 22321 22321 I wm_on_resume_called: [190209528,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:41:44.548 22321 22321 I wm_on_top_resumed_gained_called: [190209528,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 00:41:46.434 22321 22321 I wm_on_top_resumed_lost_called: [190209528,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:41:46.449 22321 22321 I wm_on_paused_called: [190209528,com.termux.app.TermuxActivity,performPause]
+11-30 00:41:46.636 22321 22321 I wm_on_resume_called: [190209528,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:41:46.636 22321 22321 I wm_on_top_resumed_gained_called: [190209528,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 00:41:47.841 22321 22321 I wm_on_top_resumed_lost_called: [190209528,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:41:47.861 22321 22321 I wm_on_paused_called: [190209528,com.termux.app.TermuxActivity,performPause]
+11-30 00:41:47.888 22321 22321 I wm_on_stop_called: [190209528,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:41:57.539 22321 22321 I wm_on_restart_called: [190209528,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 00:41:57.540 22321 22321 I wm_on_start_called: [190209528,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:41:57.544 22321 22321 I wm_on_resume_called: [190209528,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:41:57.544 22321 22321 I wm_on_top_resumed_gained_called: [190209528,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 00:42:03.839 22321 22321 I wm_on_top_resumed_lost_called: [190209528,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:42:03.869 22321 22321 I wm_on_paused_called: [190209528,com.termux.app.TermuxActivity,performPause]
+11-30 00:42:03.895 22321 22321 I wm_on_stop_called: [190209528,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:42:05.230 22321 22321 I wm_on_destroy_called: [190209528,com.termux.app.TermuxActivity,performDestroy]
+11-30 00:54:46.933 22321 22321 I wm_on_create_called: [248792202,com.termux.app.TermuxActivity,performCreate]
+11-30 00:54:46.934 22321 22321 I wm_on_start_called: [248792202,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:54:46.942 22321 22321 I wm_on_resume_called: [248792202,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:54:46.951 22321 22321 I wm_on_top_resumed_gained_called: [248792202,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:54:53.715 22321 22321 I wm_on_top_resumed_lost_called: [248792202,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:54:53.733 22321 22321 I wm_on_paused_called: [248792202,com.termux.app.TermuxActivity,performPause]
+11-30 00:54:53.842 22321 22321 I wm_on_stop_called: [248792202,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:55:12.555 22321 22321 I wm_on_restart_called: [248792202,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 00:55:12.557 22321 22321 I wm_on_start_called: [248792202,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:55:12.559 22321 22321 I wm_on_resume_called: [248792202,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:55:12.560 22321 22321 I wm_on_top_resumed_gained_called: [248792202,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 00:55:13.964 22321 22321 I wm_on_top_resumed_lost_called: [248792202,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:55:13.985 22321 22321 I wm_on_paused_called: [248792202,com.termux.app.TermuxActivity,performPause]
+11-30 00:55:14.090 22321 22321 I wm_on_stop_called: [248792202,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:55:19.659 22321 22321 I wm_on_restart_called: [248792202,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 00:55:19.664 22321 22321 I wm_on_start_called: [248792202,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:55:19.671 22321 22321 I wm_on_resume_called: [248792202,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:55:19.672 22321 22321 I wm_on_top_resumed_gained_called: [248792202,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 00:55:21.348 22321 22321 I wm_on_top_resumed_lost_called: [248792202,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:55:21.369 22321 22321 I wm_on_paused_called: [248792202,com.termux.app.TermuxActivity,performPause]
+11-30 00:55:21.488 22321 22321 I wm_on_stop_called: [248792202,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:55:32.081 22321 22321 I wm_on_restart_called: [248792202,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 00:55:32.082 22321 22321 I wm_on_start_called: [248792202,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:55:32.090 22321 22321 I wm_on_resume_called: [248792202,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:55:32.090 22321 22321 I wm_on_top_resumed_gained_called: [248792202,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 00:55:33.988 22321 22321 I wm_on_top_resumed_lost_called: [248792202,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:55:34.011 22321 22321 I wm_on_paused_called: [248792202,com.termux.app.TermuxActivity,performPause]
+11-30 00:55:34.100 22321 22321 I wm_on_stop_called: [248792202,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:55:43.985 22321 22321 I wm_on_restart_called: [248792202,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 00:55:43.986 22321 22321 I wm_on_start_called: [248792202,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:55:43.990 22321 22321 I wm_on_resume_called: [248792202,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:55:43.990 22321 22321 I wm_on_top_resumed_gained_called: [248792202,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 00:55:48.918 22321 22321 I wm_on_top_resumed_lost_called: [248792202,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:55:48.940 22321 22321 I wm_on_paused_called: [248792202,com.termux.app.TermuxActivity,performPause]
+11-30 00:55:49.050 22321 22321 I wm_on_stop_called: [248792202,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:55:51.105 22321 22321 I wm_on_restart_called: [248792202,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 00:55:51.105 22321 22321 I wm_on_start_called: [248792202,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:55:51.108 22321 22321 I wm_on_resume_called: [248792202,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:55:51.108 22321 22321 I wm_on_top_resumed_gained_called: [248792202,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 00:55:56.142 22321 22321 I wm_on_top_resumed_lost_called: [248792202,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:55:56.165 22321 22321 I wm_on_paused_called: [248792202,com.termux.app.TermuxActivity,performPause]
+11-30 00:55:56.262 22321 22321 I wm_on_stop_called: [248792202,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:56:01.601 22321 22321 I wm_on_restart_called: [248792202,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 00:56:01.602 22321 22321 I wm_on_start_called: [248792202,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:56:01.607 22321 22321 I wm_on_resume_called: [248792202,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:56:01.607 22321 22321 I wm_on_top_resumed_gained_called: [248792202,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 00:56:07.343 22321 22321 I wm_on_top_resumed_lost_called: [248792202,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:56:07.354 22321 22321 I wm_on_paused_called: [248792202,com.termux.app.TermuxActivity,performPause]
+11-30 00:56:07.448 22321 22321 I wm_on_stop_called: [248792202,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:56:11.726 22321 22321 I wm_on_destroy_called: [248792202,com.termux.app.TermuxActivity,performDestroy]
+11-30 00:56:13.528 22321 22321 I wm_on_create_called: [230134031,com.termux.app.TermuxActivity,performCreate]
+11-30 00:56:13.529 22321 22321 I wm_on_start_called: [230134031,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 00:56:13.532 22321 22321 I wm_on_resume_called: [230134031,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 00:56:13.549 22321 22321 I wm_on_top_resumed_gained_called: [230134031,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:56:15.708 22321 22321 I wm_on_top_resumed_lost_called: [230134031,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 00:56:15.730 22321 22321 I wm_on_paused_called: [230134031,com.termux.app.TermuxActivity,performPause]
+11-30 00:56:15.754 22321 22321 I wm_on_stop_called: [230134031,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 00:56:16.153 22321 22321 I wm_on_destroy_called: [230134031,com.termux.app.TermuxActivity,performDestroy]
+11-30 01:07:42.792 28966 28966 I wm_on_create_called: [111162423,com.termux.app.TermuxActivity,performCreate]
+11-30 01:07:42.795 28966 28966 I wm_on_start_called: [111162423,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 01:07:42.805 28966 28966 I wm_on_resume_called: [111162423,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 01:07:42.834 28966 28966 I wm_on_top_resumed_gained_called: [111162423,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 01:07:49.921 28966 28966 I wm_on_top_resumed_lost_called: [111162423,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 01:07:49.958 28966 28966 I wm_on_paused_called: [111162423,com.termux.app.TermuxActivity,performPause]
+11-30 01:07:49.989 28966 28966 I wm_on_stop_called: [111162423,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 01:08:05.460 28966 28966 I wm_on_restart_called: [111162423,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 01:08:05.461 28966 28966 I wm_on_start_called: [111162423,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 01:08:05.465 28966 28966 I wm_on_resume_called: [111162423,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 01:08:05.465 28966 28966 I wm_on_top_resumed_gained_called: [111162423,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 01:08:14.810 28966 28966 I wm_on_top_resumed_lost_called: [111162423,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 01:08:14.843 28966 28966 I wm_on_paused_called: [111162423,com.termux.app.TermuxActivity,performPause]
+11-30 01:08:14.896 28966 28966 I wm_on_stop_called: [111162423,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 01:08:33.272 28966 28966 I wm_on_restart_called: [111162423,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 01:08:33.273 28966 28966 I wm_on_start_called: [111162423,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 01:08:33.287 28966 28966 I wm_on_resume_called: [111162423,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 01:08:33.287 28966 28966 I wm_on_top_resumed_gained_called: [111162423,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 01:08:41.211 28966 28966 I wm_on_top_resumed_lost_called: [111162423,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 01:08:41.232 28966 28966 I wm_on_paused_called: [111162423,com.termux.app.TermuxActivity,performPause]
+11-30 01:08:41.348 28966 28966 I wm_on_stop_called: [111162423,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 01:08:45.744 28966 28966 I wm_on_restart_called: [111162423,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 01:08:45.751 28966 28966 I wm_on_start_called: [111162423,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 01:08:45.757 28966 28966 I wm_on_resume_called: [111162423,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 01:08:45.757 28966 28966 I wm_on_top_resumed_gained_called: [111162423,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 01:08:46.759 28966 28966 I wm_on_top_resumed_lost_called: [111162423,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 01:08:46.786 28966 28966 I wm_on_paused_called: [111162423,com.termux.app.TermuxActivity,performPause]
+11-30 01:08:46.883 28966 28966 I wm_on_stop_called: [111162423,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 01:09:11.942 28966 28966 I wm_on_restart_called: [111162423,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 01:09:11.948 28966 28966 I wm_on_start_called: [111162423,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 01:09:11.952 28966 28966 I wm_on_resume_called: [111162423,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 01:09:11.952 28966 28966 I wm_on_top_resumed_gained_called: [111162423,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 01:09:15.833 28966 28966 I wm_on_top_resumed_lost_called: [111162423,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 01:09:15.863 28966 28966 I wm_on_paused_called: [111162423,com.termux.app.TermuxActivity,performPause]
+11-30 01:09:15.947 28966 28966 I wm_on_stop_called: [111162423,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 01:09:18.247 28966 28966 I wm_on_restart_called: [111162423,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 01:09:18.248 28966 28966 I wm_on_start_called: [111162423,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 01:09:18.251 28966 28966 I wm_on_resume_called: [111162423,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 01:09:18.251 28966 28966 I wm_on_top_resumed_gained_called: [111162423,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 01:09:19.209 28966 28966 I wm_on_top_resumed_lost_called: [111162423,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 01:09:19.221 28966 28966 I wm_on_paused_called: [111162423,com.termux.app.TermuxActivity,performPause]
+11-30 01:09:19.294 28966 28966 I wm_on_stop_called: [111162423,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 01:09:35.490 28966 28966 I wm_on_restart_called: [111162423,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 01:09:35.491 28966 28966 I wm_on_start_called: [111162423,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 01:09:35.498 28966 28966 I wm_on_resume_called: [111162423,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 01:09:35.498 28966 28966 I wm_on_top_resumed_gained_called: [111162423,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 01:09:43.358 28966 28966 I wm_on_top_resumed_lost_called: [111162423,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 01:09:43.392 28966 28966 I wm_on_paused_called: [111162423,com.termux.app.TermuxActivity,performPause]
+11-30 01:09:43.440 28966 28966 I wm_on_stop_called: [111162423,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 01:09:57.690 28966 28966 I wm_on_restart_called: [111162423,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 01:09:57.691 28966 28966 I wm_on_start_called: [111162423,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 01:09:57.693 28966 28966 I wm_on_resume_called: [111162423,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 01:09:57.693 28966 28966 I wm_on_top_resumed_gained_called: [111162423,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 01:10:02.642 28966 28966 I wm_on_top_resumed_lost_called: [111162423,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 01:10:02.671 28966 28966 I wm_on_paused_called: [111162423,com.termux.app.TermuxActivity,performPause]
+11-30 01:10:02.764 28966 28966 I wm_on_stop_called: [111162423,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 01:10:06.499 28966 28966 I wm_on_restart_called: [111162423,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 01:10:06.500 28966 28966 I wm_on_start_called: [111162423,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 01:10:06.509 28966 28966 I wm_on_resume_called: [111162423,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 01:10:06.509 28966 28966 I wm_on_top_resumed_gained_called: [111162423,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 01:10:12.647 28966 28966 I wm_on_top_resumed_lost_called: [111162423,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 01:10:12.666 28966 28966 I wm_on_paused_called: [111162423,com.termux.app.TermuxActivity,performPause]
+11-30 01:10:12.747 28966 28966 I wm_on_stop_called: [111162423,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 01:10:37.891 28966 28966 I wm_on_restart_called: [111162423,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 01:10:37.892 28966 28966 I wm_on_start_called: [111162423,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 01:10:37.901 28966 28966 I wm_on_resume_called: [111162423,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 01:10:37.901 28966 28966 I wm_on_top_resumed_gained_called: [111162423,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 01:10:47.713 28966 28966 I wm_on_top_resumed_lost_called: [111162423,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 01:10:47.730 28966 28966 I wm_on_paused_called: [111162423,com.termux.app.TermuxActivity,performPause]
+11-30 01:10:47.832 28966 28966 I wm_on_stop_called: [111162423,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 01:11:07.214 28966 28966 I wm_on_restart_called: [111162423,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 01:11:07.216 28966 28966 I wm_on_start_called: [111162423,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 01:11:07.220 28966 28966 I wm_on_resume_called: [111162423,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 01:11:07.220 28966 28966 I wm_on_top_resumed_gained_called: [111162423,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 01:11:11.033 28966 28966 I wm_on_top_resumed_lost_called: [111162423,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 01:11:11.074 28966 28966 I wm_on_paused_called: [111162423,com.termux.app.TermuxActivity,performPause]
+--------- beginning of main
+11-30 01:11:11.102 28966 28966 V SoundPool: getUserData()
+11-30 01:11:11.102 28966 28966 V SoundPool: setCallback(0x0, 0x0)
+11-30 01:11:11.102 28966 28966 V SoundPool: ~SoundPool()
+11-30 01:11:11.102 28966 28966 V SoundPool::Sound: ~Sound(soundID=1, fd=-1)
+11-30 01:11:11.103 28966 28966 I wm_on_stop_called: [111162423,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 01:11:12.265 28966 29004 D BufferPoolAccessor2.0: bufferpool2 0x7a3a4c3068 : 0(0 size) total buffers - 0(0 size) used buffers - 3/7 (recycle/alloc) - 4/24 (fetch/transfer)
+11-30 01:11:12.265 28966 29004 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+11-30 01:11:13.265 28966 29004 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+11-30 01:11:14.456 28966 28966 I wm_on_restart_called: [111162423,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 01:11:14.456 28966 28966 I wm_on_start_called: [111162423,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 01:11:14.457 28966 28966 V SoundPool: SoundPool(maxStreams=1, attr={ content_type=4, usage=13, flags=0x800, tags= })
+11-30 01:11:14.457 28966 28966 V SoundPool: setCallback(0x7937259c0c, 0x17b2)
+11-30 01:11:14.461 28966 28966 V SoundPool: load(fd=6, offset=113948524, length=5090, priority=1)
+11-30 01:11:14.461 28966 28966 V SoundPool::Sound: Sound(soundID=1, fd=6, offset=113948524, length=5090)
+11-30 01:11:14.462 28966 28966 I wm_on_resume_called: [111162423,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 01:11:14.462 28966 28966 I wm_on_top_resumed_gained_called: [111162423,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 01:11:14.462 28966 30552 V SoundPool::Sound: doLoad()
+11-30 01:11:14.463 28966 30552 V SoundPool::Sound: doLoad: start decode
+11-30 01:11:14.463 28966 30552 V SoundPool::Sound: decode(fd=82, offset=113948524, length=5090, ...)
+11-30 01:11:14.475 28966 30552 D MediaCodec: CreateByType mime=audio/vorbis
+11-30 01:11:14.475 28966 30552 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+11-30 01:11:14.475 28966 30552 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+11-30 01:11:14.475 28966 30552 D MediaCodec: Mediacodec create pid=28966
+11-30 01:11:14.475 28966 30552 D MediaCodec: init()++ name=c2.android.vorbis.decoder,nameIsType=1
+11-30 01:11:14.480 28966 30554 D MediaCodec: kWhatInit received
+11-30 01:11:14.485 28966 30554 D CCodec  : allocate(c2.android.vorbis.decoder)
+11-30 01:11:14.493 28966 30554 I CCodec  : Created component [c2.android.vorbis.decoder]
+11-30 01:11:14.493 28966 30554 D CCodecConfig: read media type: audio/vorbis
+11-30 01:11:14.495 28966 30554 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+11-30 01:11:14.495 28966 30554 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+11-30 01:11:14.495 28966 30554 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+11-30 01:11:14.496 28966 30554 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+11-30 01:11:14.496 28966 30554 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+11-30 01:11:14.496 28966 30554 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+11-30 01:11:14.496 28966 30554 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+11-30 01:11:14.496 28966 30554 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+11-30 01:11:14.496 28966 30554 D CCodecConfig: c2 config diff is Dict {
+11-30 01:11:14.496 28966 30554 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+11-30 01:11:14.496 28966 30554 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+11-30 01:11:14.496 28966 30554 D CCodecConfig:   c2::u32 input.delay.value = 0
+11-30 01:11:14.496 28966 30554 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+11-30 01:11:14.496 28966 30554 D CCodecConfig:   string output.media-type.value = "audio/raw"
+11-30 01:11:14.496 28966 30554 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+11-30 01:11:14.496 28966 30554 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+11-30 01:11:14.496 28966 30554 D CCodecConfig: }
+11-30 01:11:14.497 28966 30554 D MediaCodec: onComponentAllocated() componentName=c2.android.vorbis.decoder
+11-30 01:11:14.497 28966 30554 D MediaCodec: kWhatComponentAllocated received
+11-30 01:11:14.497 28966 30552 D MediaCodec: init()--
+11-30 01:11:14.497 28966 30554 D MediaCodec: kWhatConfigure received
+11-30 01:11:14.497 28966 30554 D MediaCodec: flushMediametrics
+11-30 01:11:14.497 28966 30554 D MediaCodec: ~MediaCodec()
+11-30 01:11:14.497 28966 30554 I CCodec  : [c2.android.vorbis.decoder] configure
+11-30 01:11:14.497 28966 30554 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+11-30 01:11:14.497 28966 30554 D CCodecConfig: no c2 equivalents for durationUs
+11-30 01:11:14.497 28966 30554 D CCodecConfig: no c2 equivalents for track-id
+11-30 01:11:14.497 28966 30554 D CCodecConfig: no c2 equivalents for csd-1
+11-30 01:11:14.497 28966 30554 D CCodecConfig: no c2 equivalents for channel-mask
+11-30 01:11:14.497 28966 30554 D CCodecConfig: no c2 equivalents for real-sample-rate
+11-30 01:11:14.497 28966 30554 D CCodecConfig: no c2 equivalents for real-sample-bits
+11-30 01:11:14.497 28966 30554 D CCodecConfig: no c2 equivalents for flags
+11-30 01:11:14.497 28966 30554 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 96000
+11-30 01:11:14.497 28966 30554 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+11-30 01:11:14.498 28966 30554 W Codec2Client: query -- param skipped: index = 1107298332.
+11-30 01:11:14.498 28966 30554 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+11-30 01:11:14.498 28966 30554 D CCodec  :   int32_t bitrate = 96000
+11-30 01:11:14.498 28966 30554 D CCodec  :   int32_t channel-count = 1
+11-30 01:11:14.498 28966 30554 D CCodec  :   int32_t max-input-size = 32768
+11-30 01:11:14.498 28966 30554 D CCodec  :   string mime = "audio/vorbis"
+11-30 01:11:14.498 28966 30554 D CCodec  :   int32_t sample-rate = 44100
+11-30 01:11:14.498 28966 30554 D CCodec  : }
+11-30 01:11:14.498 28966 30554 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+11-30 01:11:14.498 28966 30554 D CCodec  :   int32_t channel-count = 1
+11-30 01:11:14.498 28966 30554 D CCodec  :   string mime = "audio/raw"
+11-30 01:11:14.498 28966 30554 D CCodec  :   int32_t sample-rate = 44100
+11-30 01:11:14.498 28966 30554 D CCodec  :   int32_t channel-mask = 1
+11-30 01:11:14.498 28966 30554 D CCodec  :   int32_t android._config-pcm-encoding = 2
+11-30 01:11:14.498 28966 30554 D CCodec  : }
+11-30 01:11:14.498 28966 30554 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+11-30 01:11:14.498 28966 30554 D MediaCodec: onComponentConfigured()
+11-30 01:11:14.498 28966 30554 D MediaCodec: kWhatComponentConfigured received
+11-30 01:11:14.498 28966 30552 D MediaCodec: start()
+11-30 01:11:14.498 28966 30554 D MediaCodec: kWhatStart received
+11-30 01:11:14.500 28966 30554 W Codec2Client: query -- param skipped: index = 1342179345.
+11-30 01:11:14.500 28966 30554 W Codec2Client: query -- param skipped: index = 2415921170.
+11-30 01:11:14.501 28966 30554 D CCodecBufferChannel: [c2.android.vorbis.decoder#933] Created input block pool with allocatorID 16 => poolID 28 - OK (0)
+11-30 01:11:14.503 28966 29005 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7a3a4c3068 cached: 0/0M, 0/0% in use; allocs: 7, 43% recycled; transfers: 24, 83% unfetched
+11-30 01:11:14.503 28966 30554 I CCodecBufferChannel: [c2.android.vorbis.decoder#933] Created output block pool with allocatorID 16 => poolID 8006 - OK
+11-30 01:11:14.504 28966 30554 D CCodecBufferChannel: [c2.android.vorbis.decoder#933] Configured output block pool ids 8006 => OK
+11-30 01:11:14.504 28966 30554 D CCodecBufferChannel: [c2.android.vorbis.decoder#933] start: updating output delay 0
+11-30 01:11:14.537 28966 30552 D MediaCodec: stop()
+11-30 01:11:14.537 28966 30554 D MediaCodec: kWhatStop or kWhatRelease received targetState=2 and mState=6
+11-30 01:11:14.537 28966 30554 D CCodecBufferChannel: [c2.android.vorbis.decoder#933] MediaCodec discarded an unknown buffer
+11-30 01:11:14.537 28966 30554 D CCodecBufferChannel: [c2.android.vorbis.decoder#933] MediaCodec discarded an unknown buffer
+11-30 01:11:14.538 28966 30554 D MediaCodec: kWhatStopCompleted received
+11-30 01:11:14.538 28966 30552 D MediaCodec: release()
+11-30 01:11:14.538 28966 30554 D MediaCodec: kWhatStop or kWhatRelease received targetState=0 and mState=2
+11-30 01:11:14.547 28966 30558 D MediaCodec: onReleaseCompleted()
+11-30 01:11:14.547 28966 30554 D MediaCodec: kWhatReleaseCompleted received
+11-30 01:11:14.549 28966 28966 D InsetsController: show(ime(), fromIme=true)
+11-30 01:11:14.549 28966 30552 D MediaCodec: flushMediametrics
+11-30 01:11:14.549 28966 30552 D MediaCodec: ~MediaCodec()
+11-30 01:11:14.549 28966 30552 V SoundPool::Sound: doLoad: close(82)
+11-30 01:11:14.549 28966 30552 V SoundPool::Sound: doLoad: pointer = 0x7940d2a000, sizeInBytes = 10306, sampleRate = 44100, channelCount = 1
+11-30 01:11:14.556 28966 30558 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+11-30 01:11:14.762 28966 28966 D InputMethodManager: showSoftInput() view=com.termux.view.TerminalView{f3ba95 VFED.V.L. .F...... 0,0-1066,1127 #7f080191 app:id/terminal_view aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+11-30 01:11:14.764 28966 28966 D InsetsController: show(ime(), fromIme=true)
+11-30 01:11:17.265 28966 28966 I wm_on_top_resumed_lost_called: [111162423,com.termux.app.TermuxActivity,topStateChangedWhenResumed]
+11-30 01:11:17.297 28966 28966 I wm_on_paused_called: [111162423,com.termux.app.TermuxActivity,performPause]
+11-30 01:11:17.321 28966 28966 V SoundPool: getUserData()
+11-30 01:11:17.321 28966 28966 V SoundPool: setCallback(0x0, 0x0)
+11-30 01:11:17.321 28966 28966 V SoundPool: ~SoundPool()
+11-30 01:11:17.321 28966 28966 V SoundPool::Sound: ~Sound(soundID=1, fd=-1)
+11-30 01:11:17.322 28966 28966 I wm_on_stop_called: [111162423,com.termux.app.TermuxActivity,STOP_ACTIVITY_ITEM]
+11-30 01:11:19.502 28966 29004 D BufferPoolAccessor2.0: bufferpool2 0x7a3a4c7128 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/24 (fetch/transfer)
+11-30 01:11:19.503 28966 29004 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+11-30 01:11:20.503 28966 29004 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+11-30 01:11:27.256 28966 28966 I wm_on_restart_called: [111162423,com.termux.app.TermuxActivity,performRestartActivity]
+11-30 01:11:27.258 28966 28966 I wm_on_start_called: [111162423,com.termux.app.TermuxActivity,handleStartActivity]
+11-30 01:11:27.259 28966 28966 V SoundPool: SoundPool(maxStreams=1, attr={ content_type=4, usage=13, flags=0x800, tags= })
+11-30 01:11:27.259 28966 28966 V SoundPool: setCallback(0x7937259c0c, 0x17a2)
+11-30 01:11:27.260 28966 28966 V SoundPool: load(fd=6, offset=113948524, length=5090, priority=1)
+11-30 01:11:27.260 28966 28966 V SoundPool::Sound: Sound(soundID=1, fd=6, offset=113948524, length=5090)
+11-30 01:11:27.261 28966 28966 I wm_on_resume_called: [111162423,com.termux.app.TermuxActivity,RESUME_ACTIVITY]
+11-30 01:11:27.261 28966 28966 I wm_on_top_resumed_gained_called: [111162423,com.termux.app.TermuxActivity,topWhenResuming]
+11-30 01:11:27.273 28966 30788 V SoundPool::Sound: doLoad()
+11-30 01:11:27.281 28966 30788 V SoundPool::Sound: doLoad: start decode
+11-30 01:11:27.281 28966 30788 V SoundPool::Sound: decode(fd=82, offset=113948524, length=5090, ...)
+11-30 01:11:27.287 28966 30788 D MediaCodec: CreateByType mime=audio/vorbis
+11-30 01:11:27.290 28966 30788 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+11-30 01:11:27.290 28966 30788 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+11-30 01:11:27.290 28966 30788 D MediaCodec: Mediacodec create pid=28966
+11-30 01:11:27.290 28966 30788 D MediaCodec: init()++ name=c2.android.vorbis.decoder,nameIsType=1
+11-30 01:11:27.291 28966 30793 D MediaCodec: kWhatInit received
+11-30 01:11:27.291 28966 30793 D CCodec  : allocate(c2.android.vorbis.decoder)
+11-30 01:11:27.293 28966 30793 I CCodec  : Created component [c2.android.vorbis.decoder]
+11-30 01:11:27.294 28966 30793 D CCodecConfig: read media type: audio/vorbis
+11-30 01:11:27.309 28966 30793 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+11-30 01:11:27.310 28966 30793 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+11-30 01:11:27.319 28966 30793 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+11-30 01:11:27.319 28966 30793 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+11-30 01:11:27.319 28966 30793 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+11-30 01:11:27.320 28966 30793 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+11-30 01:11:27.320 28966 30793 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+11-30 01:11:27.321 28966 30793 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+11-30 01:11:27.321 28966 30793 D CCodecConfig: c2 config diff is Dict {
+11-30 01:11:27.321 28966 30793 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+11-30 01:11:27.321 28966 30793 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+11-30 01:11:27.321 28966 30793 D CCodecConfig:   c2::u32 input.delay.value = 0
+11-30 01:11:27.321 28966 30793 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+11-30 01:11:27.321 28966 30793 D CCodecConfig:   string output.media-type.value = "audio/raw"
+11-30 01:11:27.321 28966 30793 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+11-30 01:11:27.321 28966 30793 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+11-30 01:11:27.321 28966 30793 D CCodecConfig: }
+11-30 01:11:27.321 28966 30793 D MediaCodec: onComponentAllocated() componentName=c2.android.vorbis.decoder
+11-30 01:11:27.321 28966 30793 D MediaCodec: kWhatComponentAllocated received
+11-30 01:11:27.322 28966 30788 D MediaCodec: init()--
+11-30 01:11:27.323 28966 30793 D MediaCodec: kWhatConfigure received
+11-30 01:11:27.323 28966 30793 D MediaCodec: flushMediametrics
+11-30 01:11:27.323 28966 30793 D MediaCodec: ~MediaCodec()
+11-30 01:11:27.323 28966 30793 I CCodec  : [c2.android.vorbis.decoder] configure
+11-30 01:11:27.323 28966 30793 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+11-30 01:11:27.323 28966 30793 D CCodecConfig: no c2 equivalents for durationUs
+11-30 01:11:27.323 28966 30793 D CCodecConfig: no c2 equivalents for track-id
+11-30 01:11:27.323 28966 30793 D CCodecConfig: no c2 equivalents for csd-1
+11-30 01:11:27.323 28966 30793 D CCodecConfig: no c2 equivalents for channel-mask
+11-30 01:11:27.323 28966 30793 D CCodecConfig: no c2 equivalents for real-sample-rate
+11-30 01:11:27.323 28966 30793 D CCodecConfig: no c2 equivalents for real-sample-bits
+11-30 01:11:27.323 28966 30793 D CCodecConfig: no c2 equivalents for flags
+11-30 01:11:27.323 28966 30793 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 96000
+11-30 01:11:27.323 28966 30793 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+11-30 01:11:27.324 28966 30793 W Codec2Client: query -- param skipped: index = 1107298332.
+11-30 01:11:27.324 28966 30793 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+11-30 01:11:27.324 28966 30793 D CCodec  :   int32_t bitrate = 96000
+11-30 01:11:27.324 28966 30793 D CCodec  :   int32_t channel-count = 1
+11-30 01:11:27.324 28966 30793 D CCodec  :   int32_t max-input-size = 32768
+11-30 01:11:27.324 28966 30793 D CCodec  :   string mime = "audio/vorbis"
+11-30 01:11:27.324 28966 30793 D CCodec  :   int32_t sample-rate = 44100
+11-30 01:11:27.324 28966 30793 D CCodec  : }
+11-30 01:11:27.324 28966 30793 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+11-30 01:11:27.324 28966 30793 D CCodec  :   int32_t channel-count = 1
+11-30 01:11:27.324 28966 30793 D CCodec  :   string mime = "audio/raw"
+11-30 01:11:27.324 28966 30793 D CCodec  :   int32_t sample-rate = 44100
+11-30 01:11:27.324 28966 30793 D CCodec  :   int32_t channel-mask = 1
+11-30 01:11:27.324 28966 30793 D CCodec  :   int32_t android._config-pcm-encoding = 2
+11-30 01:11:27.324 28966 30793 D CCodec  : }
+11-30 01:11:27.324 28966 30793 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+11-30 01:11:27.324 28966 30793 D MediaCodec: onComponentConfigured()
+11-30 01:11:27.324 28966 30793 D MediaCodec: kWhatComponentConfigured received
+11-30 01:11:27.324 28966 30788 D MediaCodec: start()
+11-30 01:11:27.324 28966 30793 D MediaCodec: kWhatStart received
+11-30 01:11:27.324 28966 30793 W Codec2Client: query -- param skipped: index = 1342179345.
+11-30 01:11:27.324 28966 30793 W Codec2Client: query -- param skipped: index = 2415921170.
+11-30 01:11:27.325 28966 30793 D CCodecBufferChannel: [c2.android.vorbis.decoder#685] Created input block pool with allocatorID 16 => poolID 29 - OK (0)
+11-30 01:11:27.326 28966 29005 D BufferPoolAccessor2.0: bufferpool2 0x7a3a4c7128 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/24 (fetch/transfer)
+11-30 01:11:27.326 28966 29005 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7a3a4c7128 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 24, 75% unfetched
+11-30 01:11:27.326 28966 30793 I CCodecBufferChannel: [c2.android.vorbis.decoder#685] Created output block pool with allocatorID 16 => poolID 8007 - OK
+11-30 01:11:27.326 28966 30793 D CCodecBufferChannel: [c2.android.vorbis.decoder#685] Configured output block pool ids 8007 => OK
+11-30 01:11:27.326 28966 30793 D CCodecBufferChannel: [c2.android.vorbis.decoder#685] start: updating output delay 0
+11-30 01:11:27.373 28966 30788 D MediaCodec: stop()
+11-30 01:11:27.373 28966 30793 D MediaCodec: kWhatStop or kWhatRelease received targetState=2 and mState=6
+11-30 01:11:27.373 28966 30793 D CCodecBufferChannel: [c2.android.vorbis.decoder#685] MediaCodec discarded an unknown buffer
+11-30 01:11:27.373 28966 30793 D CCodecBufferChannel: [c2.android.vorbis.decoder#685] MediaCodec discarded an unknown buffer
+11-30 01:11:27.373 28966 30793 D MediaCodec: kWhatStopCompleted received
+11-30 01:11:27.373 28966 30788 D MediaCodec: release()
+11-30 01:11:27.373 28966 30793 D MediaCodec: kWhatStop or kWhatRelease received targetState=0 and mState=2
+11-30 01:11:27.374 28966 30795 D MediaCodec: onReleaseCompleted()
+11-30 01:11:27.374 28966 30793 D MediaCodec: kWhatReleaseCompleted received
+11-30 01:11:27.375 28966 30788 D MediaCodec: flushMediametrics
+11-30 01:11:27.375 28966 30788 D MediaCodec: ~MediaCodec()
+11-30 01:11:27.375 28966 30788 V SoundPool::Sound: doLoad: close(82)
+11-30 01:11:27.375 28966 30788 V SoundPool::Sound: doLoad: pointer = 0x7940d6e000, sizeInBytes = 10306, sampleRate = 44100, channelCount = 1
+11-30 01:11:27.375 28966 30795 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+11-30 01:11:27.475 28966 28966 D InsetsController: show(ime(), fromIme=true)
+11-30 01:11:27.560 28966 28966 D InputMethodManager: showSoftInput() view=com.termux.view.TerminalView{f3ba95 VFED.V.L. .F...... 0,0-1066,1127 #7f080191 app:id/terminal_view aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+11-30 01:11:27.562 28966 28966 D InsetsController: show(ime(), fromIme=true)
+--------- beginning of system
+11-30 01:11:29.025 28966 28966 I ViewRootImpl: ViewRoot's Touch Event : ACTION_DOWN
+11-30 01:11:29.100 28966 28966 I ViewRootImpl: ViewRoot's Touch Event : ACTION_UP
