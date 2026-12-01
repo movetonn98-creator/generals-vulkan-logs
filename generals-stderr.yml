@@ -1,0 +1,20 @@
+INFO: Android working directory (Setup-selected): /storage/emulated/0/Download/Command and Conquer - Generals/Generals Zero Hour (GAME FOLDER)
+INFO: Android base Generals folder (Setup-selected): /storage/emulated/0/Download/Command and Conquer - Generals/Generals (BASE FOLDER)
+INFO: dxvk_verbose_log.txt found -- DXVK_LOG_LEVEL=info
+INFO: dxvk_hud.txt found -- DXVK HUD enabled (DXVK_HUD=fps,drawcalls,submissions,pipelines)
+INFO: Game TEXT language override: english
+=================================================
+ Command & Conquer Generals: Zero Hour (Android)
+ SDL3 + DXVK Turnip-only Build
+ CI build number: 18
+=================================================
+
+INFO: GX-BUILD-MARKER 20260801-multipass-terrain-fix m_multiPassTerrain=1
+[GlobalData] Android user data dir: env='/storage/emulated/0/Generals/Command and Conquer Generals Zero Hour Data' resolved='/storage/emulated/0/Generals/Command and Conquer Generals Zero Hour Data/' create_directories=OK (created=0, ec=0: Success)
+INFO: HUD safe insets (fraction of the window) left 0.0425 top 0.0250 right 0.0113 bottom 0.0250
+INFO: Initializing SDL3 video subsystem...
+[d3d8gles] Turnip-only profile: Vulkan forced; GLES/ANGLE disabled
+INFO: OpenAL: keeping default driver selection on non-Linux platform
+INFO: TryLoadCustomVulkanDriver probe: path='/data/data/com.generalsx.zerohour/files/custom_driver/vulkan.ad07xx.so' stat=0 (errno=0: ok) apiLevel=31
+FATAL: adrenotools_open_libvulkan('vulkan.ad07xx.so') failed; stock Qualcomm fallback is forbidden (dlerror: (none))
+FATAL: Turnip-only build refusing stock Vulkan driver
