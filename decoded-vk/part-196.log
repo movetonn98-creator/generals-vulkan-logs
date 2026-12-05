@@ -1,0 +1,2243 @@
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] handleTouchEvent: type=1794 finger=1 phase=1 px(752.46,574.97)
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f3f0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f5d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3b2e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3dfe0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40050
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f180 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3a6b0 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34cb0 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3eeb0 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f0f0 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] handleTouchEvent: type=1794 finger=1 phase=1 px(755.10,573.40)
+[GX-TRACE] handleTouchEvent: type=1794 finger=1 phase=1 px(757.60,571.73)
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40050
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3b2e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f5d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f3f0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fff0
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f0f0 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3eeb0 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34cb0 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3a6b0 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f180 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] handleTouchEvent: type=1794 finger=1 phase=1 px(762.53,563.97)
+[GX-TRACE] handleTouchEvent: PENDING->PANNING moved=23.09 at (762.53,563.97)
+[GX-TRACE] handleTouchEvent: type=1794 finger=1 phase=2 px(769.07,553.97)
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fff0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f3f0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f5d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3b2e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40050
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f180 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3a6b0 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34cb0 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3eeb0 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f0f0 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] handleTouchEvent: type=1794 finger=1 phase=2 px(776.52,540.18)
+[GX-TRACE] handleTouchEvent: type=1795 finger=1 phase=2 px(776.52,540.18)
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40050
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f5d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f3f0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fff0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fab0
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f0f0 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3eeb0 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34cb0 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3a6b0 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f180 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-LIFECYCLE] WINDOW_FOCUS_LOST at t=24230ms
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fab0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fc30
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fba0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f1b0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3ff60
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f180 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f0f0 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f030 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f4e0 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f12480 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3ff60
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fba0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fc30
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fab0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3ff90
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f12480 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f4e0 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f030 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f0f0 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f180 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb400007046517cd0 len=8
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb400007046517cd0 x=56.000000 y=16.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76effdf0
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=1
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644c960 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f024f0 dst=0xb400006f76f02760
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3ff90
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40050
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e430
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f402c0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fa80
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3f180 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3ff30 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f3fb10 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40620 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fa80
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40530
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f409e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f330
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f330
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f409e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40530
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fa80
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64193d0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f00690
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644bd00 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76efff70
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fa80
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40530
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f409e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f330
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64389b0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f01470
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6419320 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f0ea90
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6445f80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f22200
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f330
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f409e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40530
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fa80
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6442880 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f21a80
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd646cdb0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f21b10
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64765a0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76eff1f0
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64193d0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f00690
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644bd00 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76efff70
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fa80
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40530
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f409e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f330
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f409e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40530
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fa80
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64389b0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f01470
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6419320 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f0ea90
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6445f80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f22200
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6442880 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f21a80
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd646cdb0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f21b10
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40530
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f409e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40800
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64765a0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76eff1f0
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64193d0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f00690
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644bd00 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76efff70
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40800
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f409e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40530
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64389b0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f01470
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6419320 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f0ea90
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f409e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40800
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40440
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6445f80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f22200
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6442880 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f21a80
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd646cdb0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f21b10
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64765a0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76eff1f0
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64193d0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f00690
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40440
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40800
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f409e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644bd00 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76efff70
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-PERF] frames=31 avgFrameMs=33.04 radar=0.01ms audio=0.64ms client=10.01ms network=0.02ms logic=0.08ms step=0.00ms
+[GX-PERF-HITCH] hitches=0 worstFrameMs=46.2 (radar=0.0 audio=1.1 client=23.2 network=0.0 logic=0.2 step=0.0) speedCatchUpSteps=0
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-PERF-AUDIO] frames=31 ms/frame: base=0.03 requests=0.00 playing=0.58 (streams=0.56) fade+stop=0.00 worst=2.89 | requests=0 cache: hits=0 misses=0 (native wav 0) decode=0.0ms (open 0.0, max 0.0) evicted=0 dropped=0 used=2020KB/14336KB entries=6 | sources 2d=1 3d=0 streams=1
+[GX-PERF-SCENE] frames=31 ms/frame: visibility=0.01 frameUpdate=0.00 terrain=0.44 objects=0.02 queue=0.00 decals=0.00 meshes=0.00 occluded=0.14 trees=0.01 stencilShadows=0.01 staticSort=0.50 translucent=0.00 particles=0.02 sortFlush=0.01 total=1.17
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f409e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40800
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40440
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64389b0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f01470
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6419320 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f0ea90
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6445f80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f22200
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6442880 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f21a80
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40440
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40800
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f409e0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd646cdb0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f21b10
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64765a0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76eff1f0
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64193d0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f00690
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644bd00 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76efff70
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fa80
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40800
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40440
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64389b0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f01470
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40440
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40800
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3fa80
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6419320 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f0ea90
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6445f80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f22200
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6442880 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f21a80
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd646cdb0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f21b10
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64765a0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76eff1f0
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40800
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40440
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40050
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64193d0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f00690
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644bd00 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76efff70
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40050
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40440
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40800
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64389b0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f01470
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6419320 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f0ea90
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6445f80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f22200
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-PERF-DISPLAY] frames=31 preRTT=0.06ms waterShadowRTT=0.00ms mainScene=1.02ms uiWidgets=5.54ms present=1.00ms
+[GX-PERF-PRERTT] frames=31 views=0.06ms particles=0.00ms | particles alive=0 (field 0) systems=0
+[GX-PERF-CLIENT] frames=31 input=0.02ms windowMgr=0.00ms videoPlayer=0.00ms drawables=0.02ms terrainDisplay=0.01ms draw=7.73ms uiTail=0.10ms
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40800
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40440
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40050
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6442880 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f21a80
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd646cdb0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f21b10
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64765a0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76eff1f0
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64193d0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f00690
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644bd00 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76efff70
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40050
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40800
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40950
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f327c0 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] applyCameraPan: blocked, TheShell->isShellActive()==true
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40950
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f300
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40650
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64389b0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f01470
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6419320 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f2a7b0 dst=0xb400006f76f0ea90
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6445f80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f22200
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6442880 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f21a80
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd646cdb0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f21b10
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40650
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f300
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40950
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64765a0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76eff1f0
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64193d0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f00690
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644bd00 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76efff70
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6438e80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f2a7b0 dst=0xb400006f76efe320
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6448080 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f02430
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40950
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f300
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40650
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64467c0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f1b7b0 dst=0xb400006f76f06750
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644aa70 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f2a7b0 dst=0xb400006f76f05310
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6446500 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f40350 dst=0xb400006f76f06630
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64389b0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f34140 dst=0xb400006f76f01470
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6419320 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f0ea90
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-LIFECYCLE] WINDOW_MINIMIZED at t=25042ms
+[GX-LIFECYCLE] WILL_ENTER_BACKGROUND at t=25042ms
+[GX-LIFECYCLE] DID_ENTER_BACKGROUND at t=25042ms
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb40000704651bb50 len=46
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb40000704651bb50 x=510.000000 y=24.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f7630b8b0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f7630b6d0
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f7630bb80
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76306510
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=5
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6445f80 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f00d20 dst=0xb400006f76f22200
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd6442880 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f7630a830 dst=0xb400006f76f21a80
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd646cdb0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76306420 dst=0xb400006f76f21b10
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64765a0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f7630ab90 dst=0xb400006f76eff1f0
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd64193d0 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76303e40 dst=0xb400006f76f00690
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=0
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+[GX-TRACE] computeExtents: about to Get_Formatted_Text_Extents this=0xb400007046517cd0 len=8
+[GX-TRACE] computeExtents: Get_Formatted_Text_Extents returned this=0xb400007046517cd0 x=56.000000 y=16.000000
+[GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+[GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76effdf0
+[GX-TRACE] Render2DSentenceClass::Render: about to Build_Textures pending=1
+[GX-TRACE] Build_Textures: reusing recycled TextureClass=0xb400006fd644bd00 width=64
+[GX-TRACE] Build_Textures: about to _Copy_DX8_Rects src=0xb400006f76f024f0 dst=0xb400006f76efff70
+[GX-TRACE] Build_Textures: _Copy_DX8_Rects returned
+[GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+[GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+[GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
