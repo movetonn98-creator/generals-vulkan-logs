@@ -1,1 +1,1 @@
-Run the GZIP decoder workflow. Trigger retry.
+Decode the current Generals-stderr.log.gz again. Preserve the source archive.
