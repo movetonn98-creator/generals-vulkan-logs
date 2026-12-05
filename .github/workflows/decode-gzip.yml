@@ -95,6 +95,77 @@ jobs:
               print("\n".join(index_lines))
           PY
 
+      - name: Compare GLES and Vulkan logs
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import collections, hashlib, pathlib, re
+
+          specs = [
+              ("GLES", pathlib.Path("Generals-stderr.log.gz")),
+              ("Vulkan", pathlib.Path("Generals-stderr.vk.gz")),
+          ]
+          logs = {}
+          report = ["# GLES vs Vulkan log comparison", ""]
+          for name, path in specs:
+              raw = __import__("gzip").decompress(path.read_bytes())
+              text = raw.decode("utf-8", errors="replace")
+              lines = text.splitlines()
+              logs[name] = lines
+              report += [
+                  f"## {name}",
+                  f"- Archive: {path.name}",
+                  f"- Compressed bytes: {path.stat().st_size:,}",
+                  f"- Decompressed bytes: {len(raw):,}",
+                  f"- SHA-256: {hashlib.sha256(raw).hexdigest()}",
+                  f"- Lines: {len(lines):,}",
+                  ""
+              ]
+
+          gl, vk = logs["GLES"], logs["Vulkan"]
+          i = 0
+          while i < min(len(gl), len(vk)) and gl[i] == vk[i]:
+              i += 1
+          report += [
+              "## First exact line difference",
+              f"- First differing line: {i+1:,}",
+              f"- GLES line count: {len(gl):,}; Vulkan line count: {len(vk):,}",
+              "",
+              "### GLES context",
+              *[f"- {n}: {gl[n-1]}" for n in range(max(1,i-4), min(len(gl),i+6)+1)],
+              "",
+              "### Vulkan context",
+              *[f"- {n}: {vk[n-1]}" for n in range(max(1,i-4), min(len(vk),i+6)+1)],
+              ""
+          ]
+
+          patterns = {
+              "backend / renderer": r"backend|renderer|GLES|OpenGL ES|Vulkan window|Vulkan forced",
+              "Vulkan API / capabilities": r"Vulkan|VK_[A-Z0-9_]+|feature|extension|timelineSemaphore|synchronization2|dynamicRendering|maintenance4",
+              "DXVK / D3D": r"DXVK|dxvk|D3D8|D3D9|d3d8gles",
+              "device / driver": r"physical device|device name|Adreno|Turnip|driver version|driver",
+              "surface / swapchain / present": r"surface|swapchain|present|acquire|image.?view",
+              "shader / pipeline": r"shader|pipeline|SPIR-V|spir-v",
+              "errors / failures / crashes": r"ERROR|FATAL|failed|failure|SIGSEGV|segfault|crash|VK_ERROR",
+              "warnings": r"WARN|warning"
+          }
+          for label, pattern in patterns.items():
+              rx = re.compile(pattern, re.I)
+              report += [f"## {label}"]
+              for name, lines in (("GLES", gl), ("Vulkan", vk)):
+                  hits = [(n, line) for n, line in enumerate(lines,1) if rx.search(line)]
+                  report.append(f"### {name}: {len(hits):,} matching lines")
+                  selected = hits[:100]
+                  if len(hits) > 100:
+                      selected += [(-1, "... middle matches omitted ...")] + hits[-50:]
+                  report += [f"- {n if n > 0 else ''}: {line}" for n,line in selected]
+              report.append("")
+
+          pathlib.Path("comparison").mkdir(exist_ok=True)
+          pathlib.Path("comparison/report.md").write_text("\n".join(report), encoding="utf-8")
+          print(f"Comparison report generated: {len(report)} lines")
+          PY
+
       - name: Commit decoded logs
         shell: bash
         run: |
