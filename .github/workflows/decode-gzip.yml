@@ -38,7 +38,7 @@ jobs:
           compressed = source.read_bytes()
           raw = gzip.decompress(compressed)
           text = raw.decode("utf-8", errors="replace")
-          replacement_count = text.count("\\ufffd")
+          replacement_count = text.count("\ufffd")
 
           max_bytes = 250_000
           chunks = []
@@ -73,19 +73,19 @@ jobs:
           index_lines = [
               "# Decoded Generals stderr log",
               "",
-              f"- Source: `Generals-stderr.log.gz`",
+              f"- Source: \`Generals-stderr.log.gz\`",
               f"- Compressed size: {len(compressed):,} bytes",
               f"- Decompressed size: {len(raw):,} bytes",
-              f"- SHA-256 (decompressed): `{digest}`",
+              f"- SHA-256 (decompressed): \`{digest}\`",
               f"- Lines: {len(text.splitlines()):,}",
               f"- UTF-8 replacement characters: {replacement_count:,}",
               f"- Parts: {len(chunks)} (approximately 250 KB each)",
               "",
-              "Read every `part-XXX.log` in numeric order. Parts preserve the original log order.",
+              "Read every \`part-XXX.log\` in numeric order. Parts preserve the original log order.",
               ""
           ]
-          (out / "README.md").write_text("\\n".join(index_lines), encoding="utf-8")
-          print("\\n".join(index_lines))
+          (out / "README.md").write_text("\n".join(index_lines), encoding="utf-8")
+          print("\n".join(index_lines))
           PY
 
       - name: Commit decoded log
