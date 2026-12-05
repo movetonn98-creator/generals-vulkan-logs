@@ -1,0 +1,102 @@
+name: Decode GZIP log
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "Generals-stderr.log.gz"
+      - ".decode-request"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: decode-generals-log
+  cancel-in-progress: false
+
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Decompress and split into readable text files
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import gzip, hashlib, pathlib, shutil
+
+          source = pathlib.Path("Generals-stderr.log.gz")
+          out = pathlib.Path("decoded")
+          if not source.exists():
+              raise SystemExit("Missing Generals-stderr.log.gz")
+
+          shutil.rmtree(out, ignore_errors=True)
+          out.mkdir()
+          compressed = source.read_bytes()
+          raw = gzip.decompress(compressed)
+          text = raw.decode("utf-8", errors="replace")
+          replacement_count = text.count("\\ufffd")
+
+          max_bytes = 250_000
+          chunks = []
+          current = []
+          current_size = 0
+
+          for line in text.splitlines(keepends=True):
+              encoded = line.encode("utf-8")
+              if len(encoded) > max_bytes:
+                  if current:
+                      chunks.append("".join(current))
+                      current, current_size = [], 0
+                  for start in range(0, len(encoded), max_bytes):
+                      chunks.append(encoded[start:start + max_bytes].decode("utf-8", errors="replace"))
+                  continue
+              if current and current_size + len(encoded) > max_bytes:
+                  chunks.append("".join(current))
+                  current, current_size = [], 0
+              current.append(line)
+              current_size += len(encoded)
+
+          if current:
+              chunks.append("".join(current))
+
+          if not chunks:
+              chunks = [text]
+
+          for index, chunk in enumerate(chunks, 1):
+              (out / f"part-{index:03d}.log").write_text(chunk, encoding="utf-8")
+
+          digest = hashlib.sha256(raw).hexdigest()
+          index_lines = [
+              "# Decoded Generals stderr log",
+              "",
+              f"- Source: `Generals-stderr.log.gz`",
+              f"- Compressed size: {len(compressed):,} bytes",
+              f"- Decompressed size: {len(raw):,} bytes",
+              f"- SHA-256 (decompressed): `{digest}`",
+              f"- Lines: {len(text.splitlines()):,}",
+              f"- UTF-8 replacement characters: {replacement_count:,}",
+              f"- Parts: {len(chunks)} (approximately 250 KB each)",
+              "",
+              "Read every `part-XXX.log` in numeric order. Parts preserve the original log order.",
+              ""
+          ]
+          (out / "README.md").write_text("\\n".join(index_lines), encoding="utf-8")
+          print("\\n".join(index_lines))
+          PY
+
+      - name: Commit decoded log
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add decoded/
+          if git diff --cached --quiet; then
+            echo "Decoded output is unchanged."
+          else
+            git commit -m "Decode compressed Generals stderr log"
+            git push
+          fi
