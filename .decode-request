@@ -1,1 +1,1 @@
-Decode both current GLES and Vulkan archives. Preserve both source archives.
+Decode both archives and generate a full GLES vs Vulkan comparison report.
