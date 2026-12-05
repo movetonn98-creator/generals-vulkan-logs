@@ -1,4 +1,4 @@
-name: Decode GZIP log
+name: Decode GZIP logs
 
 on:
   workflow_dispatch:
@@ -6,13 +6,14 @@ on:
     branches: [main]
     paths:
       - "Generals-stderr.log.gz"
+      - "Generals-stderr.vk.gz"
       - ".decode-request"
 
 permissions:
   contents: write
 
 concurrency:
-  group: decode-generals-log
+  group: decode-generals-logs
   cancel-in-progress: false
 
 jobs:
@@ -22,81 +23,87 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Decompress and split into readable text files
+      - name: Decompress and split GLES and Vulkan logs
         shell: bash
         run: |
           python3 - <<'PY'
           import gzip, hashlib, pathlib, shutil
 
-          source = pathlib.Path("Generals-stderr.log.gz")
-          out = pathlib.Path("decoded")
-          if not source.exists():
-              raise SystemExit("Missing Generals-stderr.log.gz")
+          jobs = [
+              ("Generals-stderr.log.gz", "decoded", "GLES"),
+              ("Generals-stderr.vk.gz", "decoded-vk", "Vulkan"),
+          ]
 
-          shutil.rmtree(out, ignore_errors=True)
-          out.mkdir()
-          compressed = source.read_bytes()
-          raw = gzip.decompress(compressed)
-          text = raw.decode("utf-8", errors="replace")
-          replacement_count = text.count("\ufffd")
+          for source_name, out_name, label in jobs:
+              source = pathlib.Path(source_name)
+              if not source.exists():
+                  raise SystemExit(f"Missing source archive: {source_name}")
 
-          max_bytes = 250_000
-          chunks = []
-          current = []
-          current_size = 0
+              out = pathlib.Path(out_name)
+              shutil.rmtree(out, ignore_errors=True)
+              out.mkdir()
 
-          for line in text.splitlines(keepends=True):
-              encoded = line.encode("utf-8")
-              if len(encoded) > max_bytes:
-                  if current:
+              compressed = source.read_bytes()
+              raw = gzip.decompress(compressed)
+              text = raw.decode("utf-8", errors="replace")
+              replacement_count = text.count("\ufffd")
+
+              max_bytes = 250_000
+              chunks = []
+              current = []
+              current_size = 0
+
+              for line in text.splitlines(keepends=True):
+                  encoded = line.encode("utf-8")
+                  if len(encoded) > max_bytes:
+                      if current:
+                          chunks.append("".join(current))
+                          current, current_size = [], 0
+                      for start in range(0, len(encoded), max_bytes):
+                          chunks.append(encoded[start:start + max_bytes].decode("utf-8", errors="replace"))
+                      continue
+                  if current and current_size + len(encoded) > max_bytes:
                       chunks.append("".join(current))
                       current, current_size = [], 0
-                  for start in range(0, len(encoded), max_bytes):
-                      chunks.append(encoded[start:start + max_bytes].decode("utf-8", errors="replace"))
-                  continue
-              if current and current_size + len(encoded) > max_bytes:
+                  current.append(line)
+                  current_size += len(encoded)
+
+              if current:
                   chunks.append("".join(current))
-                  current, current_size = [], 0
-              current.append(line)
-              current_size += len(encoded)
+              if not chunks:
+                  chunks = [text]
 
-          if current:
-              chunks.append("".join(current))
+              for index, chunk in enumerate(chunks, 1):
+                  (out / f"part-{index:03d}.log").write_text(chunk, encoding="utf-8")
 
-          if not chunks:
-              chunks = [text]
-
-          for index, chunk in enumerate(chunks, 1):
-              (out / f"part-{index:03d}.log").write_text(chunk, encoding="utf-8")
-
-          digest = hashlib.sha256(raw).hexdigest()
-          index_lines = [
-              "# Decoded Generals stderr log",
-              "",
-              f"- Source: \`Generals-stderr.log.gz\`",
-              f"- Compressed size: {len(compressed):,} bytes",
-              f"- Decompressed size: {len(raw):,} bytes",
-              f"- SHA-256 (decompressed): \`{digest}\`",
-              f"- Lines: {len(text.splitlines()):,}",
-              f"- UTF-8 replacement characters: {replacement_count:,}",
-              f"- Parts: {len(chunks)} (approximately 250 KB each)",
-              "",
-              "Read every \`part-XXX.log\` in numeric order. Parts preserve the original log order.",
-              ""
-          ]
-          (out / "README.md").write_text("\n".join(index_lines), encoding="utf-8")
-          print("\n".join(index_lines))
+              digest = hashlib.sha256(raw).hexdigest()
+              index_lines = [
+                  f"# Decoded Generals {label} stderr log",
+                  "",
+                  f"- Source: `{source_name}`",
+                  f"- Compressed size: {len(compressed):,} bytes",
+                  f"- Decompressed size: {len(raw):,} bytes",
+                  f"- SHA-256 (decompressed): `{digest}`",
+                  f"- Lines: {len(text.splitlines()):,}",
+                  f"- UTF-8 replacement characters: {replacement_count:,}",
+                  f"- Parts: {len(chunks)} (approximately 250 KB each)",
+                  "",
+                  "Read every `part-XXX.log` in numeric order. Parts preserve the original log order.",
+                  ""
+              ]
+              (out / "README.md").write_text("\n".join(index_lines), encoding="utf-8")
+              print("\n".join(index_lines))
           PY
 
-      - name: Commit decoded log
+      - name: Commit decoded logs
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add decoded/
+          git add decoded/ decoded-vk/
           if git diff --cached --quiet; then
             echo "Decoded output is unchanged."
           else
-            git commit -m "Decode compressed Generals stderr log"
+            git commit -m "Decode GLES and Vulkan stderr logs"
             git push
           fi
