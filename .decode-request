@@ -1,1 +1,1 @@
-Decode the current Generals-stderr.log.gz again. Preserve the source archive.
+Decode both current GLES and Vulkan archives. Preserve both source archives.
