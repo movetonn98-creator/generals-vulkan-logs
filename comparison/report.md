@@ -1,0 +1,1587 @@
+# GLES vs Vulkan log comparison
+
+## GLES
+- Archive: Generals-stderr.log.gz
+- Compressed bytes: 2,461,175
+- Decompressed bytes: 54,040,117
+- SHA-256: c1b29529539e0e2d609e5f0cc06432aeaec950263dfa1158bc058c0415e1cad3
+- Lines: 525,396
+
+## Vulkan
+- Archive: Generals-stderr.vk.gz
+- Compressed bytes: 2,375,211
+- Decompressed bytes: 48,910,735
+- SHA-256: bf399a92e0a05abdbbdb47f99cdba9d14f30e90dd85c5242e5fe9fb5efbc29bb
+- Lines: 461,740
+
+## First exact line difference
+- First differing line: 8
+- GLES line count: 525,396; Vulkan line count: 461,740
+
+### GLES context
+- 3: INFO: dxvk_verbose_log.txt found -- DXVK_LOG_LEVEL=info
+- 4: INFO: dxvk_hud.txt found -- DXVK HUD enabled (DXVK_HUD=fps,drawcalls,submissions,pipelines)
+- 5: INFO: Game TEXT language override: english
+- 6: =================================================
+- 7:  Command & Conquer Generals: Zero Hour (Android)
+- 8:  SDL3 + DXVK Build
+- 9:  CI build number: 1795692922
+- 10: =================================================
+- 11: 
+- 12: INFO: GX-BUILD-MARKER 20260801-multipass-terrain-fix m_multiPassTerrain=1
+- 13: [GlobalData] Android user data dir: env='/storage/emulated/0/Generals/Command and Conquer Generals Zero Hour Data' resolved='/storage/emulated/0/Generals/Command and Conquer Generals Zero Hour Data/' create_directories=OK (created=0, ec=0: Success)
+
+### Vulkan context
+- 3: INFO: dxvk_verbose_log.txt found -- DXVK_LOG_LEVEL=info
+- 4: INFO: dxvk_hud.txt found -- DXVK HUD enabled (DXVK_HUD=fps,drawcalls,submissions,pipelines)
+- 5: INFO: Game TEXT language override: english
+- 6: =================================================
+- 7:  Command & Conquer Generals: Zero Hour (Android)
+- 8:  SDL3 + DXVK Turnip-only Build
+- 9:  CI build number: 76
+- 10: =================================================
+- 11: 
+- 12: INFO: GX-BUILD-MARKER 20260801-multipass-terrain-fix m_multiPassTerrain=1
+- 13: [GlobalData] Android user data dir: env='/storage/emulated/0/Generals/Command and Conquer Generals Zero Hour Data' resolved='/storage/emulated/0/Generals/Command and Conquer Generals Zero Hour Data/' create_directories=OK (created=0, ec=0: Success)
+
+## backend / renderer
+### GLES: 43,810 matching lines
+- 16: [d3d8gles] render_backend.cfg resolved to: (unset -- falling back to env vars/defaults)
+- 18: INFO: Using native GLES3 backend (no Vulkan)
+- 19: INFO: Creating SDL3 OpenGL ES window...
+- 4359: INFO: Creating OpenAL audio backend
+- 253541: [GX-TRACE] DEBUG-INI: field start field='TurretFireAngleSweep' line=169 file='Data\INI\Object\china\tanks\dragontank.ini'
+- 253542: [GX-TRACE] DEBUG-INI: field start field='TurretFireAngleSweep' line=170 file='Data\INI\Object\china\tanks\dragontank.ini'
+- 298264: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=117 file='Data\INI\Object\civilian\vehicles\bigrig.ini'
+- 298267: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=120 file='Data\INI\Object\civilian\vehicles\bigrig.ini'
+- 298355: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=101 file='Data\INI\Object\civilian\vehicles\carambulance.ini'
+- 298358: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=104 file='Data\INI\Object\civilian\vehicles\carambulance.ini'
+- 298450: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=108 file='Data\INI\Object\civilian\vehicles\carasian.ini'
+- 298453: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=111 file='Data\INI\Object\civilian\vehicles\carasian.ini'
+- 298540: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=246 file='Data\INI\Object\civilian\vehicles\carasian.ini'
+- 298543: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=249 file='Data\INI\Object\civilian\vehicles\carasian.ini'
+- 298627: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=93 file='Data\INI\Object\civilian\vehicles\carbug.ini'
+- 298630: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=96 file='Data\INI\Object\civilian\vehicles\carbug.ini'
+- 298709: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=216 file='Data\INI\Object\civilian\vehicles\carbug.ini'
+- 298712: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=219 file='Data\INI\Object\civilian\vehicles\carbug.ini'
+- 298791: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=339 file='Data\INI\Object\civilian\vehicles\carbug.ini'
+- 298794: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=342 file='Data\INI\Object\civilian\vehicles\carbug.ini'
+- 298886: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=104 file='Data\INI\Object\civilian\vehicles\carcamaro.ini'
+- 298889: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=107 file='Data\INI\Object\civilian\vehicles\carcamaro.ini'
+- 298980: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=103 file='Data\INI\Object\civilian\vehicles\carcompact.ini'
+- 298983: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=106 file='Data\INI\Object\civilian\vehicles\carcompact.ini'
+- 299075: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=107 file='Data\INI\Object\civilian\vehicles\careurovan.ini'
+- 299078: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=110 file='Data\INI\Object\civilian\vehicles\careurovan.ini'
+- 299165: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=245 file='Data\INI\Object\civilian\vehicles\careurovan.ini'
+- 299168: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=248 file='Data\INI\Object\civilian\vehicles\careurovan.ini'
+- 299259: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=386 file='Data\INI\Object\civilian\vehicles\careurovan.ini'
+- 299262: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=389 file='Data\INI\Object\civilian\vehicles\careurovan.ini'
+- 299415: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=94 file='Data\INI\Object\civilian\vehicles\carlimo.ini'
+- 299418: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=97 file='Data\INI\Object\civilian\vehicles\carlimo.ini'
+- 299498: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=219 file='Data\INI\Object\civilian\vehicles\carlimo.ini'
+- 299501: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=222 file='Data\INI\Object\civilian\vehicles\carlimo.ini'
+- 299585: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=350 file='Data\INI\Object\civilian\vehicles\carlimo.ini'
+- 299588: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=353 file='Data\INI\Object\civilian\vehicles\carlimo.ini'
+- 299681: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=102 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 299684: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=105 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 299770: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=234 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 299773: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=237 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 299859: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=367 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 299862: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=370 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 299948: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=501 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 299951: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=504 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 300045: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=106 file='Data\INI\Object\civilian\vehicles\carpolice.ini'
+- 300048: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=109 file='Data\INI\Object\civilian\vehicles\carpolice.ini'
+- 300129: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=88 file='Data\INI\Object\civilian\vehicles\carscrap.ini'
+- 300132: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=91 file='Data\INI\Object\civilian\vehicles\carscrap.ini'
+- 300211: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=212 file='Data\INI\Object\civilian\vehicles\carscrap.ini'
+- 300214: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=215 file='Data\INI\Object\civilian\vehicles\carscrap.ini'
+- 300305: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=103 file='Data\INI\Object\civilian\vehicles\carsedan.ini'
+- 300308: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=106 file='Data\INI\Object\civilian\vehicles\carsedan.ini'
+- 300401: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=104 file='Data\INI\Object\civilian\vehicles\carshieklimo.ini'
+- 300404: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=107 file='Data\INI\Object\civilian\vehicles\carshieklimo.ini'
+- 300497: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=103 file='Data\INI\Object\civilian\vehicles\carsport.ini'
+- 300500: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=106 file='Data\INI\Object\civilian\vehicles\carsport.ini'
+- 300586: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=237 file='Data\INI\Object\civilian\vehicles\carsport.ini'
+- 300589: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=240 file='Data\INI\Object\civilian\vehicles\carsport.ini'
+- 300680: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=103 file='Data\INI\Object\civilian\vehicles\carsuv.ini'
+- 300683: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=106 file='Data\INI\Object\civilian\vehicles\carsuv.ini'
+- 300767: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=94 file='Data\INI\Object\civilian\vehicles\carswatcheuro.ini'
+- 300770: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=97 file='Data\INI\Object\civilian\vehicles\carswatcheuro.ini'
+- 300861: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=103 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 300864: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=106 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 300943: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=227 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 300946: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=230 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 301025: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=352 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 301028: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=355 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 301107: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=476 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 301110: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=479 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 301189: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=600 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 301192: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=603 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 301300: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=123 file='Data\INI\Object\civilian\vehicles\convoytruck.ini'
+- 301303: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=126 file='Data\INI\Object\civilian\vehicles\convoytruck.ini'
+- 301406: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=277 file='Data\INI\Object\civilian\vehicles\convoytruck.ini'
+- 301409: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=280 file='Data\INI\Object\civilian\vehicles\convoytruck.ini'
+- 301575: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=529 file='Data\INI\Object\civilian\vehicles\convoytruck.ini'
+- 301578: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=532 file='Data\INI\Object\civilian\vehicles\convoytruck.ini'
+- 301666: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=101 file='Data\INI\Object\civilian\vehicles\doubledeckertourbus.ini'
+- 301669: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=104 file='Data\INI\Object\civilian\vehicles\doubledeckertourbus.ini'
+- 301757: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=101 file='Data\INI\Object\civilian\vehicles\farmertruck.ini'
+- 301760: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=104 file='Data\INI\Object\civilian\vehicles\farmertruck.ini'
+- 301852: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=107 file='Data\INI\Object\civilian\vehicles\firetruck.ini'
+- 301855: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=110 file='Data\INI\Object\civilian\vehicles\firetruck.ini'
+- 302093: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=94 file='Data\INI\Object\civilian\vehicles\genericcar.ini'
+- 302096: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=97 file='Data\INI\Object\civilian\vehicles\genericcar.ini'
+- 302324: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=107 file='Data\INI\Object\civilian\vehicles\livestocktruck.ini'
+- 302327: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=110 file='Data\INI\Object\civilian\vehicles\livestocktruck.ini'
+- 302414: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=245 file='Data\INI\Object\civilian\vehicles\livestocktruck.ini'
+- 302417: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=248 file='Data\INI\Object\civilian\vehicles\livestocktruck.ini'
+- 302659: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=107 file='Data\INI\Object\civilian\vehicles\supplytruck.ini'
+- 302662: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=110 file='Data\INI\Object\civilian\vehicles\supplytruck.ini'
+- 302768: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=118 file='Data\INI\Object\civilian\vehicles\tankertruck.ini'
+- 302771: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=121 file='Data\INI\Object\civilian\vehicles\tankertruck.ini'
+- 302881: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=101 file='Data\INI\Object\civilian\vehicles\tourbus.ini'
+- 302884: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=104 file='Data\INI\Object\civilian\vehicles\tourbus.ini'
+- 303317: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=100 file='Data\INI\Object\civilian\vehicles\truckwork.ini'
+- 303320: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=103 file='Data\INI\Object\civilian\vehicles\truckwork.ini'
+- 303403: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=232 file='Data\INI\Object\civilian\vehicles\truckwork.ini'
+- 303406: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=235 file='Data\INI\Object\civilian\vehicles\truckwork.ini'
+- : ... middle matches omitted ...
+- 525306: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525307: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525308: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525310: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525311: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525312: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525314: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525315: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525316: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525325: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525326: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525327: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525329: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525330: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525331: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525333: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525334: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525335: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525337: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525338: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525339: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525341: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525342: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525343: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525345: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525346: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525347: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525349: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525350: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525351: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525353: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525354: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525355: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525357: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525358: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525359: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525373: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=2
+- 525374: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525375: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525376: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+- 525377: [GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+- 525386: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525387: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525388: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525390: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525391: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525392: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 525394: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 525395: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 525396: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+### Vulkan: 17,061 matching lines
+- 16: [d3d8gles] Turnip-only profile: Vulkan forced; GLES/ANGLE disabled
+- 20: INFO: Creating SDL3 Vulkan window...
+- 4358: INFO: Creating OpenAL audio backend
+- 253540: [GX-TRACE] DEBUG-INI: field start field='TurretFireAngleSweep' line=169 file='Data\INI\Object\china\tanks\dragontank.ini'
+- 253541: [GX-TRACE] DEBUG-INI: field start field='TurretFireAngleSweep' line=170 file='Data\INI\Object\china\tanks\dragontank.ini'
+- 298263: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=117 file='Data\INI\Object\civilian\vehicles\bigrig.ini'
+- 298266: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=120 file='Data\INI\Object\civilian\vehicles\bigrig.ini'
+- 298354: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=101 file='Data\INI\Object\civilian\vehicles\carambulance.ini'
+- 298357: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=104 file='Data\INI\Object\civilian\vehicles\carambulance.ini'
+- 298449: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=108 file='Data\INI\Object\civilian\vehicles\carasian.ini'
+- 298452: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=111 file='Data\INI\Object\civilian\vehicles\carasian.ini'
+- 298539: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=246 file='Data\INI\Object\civilian\vehicles\carasian.ini'
+- 298542: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=249 file='Data\INI\Object\civilian\vehicles\carasian.ini'
+- 298626: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=93 file='Data\INI\Object\civilian\vehicles\carbug.ini'
+- 298629: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=96 file='Data\INI\Object\civilian\vehicles\carbug.ini'
+- 298708: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=216 file='Data\INI\Object\civilian\vehicles\carbug.ini'
+- 298711: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=219 file='Data\INI\Object\civilian\vehicles\carbug.ini'
+- 298790: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=339 file='Data\INI\Object\civilian\vehicles\carbug.ini'
+- 298793: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=342 file='Data\INI\Object\civilian\vehicles\carbug.ini'
+- 298885: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=104 file='Data\INI\Object\civilian\vehicles\carcamaro.ini'
+- 298888: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=107 file='Data\INI\Object\civilian\vehicles\carcamaro.ini'
+- 298979: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=103 file='Data\INI\Object\civilian\vehicles\carcompact.ini'
+- 298982: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=106 file='Data\INI\Object\civilian\vehicles\carcompact.ini'
+- 299074: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=107 file='Data\INI\Object\civilian\vehicles\careurovan.ini'
+- 299077: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=110 file='Data\INI\Object\civilian\vehicles\careurovan.ini'
+- 299164: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=245 file='Data\INI\Object\civilian\vehicles\careurovan.ini'
+- 299167: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=248 file='Data\INI\Object\civilian\vehicles\careurovan.ini'
+- 299258: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=386 file='Data\INI\Object\civilian\vehicles\careurovan.ini'
+- 299261: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=389 file='Data\INI\Object\civilian\vehicles\careurovan.ini'
+- 299414: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=94 file='Data\INI\Object\civilian\vehicles\carlimo.ini'
+- 299417: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=97 file='Data\INI\Object\civilian\vehicles\carlimo.ini'
+- 299497: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=219 file='Data\INI\Object\civilian\vehicles\carlimo.ini'
+- 299500: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=222 file='Data\INI\Object\civilian\vehicles\carlimo.ini'
+- 299584: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=350 file='Data\INI\Object\civilian\vehicles\carlimo.ini'
+- 299587: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=353 file='Data\INI\Object\civilian\vehicles\carlimo.ini'
+- 299680: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=102 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 299683: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=105 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 299769: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=234 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 299772: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=237 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 299858: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=367 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 299861: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=370 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 299947: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=501 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 299950: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=504 file='Data\INI\Object\civilian\vehicles\carluxury.ini'
+- 300044: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=106 file='Data\INI\Object\civilian\vehicles\carpolice.ini'
+- 300047: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=109 file='Data\INI\Object\civilian\vehicles\carpolice.ini'
+- 300128: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=88 file='Data\INI\Object\civilian\vehicles\carscrap.ini'
+- 300131: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=91 file='Data\INI\Object\civilian\vehicles\carscrap.ini'
+- 300210: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=212 file='Data\INI\Object\civilian\vehicles\carscrap.ini'
+- 300213: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=215 file='Data\INI\Object\civilian\vehicles\carscrap.ini'
+- 300304: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=103 file='Data\INI\Object\civilian\vehicles\carsedan.ini'
+- 300307: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=106 file='Data\INI\Object\civilian\vehicles\carsedan.ini'
+- 300400: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=104 file='Data\INI\Object\civilian\vehicles\carshieklimo.ini'
+- 300403: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=107 file='Data\INI\Object\civilian\vehicles\carshieklimo.ini'
+- 300496: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=103 file='Data\INI\Object\civilian\vehicles\carsport.ini'
+- 300499: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=106 file='Data\INI\Object\civilian\vehicles\carsport.ini'
+- 300585: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=237 file='Data\INI\Object\civilian\vehicles\carsport.ini'
+- 300588: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=240 file='Data\INI\Object\civilian\vehicles\carsport.ini'
+- 300679: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=103 file='Data\INI\Object\civilian\vehicles\carsuv.ini'
+- 300682: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=106 file='Data\INI\Object\civilian\vehicles\carsuv.ini'
+- 300766: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=94 file='Data\INI\Object\civilian\vehicles\carswatcheuro.ini'
+- 300769: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=97 file='Data\INI\Object\civilian\vehicles\carswatcheuro.ini'
+- 300860: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=103 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 300863: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=106 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 300942: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=227 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 300945: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=230 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 301024: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=352 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 301027: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=355 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 301106: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=476 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 301109: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=479 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 301188: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=600 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 301191: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=603 file='Data\INI\Object\civilian\vehicles\cartaxicab.ini'
+- 301299: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=123 file='Data\INI\Object\civilian\vehicles\convoytruck.ini'
+- 301302: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=126 file='Data\INI\Object\civilian\vehicles\convoytruck.ini'
+- 301405: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=277 file='Data\INI\Object\civilian\vehicles\convoytruck.ini'
+- 301408: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=280 file='Data\INI\Object\civilian\vehicles\convoytruck.ini'
+- 301574: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=529 file='Data\INI\Object\civilian\vehicles\convoytruck.ini'
+- 301577: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=532 file='Data\INI\Object\civilian\vehicles\convoytruck.ini'
+- 301665: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=101 file='Data\INI\Object\civilian\vehicles\doubledeckertourbus.ini'
+- 301668: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=104 file='Data\INI\Object\civilian\vehicles\doubledeckertourbus.ini'
+- 301756: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=101 file='Data\INI\Object\civilian\vehicles\farmertruck.ini'
+- 301759: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=104 file='Data\INI\Object\civilian\vehicles\farmertruck.ini'
+- 301851: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=107 file='Data\INI\Object\civilian\vehicles\firetruck.ini'
+- 301854: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=110 file='Data\INI\Object\civilian\vehicles\firetruck.ini'
+- 302092: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=94 file='Data\INI\Object\civilian\vehicles\genericcar.ini'
+- 302095: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=97 file='Data\INI\Object\civilian\vehicles\genericcar.ini'
+- 302323: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=107 file='Data\INI\Object\civilian\vehicles\livestocktruck.ini'
+- 302326: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=110 file='Data\INI\Object\civilian\vehicles\livestocktruck.ini'
+- 302413: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=245 file='Data\INI\Object\civilian\vehicles\livestocktruck.ini'
+- 302416: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=248 file='Data\INI\Object\civilian\vehicles\livestocktruck.ini'
+- 302658: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=107 file='Data\INI\Object\civilian\vehicles\supplytruck.ini'
+- 302661: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=110 file='Data\INI\Object\civilian\vehicles\supplytruck.ini'
+- 302767: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=118 file='Data\INI\Object\civilian\vehicles\tankertruck.ini'
+- 302770: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=121 file='Data\INI\Object\civilian\vehicles\tankertruck.ini'
+- 302880: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=101 file='Data\INI\Object\civilian\vehicles\tourbus.ini'
+- 302883: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=104 file='Data\INI\Object\civilian\vehicles\tourbus.ini'
+- 303316: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=100 file='Data\INI\Object\civilian\vehicles\truckwork.ini'
+- 303319: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=103 file='Data\INI\Object\civilian\vehicles\truckwork.ini'
+- 303402: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSound' line=232 file='Data\INI\Object\civilian\vehicles\truckwork.ini'
+- 303405: [GX-TRACE] DEBUG-INI: field start field='BackEndCrushSoundPercent' line=235 file='Data\INI\Object\civilian\vehicles\truckwork.ini'
+- 367949: [GX-TRACE] DEBUG-INI: field start field='TurretFireAngleSweep' line=211 file='Data\INI\Object\gla\vehicles\toxintruck.ini'
+- : ... middle matches omitted ...
+- 461641: [GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+- 461642: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+- 461643: [GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+- 461645: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 461646: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 461647: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 461649: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 461650: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 461651: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 461653: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 461654: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 461655: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 461660: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 461661: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 461662: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 461664: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 461665: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 461666: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 461668: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 461669: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 461670: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 461672: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 461673: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 461674: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 461676: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 461677: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 461678: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 461680: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 461681: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 461682: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 461711: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=5
+- 461712: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 461713: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 461714: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[1]->Render()
+- 461715: [GX-TRACE] Render2DSentenceClass::Render: Renderers[1]->Render() returned
+- 461716: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[2]->Render()
+- 461717: [GX-TRACE] Render2DSentenceClass::Render: Renderers[2]->Render() returned
+- 461718: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[3]->Render()
+- 461719: [GX-TRACE] Render2DSentenceClass::Render: Renderers[3]->Render() returned
+- 461720: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[4]->Render()
+- 461721: [GX-TRACE] Render2DSentenceClass::Render: Renderers[4]->Render() returned
+- 461723: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 461724: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 461725: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 461727: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 461728: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 461729: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+- 461738: [GX-TRACE] Render2DSentenceClass::Render: Build_Textures returned, renderers=1
+- 461739: [GX-TRACE] Render2DSentenceClass::Render: about to Renderers[0]->Render()
+- 461740: [GX-TRACE] Render2DSentenceClass::Render: Renderers[0]->Render() returned
+
+## Vulkan API / capabilities
+### GLES: 28 matching lines
+- 3: INFO: dxvk_verbose_log.txt found -- DXVK_LOG_LEVEL=info
+- 4: INFO: dxvk_hud.txt found -- DXVK HUD enabled (DXVK_HUD=fps,drawcalls,submissions,pipelines)
+- 18: INFO: Using native GLES3 backend (no Vulkan)
+- 4374: [GX-TRACE] DEBUG-INI: field start field='SoundsExtension' line=15 file='Data\INI\AudioSettings.ini'
+- 27968: [GX-TRACE] DEBUG-INI: field start field='Features' line=48 file='Data\INI\PlayerTemplate.ini'
+- 27996: [GX-TRACE] DEBUG-INI: field start field='Features' line=78 file='Data\INI\PlayerTemplate.ini'
+- 28027: [GX-TRACE] DEBUG-INI: field start field='Features' line=111 file='Data\INI\PlayerTemplate.ini'
+- 28058: [GX-TRACE] DEBUG-INI: field start field='Features' line=144 file='Data\INI\PlayerTemplate.ini'
+- 121214: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=134 file='Data\INI\Locomotor.ini'
+- 121336: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=271 file='Data\INI\Locomotor.ini'
+- 121469: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=422 file='Data\INI\Locomotor.ini'
+- 121496: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=452 file='Data\INI\Locomotor.ini'
+- 121523: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=482 file='Data\INI\Locomotor.ini'
+- 122549: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=1694 file='Data\INI\Locomotor.ini'
+- 122578: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=1726 file='Data\INI\Locomotor.ini'
+- 122607: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=1758 file='Data\INI\Locomotor.ini'
+- 122723: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=1889 file='Data\INI\Locomotor.ini'
+- 123364: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=2606 file='Data\INI\Locomotor.ini'
+- 123392: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=2639 file='Data\INI\Locomotor.ini'
+- 123419: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=2669 file='Data\INI\Locomotor.ini'
+- 123473: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=2729 file='Data\INI\Locomotor.ini'
+- 124033: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=3359 file='Data\INI\Locomotor.ini'
+- 124062: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=3391 file='Data\INI\Locomotor.ini'
+- 124091: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=3423 file='Data\INI\Locomotor.ini'
+- 124119: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=3454 file='Data\INI\Locomotor.ini'
+- 124354: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=3725 file='Data\INI\Locomotor.ini'
+- 124382: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=3756 file='Data\INI\Locomotor.ini'
+- 124410: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=3787 file='Data\INI\Locomotor.ini'
+### Vulkan: 65 matching lines
+- 3: INFO: dxvk_verbose_log.txt found -- DXVK_LOG_LEVEL=info
+- 4: INFO: dxvk_hud.txt found -- DXVK HUD enabled (DXVK_HUD=fps,drawcalls,submissions,pipelines)
+- 16: [d3d8gles] Turnip-only profile: Vulkan forced; GLES/ANGLE disabled
+- 20: INFO: Creating SDL3 Vulkan window...
+- 4373: [GX-TRACE] DEBUG-INI: field start field='SoundsExtension' line=15 file='Data\INI\AudioSettings.ini'
+- 27967: [GX-TRACE] DEBUG-INI: field start field='Features' line=48 file='Data\INI\PlayerTemplate.ini'
+- 27995: [GX-TRACE] DEBUG-INI: field start field='Features' line=78 file='Data\INI\PlayerTemplate.ini'
+- 28026: [GX-TRACE] DEBUG-INI: field start field='Features' line=111 file='Data\INI\PlayerTemplate.ini'
+- 28057: [GX-TRACE] DEBUG-INI: field start field='Features' line=144 file='Data\INI\PlayerTemplate.ini'
+- 121213: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=134 file='Data\INI\Locomotor.ini'
+- 121335: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=271 file='Data\INI\Locomotor.ini'
+- 121468: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=422 file='Data\INI\Locomotor.ini'
+- 121495: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=452 file='Data\INI\Locomotor.ini'
+- 121522: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=482 file='Data\INI\Locomotor.ini'
+- 122548: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=1694 file='Data\INI\Locomotor.ini'
+- 122577: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=1726 file='Data\INI\Locomotor.ini'
+- 122606: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=1758 file='Data\INI\Locomotor.ini'
+- 122722: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=1889 file='Data\INI\Locomotor.ini'
+- 123363: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=2606 file='Data\INI\Locomotor.ini'
+- 123391: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=2639 file='Data\INI\Locomotor.ini'
+- 123418: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=2669 file='Data\INI\Locomotor.ini'
+- 123472: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=2729 file='Data\INI\Locomotor.ini'
+- 124032: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=3359 file='Data\INI\Locomotor.ini'
+- 124061: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=3391 file='Data\INI\Locomotor.ini'
+- 124090: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=3423 file='Data\INI\Locomotor.ini'
+- 124118: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=3454 file='Data\INI\Locomotor.ini'
+- 124353: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=3725 file='Data\INI\Locomotor.ini'
+- 124381: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=3756 file='Data\INI\Locomotor.ini'
+- 124409: [GX-TRACE] DEBUG-INI: field start field='MaximumWheelExtension' line=3787 file='Data\INI\Locomotor.ini'
+- 398764: DEBUG: DX8Wrapper::Init() - Loading libdxvk_d3d8.so (Turnip-only Vulkan required)...
+- 398790: info:  Built-in extension providers:
+- 398792: info:  Enabled instance extensions:
+- 398793: info:    VK_KHR_android_surface
+- 398794: info:    VK_KHR_get_surface_capabilities2
+- 398795: info:    VK_KHR_surface
+- 398796: info:  D3D9: VK_FORMAT_D16_UNORM_S8_UINT -> VK_FORMAT_D24_UNORM_S8_UINT
+- 398797: warn:  D3D9: VK_FORMAT_A4R4G4B4_UNORM_PACK16_EXT -> VK_FORMAT_B4G4R4A4_UNORM_PACK16
+- 398800: info:    Vulkan: 1.1.128
+- 398821: info:  Enabled device extensions:
+- 398822: info:    VK_EXT_host_query_reset
+- 398823: info:    VK_EXT_vertex_attribute_divisor
+- 398824: info:    VK_KHR_create_renderpass2
+- 398825: info:    VK_KHR_depth_stencil_resolve
+- 398826: info:    VK_KHR_draw_indirect_count
+- 398827: info:    VK_KHR_driver_properties
+- 398828: info:    VK_KHR_image_format_list
+- 398829: info:    VK_KHR_sampler_mirror_clamp_to_edge
+- 398830: info:    VK_KHR_shader_float_controls
+- 398831: info:    VK_KHR_swapchain
+- 398832: info:  Device features:
+- 398864: info:  VK_EXT_4444_formats
+- 398867: info:  VK_EXT_custom_border_color
+- 398870: info:  VK_EXT_depth_clip_enable
+- 398872: info:  VK_EXT_extended_dynamic_state
+- 398874: info:  VK_EXT_host_query_reset
+- 398876: info:  VK_EXT_memory_priority
+- 398878: info:  VK_EXT_robustness2
+- 398882: info:  VK_EXT_shader_demote_to_helper_invocation
+- 398884: info:  VK_EXT_transform_feedback
+- 398887: info:  VK_EXT_vertex_attribute_divisor
+- 398890: info:  VK_KHR_buffer_device_address
+- 426902: info:    Format:       VK_FORMAT_R8G8B8A8_UNORM
+- 426903: info:    Present mode: VK_PRESENT_MODE_MAILBOX_KHR
+- 426908: info:    Format:       VK_FORMAT_R8G8B8A8_UNORM
+- 426909: info:    Present mode: VK_PRESENT_MODE_MAILBOX_KHR
+
+## DXVK / D3D
+### GLES: 125 matching lines
+- 3: INFO: dxvk_verbose_log.txt found -- DXVK_LOG_LEVEL=info
+- 4: INFO: dxvk_hud.txt found -- DXVK HUD enabled (DXVK_HUD=fps,drawcalls,submissions,pipelines)
+- 8:  SDL3 + DXVK Build
+- 16: [d3d8gles] render_backend.cfg resolved to: (unset -- falling back to env vars/defaults)
+- 398768: [d3d8gles] Direct3DCreate8_GLES(sdk=220) - native GLES3 renderer
+- 398774: [d3d8gles] CreateDevice 2298x1038 fmt=21 autoDS=1 dsFmt=75 (Phase 0 null device)
+- 398776: [d3d8gles-diag] initContext(): requested w=2298 h=1038, SDL_GetWindowSizeInPixels() right after SDL_GL_CreateContext=2298x1038
+- 398777: [d3d8gles-diag] ANativeWindow_setBuffersGeometry(RGBX_8888) -> 0
+- 398778: [d3d8gles-diag] SDL_GL_SetSwapInterval(1) -> 1, SDL_GL_GetSwapInterval() -> ok=1 interval=1
+- 398781: [d3d8gles] GLES dispatch: resolved 87 entry points from libGLESv3.so
+- 398782: [d3d8gles] GLES backend: libGLESv3.so
+- 398783: [d3d8gles] optimizations: basevertex=off upring=1 progcache=on dxt16=1 persistent=on (GL_VERSION=OpenGL ES 3.2 V@0502.0 (GIT@04b3b20189, I33dba811de, 1634749090) (Date:10/20/21); gx_gles_noopt.txt turns them off)
+- 398784: [d3d8gles] default framebuffer bits: r=8 g=8 b=8 a=8 depth=24 stencil=8
+- 398785: [d3d8gles] GLES3 context ready 2298x1038 (s3tc=0)
+- 398786: [d3d8gles] GPU frame timer: off (gx_gles_gputimer.txt turns it on)
+- 398787: [d3d8gles] render thread: priority -10 set
+- 398788: [d3d8gles] render thread: on
+- 398789: [d3d8gles] SGSR upscale ready (Snapdragon Game Super Resolution 1)
+- 398790: [d3d8gles] virtual backbuffer 1280x576 rendered at 1280x576 (100%), stretched to the 2298x1038 window with SGSR
+- 426638: [d3d8gles] window resized to 2400x1080 (virtual backbuffer stays 1280x576)
+- 428558: [d3d8gles] perf-draws/frame by source: models=0.0 sorted(particles)=0.0 2d-ui=6.8 terrain=0.0 shadows=0.0 skin=0.0 other=0.0
+- 428559: [d3d8gles] perf-ui ms/frame: text-raster=0.11 text-texture=0.06 2d-submit=11.39
+- 428560: [d3d8gles] perf-cpu ms/frame: draws=11.11 (glDraw 0.00) models=0.00 particles=0.00 2d-ui=11.11 terrain=0.00 other=0.00 | uploads=3.13 (2 calls)
+- 428561: [d3d8gles] perf-gldraw ms/frame: models=0.00 particles=0.00 2d-ui=0.00 terrain=0.00 other=0.00 | after-write draws=6.8/frame (0.00 ms) other draws=0.0/frame (0.00 ms)
+- 428562: [d3d8gles] perf-state calls/draw: particles prog=0.00 tex=0.00 blend=0.00 depth=0.00 enable=0.00 uniform=0.00 attrib=0.00 | models prog=0.00 tex=0.00 blend=0.00 depth=0.00 enable=0.00 uniform=0.00 attrib=0.00
+- 428563: [d3d8gles] perf-upload per frame: vb-full=0.19ms (1.0, 5KB) vb-append=0.01ms (5.8, 6KB) ib-full=0.00ms (0.0, 0KB) ib-append=0.00ms (0.0, 0KB) ring+index-stream=0.01ms (6.8, 0KB) textures+other=2.91ms
+- 428564: [d3d8gles] perf: 24.3 fps, 6.8 draws/frame, state-cache 85% hit (319/374), vao-cache 99% hit (371/374, 3 cached, 371 ptr-refresh), uniform-cache 77% hit (574/748), textures live=14 (created=17 deleted=3), programs built=2 (29.8ms total, 14.90ms avg, 2 cached)
+- 428565: [d3d8gles] uniform-cache breakdown: viewproj 100% (373/374), texmat 0% (0/0), misc 54% (201/374), material 0% (0/0), lighting 0% (0/0)
+- 428566: [d3d8gles] live texture shapes (top 8 of 22 distinct): 64x64,fmt26=11 64x64,fmt21=5 128x64,fmt21=3 128x128,fmt21=3 512x512,fmt894720068=3 128x256,fmt894720068=2 256x256,fmt894720068=2 1x1,fmt26=1
+- 428567: [d3d8gles] perf-opt: basevertex=0.0/frame upring=0.0/frame (0 KB/frame, 0 wraps) progcache load=0 save=2 rt-readback=0 (0.0 ms) dxt16 levels=0 (0.0 MB saved) persistent switches=1.0/frame waits=0 new-copies=3 index-stream renewals=0
+- 428568: [d3d8gles] perf-opt: world matrix 0.0/frame sent, 6.8/frame already in the program
+- 428569: [d3d8gles] perf-thread: on worker-busy=7.48 ms/frame waits: frame=1.16 sync=1.22 (1.3 calls) ring=0.00 ms/frame, commands=147/frame (18 KB/frame)
+- 428570: [d3d8gles] perf-gpu: render thread ms/frame: draw=0.60 swap=2.74 upload=1.88 other=2.26 | gpu=unavailable
+- 428571: [d3d8gles] perf report took 0.26 ms on the game's thread
+- 428648: [d3d8gles-diag] present(): GL_VIEWPORT=(0,0,1280,576) m_fbWidth=1280 m_fbHeight=576 m_curRTWidth=1280 m_curRTHeight=576 m_curFBO=64 m_yFlip=1.0
+- 432484: [d3d8gles] WARN: DXT texture but WEBGL_compressed_texture_s3tc missing; using software BC1-3 decode fallback
+- 435894: [d3d8gles] perf-draws/frame by source: models=2.1 sorted(particles)=0.0 2d-ui=16.6 terrain=33.5 shadows=0.0 skin=0.0 other=99.4
+- 435895: [d3d8gles] perf-ui ms/frame: text-raster=0.36 text-texture=0.35 2d-submit=1.45
+- 435896: [d3d8gles] perf-cpu ms/frame: draws=3.16 (glDraw 0.20) models=0.43 particles=0.00 2d-ui=0.51 terrain=1.42 other=0.79 | uploads=0.37 (9 calls)
+- 435897: [d3d8gles] perf-gldraw ms/frame: models=0.01 particles=0.00 2d-ui=0.03 terrain=0.05 other=0.11 | after-write draws=116.2/frame (0.14 ms) other draws=35.4/frame (0.06 ms)
+- 435898: [d3d8gles] perf-state calls/draw: particles prog=0.00 tex=0.00 blend=0.00 depth=0.00 enable=0.00 uniform=0.00 attrib=0.00 | models prog=0.25 tex=1.09 blend=0.25 depth=0.50 enable=0.00 uniform=2.00 attrib=0.26
+- 435899: [d3d8gles] perf-upload per frame: vb-full=0.43ms (1.7, 111KB) vb-append=0.34ms (114.5, 60KB) ib-full=0.00ms (0.0, 0KB) ib-append=0.00ms (0.0, 0KB) ring+index-stream=0.04ms (16.6, 3KB) textures+other=-0.45ms
+- 435900: [d3d8gles] perf: 53.2 fps, 151.6 draws/frame, state-cache 97% hit (15782/16225), vao-cache 100% hit (16205/16225, 23 cached, 12414 ptr-refresh), uniform-cache 97% hit (44143/45330), textures live=27 (created=30 deleted=3), programs built=6 (143.3ms total, 23.88ms avg, 8 cached)
+- 435901: [d3d8gles] uniform-cache breakdown: viewproj 99% (16113/16225), texmat 99% (12264/12432), misc 95% (15430/16225), material 75% (168/224), lighting 75% (168/224)
+- 435902: [d3d8gles] live texture shapes (top 8 of 23 distinct): 64x64,fmt26=16 64x64,fmt21=5[d3d8gles-diag] present(): GL_VIEWPORT=(0,0,1280,576) m_fbWidth=1280 m_fbHeight=576 m_curRTWidth=1280 m_curRTHeight=576 m_curFBO=64 m_yFlip=1.0
+- 435904: [d3d8gles] perf-opt: basevertex=0.0/frame upring=0.0/frame (0 KB/frame, 0 wraps) progcache load=0 save=6 rt-readback=0 (0.0 ms) dxt16 levels=32 (2.7 MB saved) persistent switches=1.5/frame waits=0 new-copies=3 index-stream renewals=0
+- 435905: [d3d8gles] perf-opt: world matrix 0.6/frame sent, 151.1/frame already in the program
+- 435907: [d3d8gles] perf-thread: on worker-busy=13.55 ms/frame waits: frame=3.37 sync=1.54 (1.3 calls) ring=0.00 ms/frame, commands=1516/frame (226 KB/frame)
+- 435908: [d3d8gles] perf-gpu: render thread ms/frame: draw=6.97 swap=2.51 upload=0.86 other=3.20 | gpu=unavailable
+- 435909: [d3d8gles] perf report took 1.33 ms on the game's thread
+- 444965: [d3d8gles] perf-draws/frame by source: models=4.0 sorted(particles)=0.0 2d-ui=25.0 terrain=64.0 shadows=0.0 skin=0.0 other=190.0
+- 444966: [d3d8gles] perf-ui ms/frame: text-raster=0.27 text-texture=0.23 2d-submit=1.28
+- 444967: [d3d8gles] perf-cpu ms/frame: draws=2.26 (glDraw 0.35) models=0.04 particles=0.00 2d-ui=0.55 terrain=0.47 other=1.20 | uploads=0.18 (8 calls)
+- 444968: [d3d8gles] perf-gldraw ms/frame: models=0.01 particles=0.00 2d-ui=0.04 terrain=0.09 other=0.21 | after-write draws=215.0/frame (0.25 ms) other draws=68.0/frame (0.10 ms)
+- 444969: [d3d8gles] perf-state calls/draw: particles prog=0.00 tex=0.00 blend=0.00 depth=0.00 enable=0.00 uniform=0.00 attrib=0.00 | models prog=0.25 tex=1.00 blend=0.25 depth=0.50 enable=0.00 uniform=2.00 attrib=0.25
+- 444970: [d3d8gles] perf-upload per frame: vb-full=0.22ms (2.0, 101KB) vb-append=0.41ms (213.0, 52KB) ib-full=0.00ms (0.0, 0KB) ib-append=0.00ms (0.0, 0KB) ring+index-stream=0.05ms (25.0, 2KB) textures+other=-0.49ms
+- 444971: [d3d8gles] perf: 57.0 fps, 283.0 draws/frame, state-cache 98% hit (31464/32262), vao-cache 100% hit (32261/32262, 24 cached, 24509 ptr-refresh), uniform-cache 98% hit (88920/90744), textures live=27 (created=30 deleted=3), programs built=0 (0.0ms total, 0.00ms avg, 8 cached)
+- 444972: [d3d8gles] uniform-cache breakdown: viewproj 99% (32034/32262), texmat 99% (24966/25308), misc 97% (31236/32262), material 75% (342/456), lighting 75% (342/456)
+- 444973: [d3d8gles] live texture shapes (top 8 of 23 distinct): 64x64,fmt26=16 64x64,fmt21=5 512x512,fmt827611204=4 128x64,fmt21=3 128x128,fmt21=3 512x512,fmt894720068=3 128x256,fmt894720068=2 256x256,fmt894720068=2[d3d8gles-diag] present(): GL_VIEWPORT=(0,0,1280,576) m_fbWidth=1280 m_fbHeight=576 m_curRTWidth=1280 m_curRTHeight=576 m_curFBO=64 m_yFlip=1.0
+- 444975: [d3d8gles] perf-opt: basevertex=0.0/frame upring=0.0/frame (0 KB/frame, 0 wraps) progcache load=0 save=0 rt-readback=0 (0.0 ms) dxt16 levels=0 (0.0 MB saved) persistent switches=2.0/frame waits=0 new-copies=1 index-stream renewals=0
+- 444976: [d3d8gles] perf-opt: world matrix 1.0/frame sent, 282.0/frame already in the program
+- 444978: [d3d8gles] perf-thread: on worker-busy=10.19 ms/frame waits: frame=0.00 sync=0.13 (0.0 calls) ring=0.00 ms/frame, commands=2703/frame (280 KB/frame)
+- 444979: [d3d8gles] perf-gpu: render thread ms/frame: draw=4.38 swap=2.50 upload=0.73 other=2.57 | gpu=unavailable
+- 444980: [d3d8gles] perf report took 0.38 ms on the game's thread
+- 454498: [d3d8gles] perf-draws/frame by source: models=4.0 sorted(particles)=0.0 2d-ui=25.0 terrain=64.0 shadows=0.0 skin=0.0 other=190.0
+- 454499: [d3d8gles] perf-ui ms/frame: text-raster=0.24 text-texture=0.22 2d-submit=1.25
+- 454500: [d3d8gles] perf-cpu ms/frame: draws=2.21 (glDraw 0.37) models=0.04 particles=0.00 2d-ui=0.54 terrain=0.45 other=1.19 | uploads=0.05 (8 calls)
+- 454501: [d3d8gles] perf-gldraw ms/frame: models=0.00 particles=0.00 2d-ui=0.05 terrain=0.08 other=0.23 | after-write draws=215.0/frame (0.28 ms) other draws=68.0/frame (0.09 ms)
+- 454502: [d3d8gles] perf-state calls/draw: particles prog=0.00 tex=0.00 blend=0.00 depth=0.00 enable=0.00 uniform=0.00 attrib=0.00 | models prog=0.25 tex=1.00 blend=0.25 depth=0.50 enable=0.00 uniform=2.00 attrib=0.25
+- 454503: [d3d8gles] perf-upload per frame: vb-full=0.07ms (2.0, 101KB) vb-append=0.40ms (213.0, 52KB) ib-full=0.00ms (0.0, 0KB) ib-append=0.00ms (0.0, 0KB) ring+index-stream=0.04ms (25.0, 2KB) textures+other=-0.46ms
+- 454504: [d3d8gles] perf: 60.0 fps, 283.0 draws/frame, state-cache 98% hit (33120/33960), vao-cache 100% hit (33960/33960, 24 cached, 25800 ptr-refresh), uniform-cache 98% hit (93600/95520), textures live=27 (created=30 deleted=3), programs built=0 (0.0ms total, 0.00ms avg, 8 cached)
+- 454505: [d3d8gles] uniform-cache breakdown: viewproj 99% (33720/33960), texmat 99% (26280/26640), misc 97% (32880/33960), material 75% (360/480), lighting 75% (360/480)
+- 454506: [d3d8gles] live texture shapes (top 8 of 23 distinct): 64x64,fmt26=16 64x64,fmt21=5 512x512,fmt827611204=4 128x64,fmt21=3 128x128,fmt21=3 512x512,fmt894720068=3 128x256,fmt894720068=2 256x256,fmt894720068=2
+- 454507: [d3d8gles] perf-opt: basevertex=0.0/frame upring=0.0/frame (0 KB/frame, 0 wraps) progcache load=0 save=0 rt-readback=0 (0.0 ms) dxt16 levels=0 (0.0 MB saved) persistent switches=2.0/frame waits=0 new-copies=0 index-stream renewals=0
+- 454508: [d3d8gles] perf-opt: world matrix 1.0/frame sent, 282.0/frame already in the program
+- 454510: [d3d8gles] perf-thread: on worker-busy=8.10 ms/frame waits: frame=0.00 sync=0.00 (0.0 calls) ring=0.00 ms/frame, commands=2703/frame (280 KB/frame)
+- 454511: [d3d8gles] perf-gpu: render thread ms/frame: draw=2.54 swap=2.25 upload=0.64 other=2.67 | gpu=unavailable
+- 454512: [d3d8gles] perf report took 0.29 ms on the game's thread
+- 454513: [d3d8gles-diag] present(): GL_VIEWPORT=(0,0,1280,576) m_fbWidth=1280 m_fbHeight=576 m_curRTWidth=1280 m_curRTHeight=576 m_curFBO=64 m_yFlip=1.0
+- 462448: [d3d8gles] perf-draws/frame by source: models=4.0 sorted(particles)=0.0 2d-ui=20.5 terrain=64.0 shadows=0.0 skin=0.0 other=190.0
+- 462449: [d3d8gles] perf-ui ms/frame: text-raster=0.24 text-texture=0.20 2d-submit=0.88
+- 462450: [d3d8gles] perf-cpu ms/frame: draws=2.06 (glDraw 0.34) models=0.05 particles=0.00 2d-ui=0.40 terrain=0.57 other=1.03 | uploads=0.08 (8 calls)
+- 462451: [d3d8gles] perf-gldraw ms/frame: models=0.00 particles=0.00 2d-ui=0.02 terrain=0.11 other=0.20 | after-write draws=210.5/frame (0.23 ms) other draws=68.0/frame (0.11 ms)
+- 462452: [d3d8gles] perf-state calls/draw: particles prog=0.00 tex=0.00 blend=0.00 depth=0.00 enable=0.00 uniform=0.00 attrib=0.00 | models prog=0.25 tex=1.00 blend=0.25 depth=0.50 enable=0.00 uniform=2.00 attrib=0.25
+- 462453: [d3d8gles] perf-upload per frame: vb-full=0.07ms (2.0, 101KB) vb-append=0.26ms (208.5, 44KB) ib-full=0.00ms (0.0, 0KB) ib-append=0.00ms (0.0, 0KB) ring+index-stream=0.03ms (20.5, 2KB) textures+other=-0.28ms
+- 462454: [d3d8gles] perf: 57.3 fps, 278.5 draws/frame, state-cache 97% hit (31217/32022), vao-cache 100% hit (32022/32022, 24 cached, 24202 ptr-refresh), uniform-cache 98% hit (88614/90494), textures live=28 (created=31 deleted=3), programs built=0 (0.0ms total, 0.00ms avg, 8 cached)
+- 462455: [d3d8gles] uniform-cache breakdown: viewproj 99% (31792/32022), texmat 99% (25185/25530), misc 97% (30947/32022), material 75% (345/460), lighting 75% (345/460)
+- 462456: [d3d8gles-diag] present(): GL_VIEWPORT=(0,0,1280,576) m_fbWidth=1280 m_fbHeight=576 m_curRTWidth=1280 m_curRTHeight=576 m_curFBO=64 m_yFlip=1.0
+- 462457: [d3d8gles] live texture shapes (top 8 of 23 distinct): 64x64,fmt26=16 64x64,fmt21=5 512x512,fmt827611204=4 128x64,fmt21=3 128x128,fmt21=3 512x512,fmt894720068=3 128x256,fmt894720068=2 256x256,fmt894720068=2
+- 462458: [d3d8gles] perf-opt: basevertex=0.0/frame upring=0.0/frame (0 KB/frame, 0 wraps) progcache load=0 save=0 rt-readback=0 (0.0 ms) dxt16 levels=0 (0.0 MB saved) persistent switches=2.0/frame waits=0 new-copies=0 index-stream renewals=0
+- 462459: [d3d8gles] perf-opt: world matrix 1.0/frame sent, 277.5/frame already in the program
+- 462461: [d3d8gles] perf-thread: on worker-busy=15.02 ms/frame waits: frame=0.98 sync=0.00 (0.0 calls) ring=0.00 ms/frame, commands=2643/frame (269 KB/frame)
+- 462462: [d3d8gles] perf-gpu: render thread ms/frame: draw=9.25 swap=2.60 upload=0.74 other=2.42 | gpu=unavailable
+- 462463: [d3d8gles] perf report took 0.56 ms on the game's thread
+- 475614: [d3d8gles] perf-draws/frame by source: models=4.0 sorted(particles)=0.0 2d-ui=18.3 terrain=64.0 shadows=0.0 skin=0.0 other=190.0
+- 475615: [d3d8gles] perf-ui ms/frame: text-raster=0.21 text-texture=0.33 2d-submit=1.27
+- 475616: [d3d8gles] perf-cpu ms/frame: draws=2.50 (glDraw 0.34) models=0.05 particles=0.00 2d-ui=0.80 terrain=0.43 other=1.22 | uploads=0.18 (7 calls)
+- 475617: [d3d8gles] perf-gldraw ms/frame: models=0.01 particles=0.00 2d-ui=0.03 terrain=0.08 other=0.23 | after-write draws=208.3/frame (0.26 ms) other draws=68.0/frame (0.08 ms)
+- 475618: [d3d8gles] perf-state calls/draw: particles prog=0.00 tex=0.00 blend=0.00 depth=0.00 enable=0.00 uniform=0.00 attrib=0.00 | models prog=0.25 tex=1.00 blend=0.25 depth=0.50 enable=0.00 uniform=2.00 attrib=0.25
+- 475619: [d3d8gles] perf-upload per frame: vb-full=0.08ms (2.0, 101KB) vb-append=0.32ms (206.3, 43KB) ib-full=0.00ms (0.0, 0KB) ib-append=0.00ms (0.0, 0KB) ring+index-stream=0.04ms (18.3, 2KB) textures+other=-0.25ms
+- : ... middle matches omitted ...
+- 454510: [d3d8gles] perf-thread: on worker-busy=8.10 ms/frame waits: frame=0.00 sync=0.00 (0.0 calls) ring=0.00 ms/frame, commands=2703/frame (280 KB/frame)
+- 454511: [d3d8gles] perf-gpu: render thread ms/frame: draw=2.54 swap=2.25 upload=0.64 other=2.67 | gpu=unavailable
+- 454512: [d3d8gles] perf report took 0.29 ms on the game's thread
+- 454513: [d3d8gles-diag] present(): GL_VIEWPORT=(0,0,1280,576) m_fbWidth=1280 m_fbHeight=576 m_curRTWidth=1280 m_curRTHeight=576 m_curFBO=64 m_yFlip=1.0
+- 462448: [d3d8gles] perf-draws/frame by source: models=4.0 sorted(particles)=0.0 2d-ui=20.5 terrain=64.0 shadows=0.0 skin=0.0 other=190.0
+- 462449: [d3d8gles] perf-ui ms/frame: text-raster=0.24 text-texture=0.20 2d-submit=0.88
+- 462450: [d3d8gles] perf-cpu ms/frame: draws=2.06 (glDraw 0.34) models=0.05 particles=0.00 2d-ui=0.40 terrain=0.57 other=1.03 | uploads=0.08 (8 calls)
+- 462451: [d3d8gles] perf-gldraw ms/frame: models=0.00 particles=0.00 2d-ui=0.02 terrain=0.11 other=0.20 | after-write draws=210.5/frame (0.23 ms) other draws=68.0/frame (0.11 ms)
+- 462452: [d3d8gles] perf-state calls/draw: particles prog=0.00 tex=0.00 blend=0.00 depth=0.00 enable=0.00 uniform=0.00 attrib=0.00 | models prog=0.25 tex=1.00 blend=0.25 depth=0.50 enable=0.00 uniform=2.00 attrib=0.25
+- 462453: [d3d8gles] perf-upload per frame: vb-full=0.07ms (2.0, 101KB) vb-append=0.26ms (208.5, 44KB) ib-full=0.00ms (0.0, 0KB) ib-append=0.00ms (0.0, 0KB) ring+index-stream=0.03ms (20.5, 2KB) textures+other=-0.28ms
+- 462454: [d3d8gles] perf: 57.3 fps, 278.5 draws/frame, state-cache 97% hit (31217/32022), vao-cache 100% hit (32022/32022, 24 cached, 24202 ptr-refresh), uniform-cache 98% hit (88614/90494), textures live=28 (created=31 deleted=3), programs built=0 (0.0ms total, 0.00ms avg, 8 cached)
+- 462455: [d3d8gles] uniform-cache breakdown: viewproj 99% (31792/32022), texmat 99% (25185/25530), misc 97% (30947/32022), material 75% (345/460), lighting 75% (345/460)
+- 462456: [d3d8gles-diag] present(): GL_VIEWPORT=(0,0,1280,576) m_fbWidth=1280 m_fbHeight=576 m_curRTWidth=1280 m_curRTHeight=576 m_curFBO=64 m_yFlip=1.0
+- 462457: [d3d8gles] live texture shapes (top 8 of 23 distinct): 64x64,fmt26=16 64x64,fmt21=5 512x512,fmt827611204=4 128x64,fmt21=3 128x128,fmt21=3 512x512,fmt894720068=3 128x256,fmt894720068=2 256x256,fmt894720068=2
+- 462458: [d3d8gles] perf-opt: basevertex=0.0/frame upring=0.0/frame (0 KB/frame, 0 wraps) progcache load=0 save=0 rt-readback=0 (0.0 ms) dxt16 levels=0 (0.0 MB saved) persistent switches=2.0/frame waits=0 new-copies=0 index-stream renewals=0
+- 462459: [d3d8gles] perf-opt: world matrix 1.0/frame sent, 277.5/frame already in the program
+- 462461: [d3d8gles] perf-thread: on worker-busy=15.02 ms/frame waits: frame=0.98 sync=0.00 (0.0 calls) ring=0.00 ms/frame, commands=2643/frame (269 KB/frame)
+- 462462: [d3d8gles] perf-gpu: render thread ms/frame: draw=9.25 swap=2.60 upload=0.74 other=2.42 | gpu=unavailable
+- 462463: [d3d8gles] perf report took 0.56 ms on the game's thread
+- 475614: [d3d8gles] perf-draws/frame by source: models=4.0 sorted(particles)=0.0 2d-ui=18.3 terrain=64.0 shadows=0.0 skin=0.0 other=190.0
+- 475615: [d3d8gles] perf-ui ms/frame: text-raster=0.21 text-texture=0.33 2d-submit=1.27
+- 475616: [d3d8gles] perf-cpu ms/frame: draws=2.50 (glDraw 0.34) models=0.05 particles=0.00 2d-ui=0.80 terrain=0.43 other=1.22 | uploads=0.18 (7 calls)
+- 475617: [d3d8gles] perf-gldraw ms/frame: models=0.01 particles=0.00 2d-ui=0.03 terrain=0.08 other=0.23 | after-write draws=208.3/frame (0.26 ms) other draws=68.0/frame (0.08 ms)
+- 475618: [d3d8gles] perf-state calls/draw: particles prog=0.00 tex=0.00 blend=0.00 depth=0.00 enable=0.00 uniform=0.00 attrib=0.00 | models prog=0.25 tex=1.00 blend=0.25 depth=0.50 enable=0.00 uniform=2.00 attrib=0.25
+- 475619: [d3d8gles] perf-upload per frame: vb-full=0.08ms (2.0, 101KB) vb-append=0.32ms (206.3, 43KB) ib-full=0.00ms (0.0, 0KB) ib-append=0.00ms (0.0, 0KB) ring+index-stream=0.04ms (18.3, 2KB) textures+other=-0.25ms
+- 475620: [d3d8gles] perf: 41.0 fps, 276.3 draws/frame, state-cache 97% hit (23970/24593), vao-cache 100% hit (24593/24593, 24 cached, 18541 ptr-refresh), uniform-cache 98% hit (68208/69656), textures live=82 (created=85 deleted=3), programs built=0 (0.0ms total, 0.00ms avg, 8 cached)
+- 475621: [d3d8gles] uniform-cache breakdown: viewproj 99% (24415/24593), texmat 99% (19491/19758), misc 97% (23768/24593), material 75% (267/356), lighting 75% (267/356)
+- 475622: [d3d8gles] live texture shapes (top 8 of 23 distinct): 64x64,fmt26=65 1024x1024,fmt21=7 64x64,fmt21=5 512x512,fmt827611204=4 128x64,fmt21=3 128x128,fmt21=3 512x512,fmt894720068=3 128x256,fmt894720068=2
+- 475623: [d3d8gles] perf-opt: basevertex=0.0/frame upring=0.0/frame (0 KB/frame, 0 wraps) progcache load=0 save=0 rt-readback=0 (0.0 ms) dxt16 levels=0 (0.0 MB saved) persistent switches=2.0/frame waits=0 new-copies=0 index-stream renewals=0
+- 475624: [d3d8gles] perf-opt: world matrix 1.0/frame sent, 275.3/frame already in the program
+- 475626: [d3d8gles] perf-thread: on worker-busy=16.04 ms/frame waits: frame=0.02 sync=0.00 (0.0 calls) ring=0.00 ms/frame, commands=2610/frame (266 KB/frame)
+- 475627: [d3d8gles] perf-gpu: render thread ms/frame: draw=10.18 swap=2.34 upload=0.93 other=2.59 | gpu=unavailable
+- 475628: [d3d8gles] perf report took 0.14 ms on the game's thread
+- 475631: [d3d8gles-diag] present(): GL_VIEWPORT=(0,0,1280,576) m_fbWidth=1280 m_fbHeight=576 m_curRTWidth=1280 m_curRTHeight=576 m_curFBO=64 m_yFlip=1.0
+- 519875: [d3d8gles] perf-draws/frame by source: models=4.0 sorted(particles)=0.0 2d-ui=123.0 terrain=64.0 shadows=0.0 skin=0.0 other=190.0
+- 519876: [d3d8gles] perf-ui ms/frame: text-raster=0.44 text-texture=0.51 2d-submit=2.59
+- 519877: [d3d8gles] perf-cpu ms/frame: draws=2.06 (glDraw 0.29) models=0.02 particles=0.00 2d-ui=1.15 terrain=0.30 other=0.60 | uploads=0.09 (22 calls)
+- 519878: [d3d8gles] perf-gldraw ms/frame: models=0.00 particles=0.00 2d-ui=0.12 terrain=0.05 other=0.11 | after-write draws=313.0/frame (0.24 ms) other draws=68.0/frame (0.05 ms)
+- 519879: [d3d8gles] perf-state calls/draw: particles prog=0.00 tex=0.00 blend=0.00 depth=0.00 enable=0.00 uniform=0.00 attrib=0.00 | models prog=0.25 tex=1.00 blend=0.25 depth=0.50 enable=0.00 uniform=2.00 attrib=0.25
+- 519880: [d3d8gles] perf-upload per frame: vb-full=0.09ms (2.0, 178KB) vb-append=0.50ms (311.0, 177KB) ib-full=0.00ms (0.0, 0KB) ib-append=0.00ms (0.0, 0KB) ring+index-stream=0.15ms (123.0, 11KB) textures+other=-0.64ms
+- 519881: [d3d8gles] perf: 60.2 fps, 381.0 draws/frame, state-cache 98% hit (45254/46101), vao-cache 100% hit (46101/46101, 24 cached, 37873 ptr-refresh), uniform-cache 96% hit (115192/120032), textures live=82 (created=85 deleted=3), programs built=0 (0.0ms total, 0.00ms avg, 8 cached)
+- 519882: [d3d8gles] uniform-cache breakdown: viewproj 99% (45859/46101), texmat 99% (26499/26862), misc 91% (42108/46101), material 75% (363/484), lighting 75% (363/484)
+- 519883: [d3d8gles] live texture shapes (top 8 of 23 distinct): 64x64,fmt26=65 1024x1024,fmt21=7 64x64,fmt21=5 512x512,fmt827611204=4 128x64,fmt21=3 128x128,fmt21=3 512x512,fmt894720068=3 128x256,fmt894720068=2
+- 519884: [d3d8gles] perf-opt: basevertex=0.0/frame upring=0.0/frame (0 KB/frame, 0 wraps) progcache load=0 save=0 rt-readback=0 (0.0 ms) dxt16 levels=0 (0.0 MB saved) persistent switches=2.0/frame waits=0 new-copies=0 index-stream renewals=0
+- 519885: [d3d8gles] perf-opt: world matrix 1.0/frame sent, 380.0/frame already in the program
+- 519887: [d3d8gles] perf-thread: on worker-busy=10.91 ms/frame waits: frame=0.20 sync=0.00 (0.0 calls) ring=0.00 ms/frame, commands=4110/frame (562 KB/frame)
+- 519888: [d3d8gles] perf-gpu: render thread ms/frame: draw=5.89 swap=1.93 upload=1.02 other=2.08 | gpu=unavailable
+- 519889: [d3d8gles] perf report took 0.15 ms on the game's thread
+- 519895: [d3d8gles-diag] present(): GL_VIEWPORT=(0,0,1280,576) m_fbWidth=1280 m_fbHeight=576 m_curRTWidth=1280 m_curRTHeight=576 m_curFBO=64 m_yFlip=1.0
+- 525023: [d3d8gles] render thread: context handed back for pause
+### Vulkan: 38 matching lines
+- 3: INFO: dxvk_verbose_log.txt found -- DXVK_LOG_LEVEL=info
+- 4: INFO: dxvk_hud.txt found -- DXVK HUD enabled (DXVK_HUD=fps,drawcalls,submissions,pipelines)
+- 8:  SDL3 + DXVK Turnip-only Build
+- 16: [d3d8gles] Turnip-only profile: Vulkan forced; GLES/ANGLE disabled
+- 398764: DEBUG: DX8Wrapper::Init() - Loading libdxvk_d3d8.so (Turnip-only Vulkan required)...
+- 398769: info:  DXVK: v1.9.2
+- 398770: info:  Found config file: dxvk.conf
+- 398772: info:    dxvk.enableAsync = True
+- 398773: info:    dxvk.gplAsyncCache = True
+- 398774: info:    dxvk.shrinkNvidiaH32Heap = True
+- 398775: info:    dxvk.zeroMappedMemory = False
+- 398776: info:    dxvk.tearFree = False
+- 398777: info:    dxvk.allowMemoryOvercommit = True
+- 398778: info:    dxvk.syncInterval = 0
+- 398779: info:    d3d9.forceSamplerTypeSpecConstants = True
+- 398780: info:    d3d9.deferSurfaceCreation = True
+- 398781: info:    dxvk.maxFrameLatency = 1
+- 398782: info:    dxvk.numCompilerThreads = 3
+- 398783: info:    d3d9.samplerLodBias = 0.5
+- 398784: info:    d3d9.supportDFFormats = False
+- 398785: info:    d3d9.floatEmulation = Auto
+- 398786: info:    d3d9.presentInterval = 0
+- 398787: info:    d3d9.maxFrameLatency = 1
+- 398788: info:    d3d9.samplerAnisotropy = 0
+- 398789: info:    d3d9.lenientClear = True
+- 398796: info:  D3D9: VK_FORMAT_D16_UNORM_S8_UINT -> VK_FORMAT_D24_UNORM_S8_UINT
+- 398797: warn:  D3D9: VK_FORMAT_A4R4G4B4_UNORM_PACK16_EXT -> VK_FORMAT_B4G4R4A4_UNORM_PACK16
+- 398895: warn:  DXVK: No state cache file found
+- 398896: warn:  DXVK: Creating new state cache file
+- 398897: info:  DXVK: Using 3 compiler threads
+- 398900: warn:  D3D9DeviceEx::SetupFPU: not supported on this arch.
+- 398901: info:  D3D9DeviceEx::ResetSwapChain:
+- 398905: info:      - Format:             D3D9Format::A8R8G8B8
+- 398907: info:                  ^ Format: D3D9Format::D24S8
+- 426786: info:  D3D9DeviceEx::ResetSwapChain:
+- 426790: info:      - Format:             D3D9Format::A8R8G8B8
+- 426792: info:                  ^ Format: D3D9Format::D24S8
+- 426900: warn:  D3D9DeviceEx::SetRenderState: Unhandled render state 136
+
+## device / driver
+### GLES: 1 matching lines
+- 17: INFO: OpenAL: keeping default driver selection on non-Linux platform
+### Vulkan: 11 matching lines
+- 8:  SDL3 + DXVK Turnip-only Build
+- 16: [d3d8gles] Turnip-only profile: Vulkan forced; GLES/ANGLE disabled
+- 17: INFO: OpenAL: keeping default driver selection on non-Linux platform
+- 18: INFO: NetherSX2-derived namespace shim initialized; Turnip HAL and Android WSI probe passed
+- 19: INFO: SDL3 loading the verified Turnip namespace shim (libvulkad.so)
+- 398764: DEBUG: DX8Wrapper::Init() - Loading libdxvk_d3d8.so (Turnip-only Vulkan required)...
+- 398798: info:  Adreno (TM) 620:
+- 398799: info:    Driver: 512.502.0
+- 398819: info:    Device name:     : Adreno (TM) 620
+- 398820: info:    Driver version   : 512.502.0
+- 398827: info:    VK_KHR_driver_properties
+
+## surface / swapchain / present
+### GLES: 11,392 matching lines
+- 121101: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=9 file='Data\INI\Locomotor.ini'
+- 121126: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=37 file='Data\INI\Locomotor.ini'
+- 121144: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=58 file='Data\INI\Locomotor.ini'
+- 121166: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=83 file='Data\INI\Locomotor.ini'
+- 121190: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=110 file='Data\INI\Locomotor.ini'
+- 121219: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=142 file='Data\INI\Locomotor.ini'
+- 121242: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=168 file='Data\INI\Locomotor.ini'
+- 121267: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=196 file='Data\INI\Locomotor.ini'
+- 121292: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=224 file='Data\INI\Locomotor.ini'
+- 121314: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=249 file='Data\INI\Locomotor.ini'
+- 121342: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=280 file='Data\INI\Locomotor.ini'
+- 121365: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=306 file='Data\INI\Locomotor.ini'
+- 121388: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=332 file='Data\INI\Locomotor.ini'
+- 121401: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=348 file='Data\INI\Locomotor.ini'
+- 121424: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=374 file='Data\INI\Locomotor.ini'
+- 121447: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=400 file='Data\INI\Locomotor.ini'
+- 121474: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=430 file='Data\INI\Locomotor.ini'
+- 121501: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=460 file='Data\INI\Locomotor.ini'
+- 121528: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=490 file='Data\INI\Locomotor.ini'
+- 121545: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=510 file='Data\INI\Locomotor.ini'
+- 121561: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=529 file='Data\INI\Locomotor.ini'
+- 121579: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=550 file='Data\INI\Locomotor.ini'
+- 121594: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=568 file='Data\INI\Locomotor.ini'
+- 121612: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=589 file='Data\INI\Locomotor.ini'
+- 121629: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=609 file='Data\INI\Locomotor.ini'
+- 121657: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=642 file='Data\INI\Locomotor.ini'
+- 121683: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=671 file='Data\INI\Locomotor.ini'
+- 121709: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=700 file='Data\INI\Locomotor.ini'
+- 121732: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=726 file='Data\INI\Locomotor.ini'
+- 121755: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=752 file='Data\INI\Locomotor.ini'
+- 121768: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=767 file='Data\INI\Locomotor.ini'
+- 121793: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=795 file='Data\INI\Locomotor.ini'
+- 121821: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=826 file='Data\INI\Locomotor.ini'
+- 121844: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=852 file='Data\INI\Locomotor.ini'
+- 121867: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=878 file='Data\INI\Locomotor.ini'
+- 121881: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=895 file='Data\INI\Locomotor.ini'
+- 121897: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=914 file='Data\INI\Locomotor.ini'
+- 121913: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=933 file='Data\INI\Locomotor.ini'
+- 121928: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=951 file='Data\INI\Locomotor.ini'
+- 121942: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=968 file='Data\INI\Locomotor.ini'
+- 121957: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=986 file='Data\INI\Locomotor.ini'
+- 121971: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1003 file='Data\INI\Locomotor.ini'
+- 121985: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1020 file='Data\INI\Locomotor.ini'
+- 121999: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1037 file='Data\INI\Locomotor.ini'
+- 122014: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1055 file='Data\INI\Locomotor.ini'
+- 122029: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1073 file='Data\INI\Locomotor.ini'
+- 122045: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1092 file='Data\INI\Locomotor.ini'
+- 122060: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1110 file='Data\INI\Locomotor.ini'
+- 122074: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1127 file='Data\INI\Locomotor.ini'
+- 122091: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1147 file='Data\INI\Locomotor.ini'
+- 122108: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1167 file='Data\INI\Locomotor.ini'
+- 122120: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1182 file='Data\INI\Locomotor.ini'
+- 122132: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1197 file='Data\INI\Locomotor.ini'
+- 122146: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1215 file='Data\INI\Locomotor.ini'
+- 122158: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1230 file='Data\INI\Locomotor.ini'
+- 122170: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1245 file='Data\INI\Locomotor.ini'
+- 122182: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1260 file='Data\INI\Locomotor.ini'
+- 122207: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1288 file='Data\INI\Locomotor.ini'
+- 122220: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1304 file='Data\INI\Locomotor.ini'
+- 122232: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1319 file='Data\INI\Locomotor.ini'
+- 122243: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1333 file='Data\INI\Locomotor.ini'
+- 122258: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1351 file='Data\INI\Locomotor.ini'
+- 122269: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1365 file='Data\INI\Locomotor.ini'
+- 122279: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1378 file='Data\INI\Locomotor.ini'
+- 122301: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1402 file='Data\INI\Locomotor.ini'
+- 122322: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1426 file='Data\INI\Locomotor.ini'
+- 122334: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1441 file='Data\INI\Locomotor.ini'
+- 122346: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1456 file='Data\INI\Locomotor.ini'
+- 122360: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1473 file='Data\INI\Locomotor.ini'
+- 122381: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1497 file='Data\INI\Locomotor.ini'
+- 122394: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1513 file='Data\INI\Locomotor.ini'
+- 122411: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1533 file='Data\INI\Locomotor.ini'
+- 122420: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1545 file='Data\INI\Locomotor.ini'
+- 122429: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1557 file='Data\INI\Locomotor.ini'
+- 122439: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1572 file='Data\INI\Locomotor.ini'
+- 122461: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1597 file='Data\INI\Locomotor.ini'
+- 122483: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1622 file='Data\INI\Locomotor.ini'
+- 122505: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1647 file='Data\INI\Locomotor.ini'
+- 122527: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1672 file='Data\INI\Locomotor.ini'
+- 122554: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1702 file='Data\INI\Locomotor.ini'
+- 122583: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1734 file='Data\INI\Locomotor.ini'
+- 122612: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1766 file='Data\INI\Locomotor.ini'
+- 122634: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1791 file='Data\INI\Locomotor.ini'
+- 122656: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1816 file='Data\INI\Locomotor.ini'
+- 122678: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1841 file='Data\INI\Locomotor.ini'
+- 122701: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1867 file='Data\INI\Locomotor.ini'
+- 122728: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1897 file='Data\INI\Locomotor.ini'
+- 122753: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1925 file='Data\INI\Locomotor.ini'
+- 122778: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1953 file='Data\INI\Locomotor.ini'
+- 122803: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1986 file='Data\INI\Locomotor.ini'
+- 122829: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2015 file='Data\INI\Locomotor.ini'
+- 122856: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2045 file='Data\INI\Locomotor.ini'
+- 122886: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2078 file='Data\INI\Locomotor.ini'
+- 122916: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2111 file='Data\INI\Locomotor.ini'
+- 122946: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2144 file='Data\INI\Locomotor.ini'
+- 122977: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2177 file='Data\INI\Locomotor.ini'
+- 123005: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2208 file='Data\INI\Locomotor.ini'
+- 123034: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2240 file='Data\INI\Locomotor.ini'
+- 123063: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2272 file='Data\INI\Locomotor.ini'
+- 123089: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2301 file='Data\INI\Locomotor.ini'
+- : ... middle matches omitted ...
+- 524864: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 524865: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76e60f10
+- 524907: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 524908: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76830d30
+- 524950: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 524951: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76eb6380
+- 524993: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 524994: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f763164a0
+- 524995: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 524996: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76ef0f10
+- 525035: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525036: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76ea7950
+- 525046: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525047: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76efad50
+- 525057: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525058: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f7674ae70
+- 525076: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525077: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76e60940
+- 525087: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525088: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76e5ed20
+- 525098: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525099: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76ef95e0
+- 525109: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525110: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76ef7330
+- 525120: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525121: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76ef9580
+- 525131: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525132: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76e60790
+- 525142: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525143: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76e60040
+- 525153: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525154: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76323220
+- 525168: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525169: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f00570
+- 525179: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525180: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76e60640
+- 525190: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525191: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76e60190
+- 525233: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525234: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76e60f10
+- 525276: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525277: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76830d30
+- 525319: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525320: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76eb6380
+- 525362: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525363: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76ef0f10
+- 525364: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525365: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f763164a0
+- 525380: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 525381: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76ef0d30
+### Vulkan: 5,176 matching lines
+- 121100: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=9 file='Data\INI\Locomotor.ini'
+- 121125: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=37 file='Data\INI\Locomotor.ini'
+- 121143: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=58 file='Data\INI\Locomotor.ini'
+- 121165: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=83 file='Data\INI\Locomotor.ini'
+- 121189: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=110 file='Data\INI\Locomotor.ini'
+- 121218: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=142 file='Data\INI\Locomotor.ini'
+- 121241: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=168 file='Data\INI\Locomotor.ini'
+- 121266: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=196 file='Data\INI\Locomotor.ini'
+- 121291: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=224 file='Data\INI\Locomotor.ini'
+- 121313: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=249 file='Data\INI\Locomotor.ini'
+- 121341: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=280 file='Data\INI\Locomotor.ini'
+- 121364: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=306 file='Data\INI\Locomotor.ini'
+- 121387: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=332 file='Data\INI\Locomotor.ini'
+- 121400: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=348 file='Data\INI\Locomotor.ini'
+- 121423: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=374 file='Data\INI\Locomotor.ini'
+- 121446: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=400 file='Data\INI\Locomotor.ini'
+- 121473: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=430 file='Data\INI\Locomotor.ini'
+- 121500: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=460 file='Data\INI\Locomotor.ini'
+- 121527: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=490 file='Data\INI\Locomotor.ini'
+- 121544: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=510 file='Data\INI\Locomotor.ini'
+- 121560: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=529 file='Data\INI\Locomotor.ini'
+- 121578: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=550 file='Data\INI\Locomotor.ini'
+- 121593: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=568 file='Data\INI\Locomotor.ini'
+- 121611: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=589 file='Data\INI\Locomotor.ini'
+- 121628: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=609 file='Data\INI\Locomotor.ini'
+- 121656: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=642 file='Data\INI\Locomotor.ini'
+- 121682: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=671 file='Data\INI\Locomotor.ini'
+- 121708: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=700 file='Data\INI\Locomotor.ini'
+- 121731: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=726 file='Data\INI\Locomotor.ini'
+- 121754: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=752 file='Data\INI\Locomotor.ini'
+- 121767: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=767 file='Data\INI\Locomotor.ini'
+- 121792: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=795 file='Data\INI\Locomotor.ini'
+- 121820: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=826 file='Data\INI\Locomotor.ini'
+- 121843: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=852 file='Data\INI\Locomotor.ini'
+- 121866: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=878 file='Data\INI\Locomotor.ini'
+- 121880: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=895 file='Data\INI\Locomotor.ini'
+- 121896: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=914 file='Data\INI\Locomotor.ini'
+- 121912: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=933 file='Data\INI\Locomotor.ini'
+- 121927: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=951 file='Data\INI\Locomotor.ini'
+- 121941: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=968 file='Data\INI\Locomotor.ini'
+- 121956: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=986 file='Data\INI\Locomotor.ini'
+- 121970: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1003 file='Data\INI\Locomotor.ini'
+- 121984: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1020 file='Data\INI\Locomotor.ini'
+- 121998: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1037 file='Data\INI\Locomotor.ini'
+- 122013: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1055 file='Data\INI\Locomotor.ini'
+- 122028: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1073 file='Data\INI\Locomotor.ini'
+- 122044: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1092 file='Data\INI\Locomotor.ini'
+- 122059: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1110 file='Data\INI\Locomotor.ini'
+- 122073: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1127 file='Data\INI\Locomotor.ini'
+- 122090: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1147 file='Data\INI\Locomotor.ini'
+- 122107: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1167 file='Data\INI\Locomotor.ini'
+- 122119: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1182 file='Data\INI\Locomotor.ini'
+- 122131: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1197 file='Data\INI\Locomotor.ini'
+- 122145: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1215 file='Data\INI\Locomotor.ini'
+- 122157: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1230 file='Data\INI\Locomotor.ini'
+- 122169: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1245 file='Data\INI\Locomotor.ini'
+- 122181: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1260 file='Data\INI\Locomotor.ini'
+- 122206: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1288 file='Data\INI\Locomotor.ini'
+- 122219: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1304 file='Data\INI\Locomotor.ini'
+- 122231: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1319 file='Data\INI\Locomotor.ini'
+- 122242: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1333 file='Data\INI\Locomotor.ini'
+- 122257: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1351 file='Data\INI\Locomotor.ini'
+- 122268: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1365 file='Data\INI\Locomotor.ini'
+- 122278: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1378 file='Data\INI\Locomotor.ini'
+- 122300: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1402 file='Data\INI\Locomotor.ini'
+- 122321: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1426 file='Data\INI\Locomotor.ini'
+- 122333: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1441 file='Data\INI\Locomotor.ini'
+- 122345: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1456 file='Data\INI\Locomotor.ini'
+- 122359: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1473 file='Data\INI\Locomotor.ini'
+- 122380: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1497 file='Data\INI\Locomotor.ini'
+- 122393: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1513 file='Data\INI\Locomotor.ini'
+- 122410: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1533 file='Data\INI\Locomotor.ini'
+- 122419: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1545 file='Data\INI\Locomotor.ini'
+- 122428: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1557 file='Data\INI\Locomotor.ini'
+- 122438: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1572 file='Data\INI\Locomotor.ini'
+- 122460: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1597 file='Data\INI\Locomotor.ini'
+- 122482: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1622 file='Data\INI\Locomotor.ini'
+- 122504: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1647 file='Data\INI\Locomotor.ini'
+- 122526: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1672 file='Data\INI\Locomotor.ini'
+- 122553: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1702 file='Data\INI\Locomotor.ini'
+- 122582: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1734 file='Data\INI\Locomotor.ini'
+- 122611: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1766 file='Data\INI\Locomotor.ini'
+- 122633: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1791 file='Data\INI\Locomotor.ini'
+- 122655: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1816 file='Data\INI\Locomotor.ini'
+- 122677: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1841 file='Data\INI\Locomotor.ini'
+- 122700: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1867 file='Data\INI\Locomotor.ini'
+- 122727: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1897 file='Data\INI\Locomotor.ini'
+- 122752: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1925 file='Data\INI\Locomotor.ini'
+- 122777: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1953 file='Data\INI\Locomotor.ini'
+- 122802: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=1986 file='Data\INI\Locomotor.ini'
+- 122828: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2015 file='Data\INI\Locomotor.ini'
+- 122855: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2045 file='Data\INI\Locomotor.ini'
+- 122885: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2078 file='Data\INI\Locomotor.ini'
+- 122915: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2111 file='Data\INI\Locomotor.ini'
+- 122945: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2144 file='Data\INI\Locomotor.ini'
+- 122976: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2177 file='Data\INI\Locomotor.ini'
+- 123004: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2208 file='Data\INI\Locomotor.ini'
+- 123033: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2240 file='Data\INI\Locomotor.ini'
+- 123062: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2272 file='Data\INI\Locomotor.ini'
+- 123088: [GX-TRACE] DEBUG-INI: field start field='Surfaces' line=2301 file='Data\INI\Locomotor.ini'
+- : ... middle matches omitted ...
+- 461383: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461384: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40800
+- 461385: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461386: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+- 461387: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461388: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+- 461389: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461390: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40950
+- 461457: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461458: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40950
+- 461459: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461460: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f300
+- 461461: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461462: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40650
+- 461463: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461464: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+- 461465: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461466: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+- 461532: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461533: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+- 461534: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461535: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+- 461536: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461537: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40650
+- 461538: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461539: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f300
+- 461540: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461541: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40950
+- 461607: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461608: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40950
+- 461609: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461610: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f300
+- 461611: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461612: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f40650
+- 461613: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461614: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3e6d0
+- 461615: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461616: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+- 461685: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461686: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76f3f960
+- 461687: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461688: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f7630b8b0
+- 461689: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461690: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f7630b6d0
+- 461691: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461692: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f7630bb80
+- 461693: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461694: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76306510
+- 461732: [GX-TRACE] Allocate_New_Surface: about to create SurfaceClass size=64
+- 461733: [GX-TRACE] Allocate_New_Surface: SurfaceClass created=0xb400006f76effdf0
+
+## shader / pipeline
+### GLES: 1,593 matching lines
+- 4: INFO: dxvk_hud.txt found -- DXVK HUD enabled (DXVK_HUD=fps,drawcalls,submissions,pipelines)
+- 111: [gxbig] loaded: ./ShadersZH.big
+- 129: [gxbig] loaded: /storage/emulated/0/Download/Command and Conquer - Generals/Generals (BASE FOLDER)/shaders.big
+- 28087: [GX-TRACE] DEBUG-INI: field start field='Shader' line=18 file='Data\INI\ParticleSystem.ini'
+- 28118: [GX-TRACE] DEBUG-INI: field start field='Shader' line=51 file='Data\INI\ParticleSystem.ini'
+- 28149: [GX-TRACE] DEBUG-INI: field start field='Shader' line=84 file='Data\INI\ParticleSystem.ini'
+- 28180: [GX-TRACE] DEBUG-INI: field start field='Shader' line=117 file='Data\INI\ParticleSystem.ini'
+- 28213: [GX-TRACE] DEBUG-INI: field start field='Shader' line=152 file='Data\INI\ParticleSystem.ini'
+- 28246: [GX-TRACE] DEBUG-INI: field start field='Shader' line=187 file='Data\INI\ParticleSystem.ini'
+- 28279: [GX-TRACE] DEBUG-INI: field start field='Shader' line=222 file='Data\INI\ParticleSystem.ini'
+- 28313: [GX-TRACE] DEBUG-INI: field start field='Shader' line=258 file='Data\INI\ParticleSystem.ini'
+- 28347: [GX-TRACE] DEBUG-INI: field start field='Shader' line=294 file='Data\INI\ParticleSystem.ini'
+- 28381: [GX-TRACE] DEBUG-INI: field start field='Shader' line=330 file='Data\INI\ParticleSystem.ini'
+- 28415: [GX-TRACE] DEBUG-INI: field start field='Shader' line=366 file='Data\INI\ParticleSystem.ini'
+- 28449: [GX-TRACE] DEBUG-INI: field start field='Shader' line=402 file='Data\INI\ParticleSystem.ini'
+- 28483: [GX-TRACE] DEBUG-INI: field start field='Shader' line=438 file='Data\INI\ParticleSystem.ini'
+- 28516: [GX-TRACE] DEBUG-INI: field start field='Shader' line=473 file='Data\INI\ParticleSystem.ini'
+- 28549: [GX-TRACE] DEBUG-INI: field start field='Shader' line=508 file='Data\INI\ParticleSystem.ini'
+- 28582: [GX-TRACE] DEBUG-INI: field start field='Shader' line=543 file='Data\INI\ParticleSystem.ini'
+- 28615: [GX-TRACE] DEBUG-INI: field start field='Shader' line=578 file='Data\INI\ParticleSystem.ini'
+- 28650: [GX-TRACE] DEBUG-INI: field start field='Shader' line=615 file='Data\INI\ParticleSystem.ini'
+- 28685: [GX-TRACE] DEBUG-INI: field start field='Shader' line=652 file='Data\INI\ParticleSystem.ini'
+- 28721: [GX-TRACE] DEBUG-INI: field start field='Shader' line=690 file='Data\INI\ParticleSystem.ini'
+- 28757: [GX-TRACE] DEBUG-INI: field start field='Shader' line=728 file='Data\INI\ParticleSystem.ini'
+- 28792: [GX-TRACE] DEBUG-INI: field start field='Shader' line=765 file='Data\INI\ParticleSystem.ini'
+- 28825: [GX-TRACE] DEBUG-INI: field start field='Shader' line=800 file='Data\INI\ParticleSystem.ini'
+- 28858: [GX-TRACE] DEBUG-INI: field start field='Shader' line=835 file='Data\INI\ParticleSystem.ini'
+- 28893: [GX-TRACE] DEBUG-INI: field start field='Shader' line=872 file='Data\INI\ParticleSystem.ini'
+- 28929: [GX-TRACE] DEBUG-INI: field start field='Shader' line=910 file='Data\INI\ParticleSystem.ini'
+- 28965: [GX-TRACE] DEBUG-INI: field start field='Shader' line=948 file='Data\INI\ParticleSystem.ini'
+- 29000: [GX-TRACE] DEBUG-INI: field start field='Shader' line=985 file='Data\INI\ParticleSystem.ini'
+- 29033: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1020 file='Data\INI\ParticleSystem.ini'
+- 29068: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1057 file='Data\INI\ParticleSystem.ini'
+- 29102: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1093 file='Data\INI\ParticleSystem.ini'
+- 29135: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1128 file='Data\INI\ParticleSystem.ini'
+- 29168: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1163 file='Data\INI\ParticleSystem.ini'
+- 29201: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1198 file='Data\INI\ParticleSystem.ini'
+- 29237: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1236 file='Data\INI\ParticleSystem.ini'
+- 29271: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1272 file='Data\INI\ParticleSystem.ini'
+- 29304: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1307 file='Data\INI\ParticleSystem.ini'
+- 29337: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1342 file='Data\INI\ParticleSystem.ini'
+- 29370: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1377 file='Data\INI\ParticleSystem.ini'
+- 29404: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1413 file='Data\INI\ParticleSystem.ini'
+- 29434: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1445 file='Data\INI\ParticleSystem.ini'
+- 29466: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1479 file='Data\INI\ParticleSystem.ini'
+- 29500: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1515 file='Data\INI\ParticleSystem.ini'
+- 29531: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1547 file='Data\INI\ParticleSystem.ini'
+- 29564: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1582 file='Data\INI\ParticleSystem.ini'
+- 29601: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1621 file='Data\INI\ParticleSystem.ini'
+- 29635: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1657 file='Data\INI\ParticleSystem.ini'
+- 29701: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1727 file='Data\INI\ParticleSystem.ini'
+- 29734: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1762 file='Data\INI\ParticleSystem.ini'
+- 29767: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1797 file='Data\INI\ParticleSystem.ini'
+- 29799: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1831 file='Data\INI\ParticleSystem.ini'
+- 29840: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1874 file='Data\INI\ParticleSystem.ini'
+- 29880: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1916 file='Data\INI\ParticleSystem.ini'
+- 29912: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1950 file='Data\INI\ParticleSystem.ini'
+- 29946: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1986 file='Data\INI\ParticleSystem.ini'
+- 29978: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2020 file='Data\INI\ParticleSystem.ini'
+- 30011: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2055 file='Data\INI\ParticleSystem.ini'
+- 30044: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2090 file='Data\INI\ParticleSystem.ini'
+- 30078: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2126 file='Data\INI\ParticleSystem.ini'
+- 30113: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2163 file='Data\INI\ParticleSystem.ini'
+- 30146: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2198 file='Data\INI\ParticleSystem.ini'
+- 30178: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2232 file='Data\INI\ParticleSystem.ini'
+- 30212: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2268 file='Data\INI\ParticleSystem.ini'
+- 30246: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2304 file='Data\INI\ParticleSystem.ini'
+- 30280: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2340 file='Data\INI\ParticleSystem.ini'
+- 30314: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2376 file='Data\INI\ParticleSystem.ini'
+- 30346: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2410 file='Data\INI\ParticleSystem.ini'
+- 30377: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2443 file='Data\INI\ParticleSystem.ini'
+- 30412: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2480 file='Data\INI\ParticleSystem.ini'
+- 30445: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2515 file='Data\INI\ParticleSystem.ini'
+- 30478: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2550 file='Data\INI\ParticleSystem.ini'
+- 30513: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2587 file='Data\INI\ParticleSystem.ini'
+- 30546: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2622 file='Data\INI\ParticleSystem.ini'
+- 30579: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2657 file='Data\INI\ParticleSystem.ini'
+- 30612: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2692 file='Data\INI\ParticleSystem.ini'
+- 30647: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2729 file='Data\INI\ParticleSystem.ini'
+- 30682: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2766 file='Data\INI\ParticleSystem.ini'
+- 30717: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2803 file='Data\INI\ParticleSystem.ini'
+- 30752: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2840 file='Data\INI\ParticleSystem.ini'
+- 30787: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2877 file='Data\INI\ParticleSystem.ini'
+- 30822: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2914 file='Data\INI\ParticleSystem.ini'
+- 30859: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2953 file='Data\INI\ParticleSystem.ini'
+- 30896: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2992 file='Data\INI\ParticleSystem.ini'
+- 30933: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3031 file='Data\INI\ParticleSystem.ini'
+- 30967: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3067 file='Data\INI\ParticleSystem.ini'
+- 31001: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3103 file='Data\INI\ParticleSystem.ini'
+- 31035: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3139 file='Data\INI\ParticleSystem.ini'
+- 31069: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3175 file='Data\INI\ParticleSystem.ini'
+- 31103: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3211 file='Data\INI\ParticleSystem.ini'
+- 31137: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3247 file='Data\INI\ParticleSystem.ini'
+- 31173: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3285 file='Data\INI\ParticleSystem.ini'
+- 31209: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3323 file='Data\INI\ParticleSystem.ini'
+- 31246: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3361 file='Data\INI\ParticleSystem.ini'
+- 31282: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3399 file='Data\INI\ParticleSystem.ini'
+- 31318: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3437 file='Data\INI\ParticleSystem.ini'
+- 31354: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3475 file='Data\INI\ParticleSystem.ini'
+- 31391: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3514 file='Data\INI\ParticleSystem.ini'
+- : ... middle matches omitted ...
+- 79929: [GX-TRACE] DEBUG-INI: field start field='Shader' line=54914 file='Data\INI\ParticleSystem.ini'
+- 79959: [GX-TRACE] DEBUG-INI: field start field='Shader' line=54946 file='Data\INI\ParticleSystem.ini'
+- 79993: [GX-TRACE] DEBUG-INI: field start field='Shader' line=54982 file='Data\INI\ParticleSystem.ini'
+- 80025: [GX-TRACE] DEBUG-INI: field start field='Shader' line=55016 file='Data\INI\ParticleSystem.ini'
+- 80061: [GX-TRACE] DEBUG-INI: field start field='Shader' line=55054 file='Data\INI\ParticleSystem.ini'
+- 80092: [GX-TRACE] DEBUG-INI: field start field='Shader' line=55087 file='Data\INI\ParticleSystem.ini'
+- 80126: [GX-TRACE] DEBUG-INI: field start field='Shader' line=55123 file='Data\INI\ParticleSystem.ini'
+- 80159: [GX-TRACE] DEBUG-INI: field start field='Shader' line=55158 file='Data\INI\ParticleSystem.ini'
+- 80198: [GX-TRACE] DEBUG-INI: field start field='Shader' line=55199 file='Data\INI\ParticleSystem.ini'
+- 80235: [GX-TRACE] DEBUG-INI: field start field='Shader' line=55238 file='Data\INI\ParticleSystem.ini'
+- 80272: [GX-TRACE] DEBUG-INI: field start field='Shader' line=55277 file='Data\INI\ParticleSystem.ini'
+- 80311: [GX-TRACE] DEBUG-INI: field start field='Shader' line=55318 file='Data\INI\ParticleSystem.ini'
+- 80345: [GX-TRACE] DEBUG-INI: field start field='Shader' line=55354 file='Data\INI\ParticleSystem.ini'
+- 284046: [INI] load('Data\INI\Object\civilian\props\canvassunshader.ini') START
+- 284047: [INI] load - calling prepFile('Data\INI\Object\civilian\props\canvassunshader.ini') START
+- 284049: [GX-TRACE] DEBUG-INI: block start token='ObjectReskin' line=2 file='Data\INI\Object\civilian\props\canvassunshader.ini'
+- 284050: [GX-TRACE] DEBUG-INI: field start field='Draw' line=5 file='Data\INI\Object\civilian\props\canvassunshader.ini'
+- 284051: [GX-TRACE] DEBUG-INI: field start field='DefaultConditionState' line=6 file='Data\INI\Object\civilian\props\canvassunshader.ini'
+- 284052: [GX-TRACE] DEBUG-INI: field start field='Model' line=7 file='Data\INI\Object\civilian\props\canvassunshader.ini'
+- 284053: [GX-TRACE] DEBUG-INI: field start field='ConditionState' line=9 file='Data\INI\Object\civilian\props\canvassunshader.ini'
+- 284054: [GX-TRACE] DEBUG-INI: field start field='Model' line=10 file='Data\INI\Object\civilian\props\canvassunshader.ini'
+- 284055: [GX-TRACE] DEBUG-INI: field start field='ConditionState' line=12 file='Data\INI\Object\civilian\props\canvassunshader.ini'
+- 284056: [GX-TRACE] DEBUG-INI: field start field='Model' line=13 file='Data\INI\Object\civilian\props\canvassunshader.ini'
+- 284057: [GX-TRACE] DEBUG-INI: field start field='ConditionState' line=15 file='Data\INI\Object\civilian\props\canvassunshader.ini'
+- 284058: [GX-TRACE] DEBUG-INI: field start field='Model' line=16 file='Data\INI\Object\civilian\props\canvassunshader.ini'
+- 284060: [INI] load('Data\INI\Object\civilian\props\canvassunshader.ini') END
+- 368789: [GX-TRACE] DEBUG-INI: field start field='Shader' line=258 file='Data\INI\Object\nature\0naturecore.ini'
+- 368822: [GX-TRACE] DEBUG-INI: field start field='Shader' line=294 file='Data\INI\Object\nature\0naturecore.ini'
+- 368856: [GX-TRACE] DEBUG-INI: field start field='Shader' line=330 file='Data\INI\Object\nature\0naturecore.ini'
+- 368890: [GX-TRACE] DEBUG-INI: field start field='Shader' line=366 file='Data\INI\Object\nature\0naturecore.ini'
+- 368923: [GX-TRACE] DEBUG-INI: field start field='Shader' line=401 file='Data\INI\Object\nature\0naturecore.ini'
+- 368956: [GX-TRACE] DEBUG-INI: field start field='Shader' line=436 file='Data\INI\Object\nature\0naturecore.ini'
+- 368989: [GX-TRACE] DEBUG-INI: field start field='Shader' line=471 file='Data\INI\Object\nature\0naturecore.ini'
+- 369023: [GX-TRACE] DEBUG-INI: field start field='Shader' line=507 file='Data\INI\Object\nature\0naturecore.ini'
+- 369057: [GX-TRACE] DEBUG-INI: field start field='Shader' line=543 file='Data\INI\Object\nature\0naturecore.ini'
+- 369091: [GX-TRACE] DEBUG-INI: field start field='Shader' line=579 file='Data\INI\Object\nature\0naturecore.ini'
+- 369125: [GX-TRACE] DEBUG-INI: field start field='Shader' line=615 file='Data\INI\Object\nature\0naturecore.ini'
+- 369159: [GX-TRACE] DEBUG-INI: field start field='Shader' line=651 file='Data\INI\Object\nature\0naturecore.ini'
+- 369193: [GX-TRACE] DEBUG-INI: field start field='Shader' line=687 file='Data\INI\Object\nature\0naturecore.ini'
+- 369227: [GX-TRACE] DEBUG-INI: field start field='Shader' line=723 file='Data\INI\Object\nature\0naturecore.ini'
+- 369261: [GX-TRACE] DEBUG-INI: field start field='Shader' line=759 file='Data\INI\Object\nature\0naturecore.ini'
+- 369295: [GX-TRACE] DEBUG-INI: field start field='Shader' line=795 file='Data\INI\Object\nature\0naturecore.ini'
+- 369329: [GX-TRACE] DEBUG-INI: field start field='Shader' line=831 file='Data\INI\Object\nature\0naturecore.ini'
+- 369363: [GX-TRACE] DEBUG-INI: field start field='Shader' line=867 file='Data\INI\Object\nature\0naturecore.ini'
+- 369397: [GX-TRACE] DEBUG-INI: field start field='Shader' line=903 file='Data\INI\Object\nature\0naturecore.ini'
+- 369429: [GX-TRACE] DEBUG-INI: field start field='Shader' line=937 file='Data\INI\Object\nature\0naturecore.ini'
+- 369464: [GX-TRACE] DEBUG-INI: field start field='Shader' line=974 file='Data\INI\Object\nature\0naturecore.ini'
+- 398793: [GX-FILTER] shaderManager: chipset=0 renderToTexture=0 bw=0x0 motionBlur=0x0 crossFade=0x0
+- 426639: [GX-FILTER] shaderManager: chipset=0 renderToTexture=0 bw=0x0 motionBlur=0x0 crossFade=0x0
+- 432483: [GX-TERRAIN] shader=3 passes=3 cloudMap=1 lightMap=1 night=1 cloudTex=TSCloudMed.tga (loaded) noiseTex=TSNoiseUrb.tga
+### Vulkan: 1,658 matching lines
+- 4: INFO: dxvk_hud.txt found -- DXVK HUD enabled (DXVK_HUD=fps,drawcalls,submissions,pipelines)
+- 111: [gxbig] loaded: ./ShadersZH.big
+- 129: [gxbig] loaded: /storage/emulated/0/Download/Command and Conquer - Generals/Generals (BASE FOLDER)/shaders.big
+- 28086: [GX-TRACE] DEBUG-INI: field start field='Shader' line=18 file='Data\INI\ParticleSystem.ini'
+- 28117: [GX-TRACE] DEBUG-INI: field start field='Shader' line=51 file='Data\INI\ParticleSystem.ini'
+- 28148: [GX-TRACE] DEBUG-INI: field start field='Shader' line=84 file='Data\INI\ParticleSystem.ini'
+- 28179: [GX-TRACE] DEBUG-INI: field start field='Shader' line=117 file='Data\INI\ParticleSystem.ini'
+- 28212: [GX-TRACE] DEBUG-INI: field start field='Shader' line=152 file='Data\INI\ParticleSystem.ini'
+- 28245: [GX-TRACE] DEBUG-INI: field start field='Shader' line=187 file='Data\INI\ParticleSystem.ini'
+- 28278: [GX-TRACE] DEBUG-INI: field start field='Shader' line=222 file='Data\INI\ParticleSystem.ini'
+- 28312: [GX-TRACE] DEBUG-INI: field start field='Shader' line=258 file='Data\INI\ParticleSystem.ini'
+- 28346: [GX-TRACE] DEBUG-INI: field start field='Shader' line=294 file='Data\INI\ParticleSystem.ini'
+- 28380: [GX-TRACE] DEBUG-INI: field start field='Shader' line=330 file='Data\INI\ParticleSystem.ini'
+- 28414: [GX-TRACE] DEBUG-INI: field start field='Shader' line=366 file='Data\INI\ParticleSystem.ini'
+- 28448: [GX-TRACE] DEBUG-INI: field start field='Shader' line=402 file='Data\INI\ParticleSystem.ini'
+- 28482: [GX-TRACE] DEBUG-INI: field start field='Shader' line=438 file='Data\INI\ParticleSystem.ini'
+- 28515: [GX-TRACE] DEBUG-INI: field start field='Shader' line=473 file='Data\INI\ParticleSystem.ini'
+- 28548: [GX-TRACE] DEBUG-INI: field start field='Shader' line=508 file='Data\INI\ParticleSystem.ini'
+- 28581: [GX-TRACE] DEBUG-INI: field start field='Shader' line=543 file='Data\INI\ParticleSystem.ini'
+- 28614: [GX-TRACE] DEBUG-INI: field start field='Shader' line=578 file='Data\INI\ParticleSystem.ini'
+- 28649: [GX-TRACE] DEBUG-INI: field start field='Shader' line=615 file='Data\INI\ParticleSystem.ini'
+- 28684: [GX-TRACE] DEBUG-INI: field start field='Shader' line=652 file='Data\INI\ParticleSystem.ini'
+- 28720: [GX-TRACE] DEBUG-INI: field start field='Shader' line=690 file='Data\INI\ParticleSystem.ini'
+- 28756: [GX-TRACE] DEBUG-INI: field start field='Shader' line=728 file='Data\INI\ParticleSystem.ini'
+- 28791: [GX-TRACE] DEBUG-INI: field start field='Shader' line=765 file='Data\INI\ParticleSystem.ini'
+- 28824: [GX-TRACE] DEBUG-INI: field start field='Shader' line=800 file='Data\INI\ParticleSystem.ini'
+- 28857: [GX-TRACE] DEBUG-INI: field start field='Shader' line=835 file='Data\INI\ParticleSystem.ini'
+- 28892: [GX-TRACE] DEBUG-INI: field start field='Shader' line=872 file='Data\INI\ParticleSystem.ini'
+- 28928: [GX-TRACE] DEBUG-INI: field start field='Shader' line=910 file='Data\INI\ParticleSystem.ini'
+- 28964: [GX-TRACE] DEBUG-INI: field start field='Shader' line=948 file='Data\INI\ParticleSystem.ini'
+- 28999: [GX-TRACE] DEBUG-INI: field start field='Shader' line=985 file='Data\INI\ParticleSystem.ini'
+- 29032: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1020 file='Data\INI\ParticleSystem.ini'
+- 29067: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1057 file='Data\INI\ParticleSystem.ini'
+- 29101: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1093 file='Data\INI\ParticleSystem.ini'
+- 29134: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1128 file='Data\INI\ParticleSystem.ini'
+- 29167: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1163 file='Data\INI\ParticleSystem.ini'
+- 29200: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1198 file='Data\INI\ParticleSystem.ini'
+- 29236: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1236 file='Data\INI\ParticleSystem.ini'
+- 29270: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1272 file='Data\INI\ParticleSystem.ini'
+- 29303: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1307 file='Data\INI\ParticleSystem.ini'
+- 29336: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1342 file='Data\INI\ParticleSystem.ini'
+- 29369: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1377 file='Data\INI\ParticleSystem.ini'
+- 29403: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1413 file='Data\INI\ParticleSystem.ini'
+- 29433: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1445 file='Data\INI\ParticleSystem.ini'
+- 29465: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1479 file='Data\INI\ParticleSystem.ini'
+- 29499: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1515 file='Data\INI\ParticleSystem.ini'
+- 29530: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1547 file='Data\INI\ParticleSystem.ini'
+- 29563: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1582 file='Data\INI\ParticleSystem.ini'
+- 29600: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1621 file='Data\INI\ParticleSystem.ini'
+- 29634: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1657 file='Data\INI\ParticleSystem.ini'
+- 29700: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1727 file='Data\INI\ParticleSystem.ini'
+- 29733: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1762 file='Data\INI\ParticleSystem.ini'
+- 29766: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1797 file='Data\INI\ParticleSystem.ini'
+- 29798: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1831 file='Data\INI\ParticleSystem.ini'
+- 29839: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1874 file='Data\INI\ParticleSystem.ini'
+- 29879: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1916 file='Data\INI\ParticleSystem.ini'
+- 29911: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1950 file='Data\INI\ParticleSystem.ini'
+- 29945: [GX-TRACE] DEBUG-INI: field start field='Shader' line=1986 file='Data\INI\ParticleSystem.ini'
+- 29977: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2020 file='Data\INI\ParticleSystem.ini'
+- 30010: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2055 file='Data\INI\ParticleSystem.ini'
+- 30043: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2090 file='Data\INI\ParticleSystem.ini'
+- 30077: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2126 file='Data\INI\ParticleSystem.ini'
+- 30112: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2163 file='Data\INI\ParticleSystem.ini'
+- 30145: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2198 file='Data\INI\ParticleSystem.ini'
+- 30177: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2232 file='Data\INI\ParticleSystem.ini'
+- 30211: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2268 file='Data\INI\ParticleSystem.ini'
+- 30245: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2304 file='Data\INI\ParticleSystem.ini'
+- 30279: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2340 file='Data\INI\ParticleSystem.ini'
+- 30313: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2376 file='Data\INI\ParticleSystem.ini'
+- 30345: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2410 file='Data\INI\ParticleSystem.ini'
+- 30376: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2443 file='Data\INI\ParticleSystem.ini'
+- 30411: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2480 file='Data\INI\ParticleSystem.ini'
+- 30444: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2515 file='Data\INI\ParticleSystem.ini'
+- 30477: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2550 file='Data\INI\ParticleSystem.ini'
+- 30512: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2587 file='Data\INI\ParticleSystem.ini'
+- 30545: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2622 file='Data\INI\ParticleSystem.ini'
+- 30578: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2657 file='Data\INI\ParticleSystem.ini'
+- 30611: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2692 file='Data\INI\ParticleSystem.ini'
+- 30646: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2729 file='Data\INI\ParticleSystem.ini'
+- 30681: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2766 file='Data\INI\ParticleSystem.ini'
+- 30716: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2803 file='Data\INI\ParticleSystem.ini'
+- 30751: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2840 file='Data\INI\ParticleSystem.ini'
+- 30786: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2877 file='Data\INI\ParticleSystem.ini'
+- 30821: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2914 file='Data\INI\ParticleSystem.ini'
+- 30858: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2953 file='Data\INI\ParticleSystem.ini'
+- 30895: [GX-TRACE] DEBUG-INI: field start field='Shader' line=2992 file='Data\INI\ParticleSystem.ini'
+- 30932: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3031 file='Data\INI\ParticleSystem.ini'
+- 30966: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3067 file='Data\INI\ParticleSystem.ini'
+- 31000: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3103 file='Data\INI\ParticleSystem.ini'
+- 31034: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3139 file='Data\INI\ParticleSystem.ini'
+- 31068: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3175 file='Data\INI\ParticleSystem.ini'
+- 31102: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3211 file='Data\INI\ParticleSystem.ini'
+- 31136: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3247 file='Data\INI\ParticleSystem.ini'
+- 31172: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3285 file='Data\INI\ParticleSystem.ini'
+- 31208: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3323 file='Data\INI\ParticleSystem.ini'
+- 31245: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3361 file='Data\INI\ParticleSystem.ini'
+- 31281: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3399 file='Data\INI\ParticleSystem.ini'
+- 31317: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3437 file='Data\INI\ParticleSystem.ini'
+- 31353: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3475 file='Data\INI\ParticleSystem.ini'
+- 31390: [GX-TRACE] DEBUG-INI: field start field='Shader' line=3514 file='Data\INI\ParticleSystem.ini'
+- : ... middle matches omitted ...
+- 398914: [ASSET_FAIL] Failed to create PIXEL shader: original='shaders\terrain.pso' hr=0x8876086c
+- 398915: [DEBUG] Failed to create shader
+- 398917: [ASSET_LOAD] Attempting to load shader (PIXEL): file='shaders\roadnoise2.pso'
+- 398918: [ASSET_PATH] Original: 'shaders\roadnoise2.pso' -> Normalized: 'shaders/roadnoise2.pso'
+- 398919: [ASSET_LOAD] File found: path='shaders/roadnoise2.pso' size=80 bytes
+- 398920: [ASSET_FAIL] Failed to create PIXEL shader: original='shaders\roadnoise2.pso' hr=0x8876086c
+- 398921: [DEBUG] Failed to create shader
+- 398923: [ASSET_LOAD] Attempting to load shader (PIXEL): file='shaders\fterrain.pso'
+- 398924: [ASSET_PATH] Original: 'shaders\fterrain.pso' -> Normalized: 'shaders/fterrain.pso'
+- 398925: [ASSET_LOAD] File found: path='shaders/fterrain.pso' size=56 bytes
+- 398926: [ASSET_FAIL] Failed to create PIXEL shader: original='shaders\fterrain.pso' hr=0x8876086c
+- 398927: [DEBUG] Failed to create shader
+- 398929: [ASSET_LOAD] Attempting to load shader (PIXEL): file='shaders\monochrome.pso'
+- 398930: [ASSET_PATH] Original: 'shaders\monochrome.pso' -> Normalized: 'shaders/monochrome.pso'
+- 398931: [ASSET_LOAD] File found: path='shaders/monochrome.pso' size=68 bytes
+- 398932: [ASSET_FAIL] Failed to create PIXEL shader: original='shaders\monochrome.pso' hr=0x8876086c
+- 398933: [DEBUG] Failed to create shader
+- 398937: [GX-FILTER] shaderManager: chipset=12 renderToTexture=1 bw=0x6ebdeeb9c8 motionBlur=0x6ebdeeba28 crossFade=0x6ebdeeba10
+- 415553: [ASSET_LOAD] Attempting to load shader (VERTEX): file='shaders\Trees.vso'
+- 415554: [ASSET_PATH] Original: 'shaders\Trees.vso' -> Normalized: 'shaders/Trees.vso'
+- 415555: [ASSET_LOAD] File found: path='shaders/Trees.vso' size=168 bytes
+- 415556: [ASSET_FAIL] Failed to create VERTEX shader: original='shaders\Trees.vso' hr=0x8876086c
+- 415557: [DEBUG] Failed to create shader
+- 426795: [ASSET_LOAD] Attempting to load shader (PIXEL): file='shaders\terrain.pso'
+- 426796: [ASSET_PATH] Original: 'shaders\terrain.pso' -> Normalized: 'shaders/terrain.pso'
+- 426797: [ASSET_LOAD] File found: path='shaders/terrain.pso' size=60 bytes
+- 426798: [ASSET_FAIL] Failed to create PIXEL shader: original='shaders\terrain.pso' hr=0x8876086c
+- 426799: [DEBUG] Failed to create shader
+- 426801: [ASSET_LOAD] Attempting to load shader (PIXEL): file='shaders\roadnoise2.pso'
+- 426802: [ASSET_PATH] Original: 'shaders\roadnoise2.pso' -> Normalized: 'shaders/roadnoise2.pso'
+- 426803: [ASSET_LOAD] File found: path='shaders/roadnoise2.pso' size=80 bytes
+- 426804: [ASSET_FAIL] Failed to create PIXEL shader: original='shaders\roadnoise2.pso' hr=0x8876086c
+- 426805: [DEBUG] Failed to create shader
+- 426807: [ASSET_LOAD] Attempting to load shader (PIXEL): file='shaders\fterrain.pso'
+- 426808: [ASSET_PATH] Original: 'shaders\fterrain.pso' -> Normalized: 'shaders/fterrain.pso'
+- 426809: [ASSET_LOAD] File found: path='shaders/fterrain.pso' size=56 bytes
+- 426810: [ASSET_FAIL] Failed to create PIXEL shader: original='shaders\fterrain.pso' hr=0x8876086c
+- 426811: [DEBUG] Failed to create shader
+- 426813: [ASSET_LOAD] Attempting to load shader (PIXEL): file='shaders\monochrome.pso'
+- 426814: [ASSET_PATH] Original: 'shaders\monochrome.pso' -> Normalized: 'shaders/monochrome.pso'
+- 426815: [ASSET_LOAD] File found: path='shaders/monochrome.pso' size=68 bytes
+- 426816: [ASSET_FAIL] Failed to create PIXEL shader: original='shaders\monochrome.pso' hr=0x8876086c
+- 426817: [DEBUG] Failed to create shader
+- 426819: [GX-FILTER] shaderManager: chipset=12 renderToTexture=1 bw=0x6ebdeeb9c8 motionBlur=0x6ebdeeba28 crossFade=0x6ebdeeba10
+- 426821: [ASSET_LOAD] Attempting to load shader (VERTEX): file='shaders\Trees.vso'
+- 426822: [ASSET_PATH] Original: 'shaders\Trees.vso' -> Normalized: 'shaders/Trees.vso'
+- 426823: [ASSET_LOAD] File found: path='shaders/Trees.vso' size=168 bytes
+- 426824: [ASSET_FAIL] Failed to create VERTEX shader: original='shaders\Trees.vso' hr=0x8876086c
+- 426825: [DEBUG] Failed to create shader
+- 431113: [GX-TERRAIN] shader=3 passes=3 cloudMap=1 lightMap=1 night=1 cloudTex=TSCloudMed.tga (loaded) noiseTex=TSNoiseUrb.tga
+
+## errors / failures / crashes
+### GLES: 3,154 matching lines
+- 27811: [GX-TRACE] DEBUG-INI: field start field='TerroristInCarMoveVoice' line=48 file='Data\INI\MiscAudio.ini'
+- 27812: [GX-TRACE] DEBUG-INI: field start field='TerroristInCarAttackVoice' line=50 file='Data\INI\MiscAudio.ini'
+- 27813: [GX-TRACE] DEBUG-INI: field start field='TerroristInCarSelectVoice' line=52 file='Data\INI\MiscAudio.ini'
+- 104298: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2130 file='Data\INI\ObjectCreationList.ini'
+- 104331: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2167 file='Data\INI\ObjectCreationList.ini'
+- 104364: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2204 file='Data\INI\ObjectCreationList.ini'
+- 104397: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2241 file='Data\INI\ObjectCreationList.ini'
+- 104415: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2260 file='Data\INI\ObjectCreationList.ini'
+- 104443: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2292 file='Data\INI\ObjectCreationList.ini'
+- 104461: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2311 file='Data\INI\ObjectCreationList.ini'
+- 104479: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2330 file='Data\INI\ObjectCreationList.ini'
+- 104497: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2349 file='Data\INI\ObjectCreationList.ini'
+- 104525: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2381 file='Data\INI\ObjectCreationList.ini'
+- 104543: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2400 file='Data\INI\ObjectCreationList.ini'
+- 104561: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2419 file='Data\INI\ObjectCreationList.ini'
+- 104579: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2438 file='Data\INI\ObjectCreationList.ini'
+- 104597: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2457 file='Data\INI\ObjectCreationList.ini'
+- 104615: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2476 file='Data\INI\ObjectCreationList.ini'
+- 105306: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=3386 file='Data\INI\ObjectCreationList.ini'
+- 105339: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=3423 file='Data\INI\ObjectCreationList.ini'
+- 105367: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=3455 file='Data\INI\ObjectCreationList.ini'
+- 105385: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=3474 file='Data\INI\ObjectCreationList.ini'
+- 105413: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=3506 file='Data\INI\ObjectCreationList.ini'
+- 105431: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=3525 file='Data\INI\ObjectCreationList.ini'
+- 106198: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4559 file='Data\INI\ObjectCreationList.ini'
+- 106216: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4578 file='Data\INI\ObjectCreationList.ini'
+- 106244: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4610 file='Data\INI\ObjectCreationList.ini'
+- 106262: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4629 file='Data\INI\ObjectCreationList.ini'
+- 106280: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4648 file='Data\INI\ObjectCreationList.ini'
+- 106298: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4667 file='Data\INI\ObjectCreationList.ini'
+- 106326: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4699 file='Data\INI\ObjectCreationList.ini'
+- 106344: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4718 file='Data\INI\ObjectCreationList.ini'
+- 106362: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4737 file='Data\INI\ObjectCreationList.ini'
+- 106380: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4756 file='Data\INI\ObjectCreationList.ini'
+- 106398: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4775 file='Data\INI\ObjectCreationList.ini'
+- 106416: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4794 file='Data\INI\ObjectCreationList.ini'
+- 138950: [INI] load('Data\INI\Object\0generic\specialeffectstraincrashobject.ini') START
+- 138951: [INI] load - calling prepFile('Data\INI\Object\0generic\specialeffectstraincrashobject.ini') START
+- 138953: [GX-TRACE] DEBUG-INI: block start token='Object' line=2 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138954: [GX-TRACE] DEBUG-INI: field start field='Draw' line=5 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138955: [GX-TRACE] DEBUG-INI: field start field='ParticlesAttachedToAnimatedBones' line=6 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138956: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=8 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138957: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=9 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138958: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=10 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138959: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=11 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138960: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=12 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138961: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=13 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138962: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=14 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138963: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=15 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138964: [GX-TRACE] DEBUG-INI: field start field='DefaultConditionState' line=17 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138965: [GX-TRACE] DEBUG-INI: field start field='Model' line=18 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138966: [GX-TRACE] DEBUG-INI: field start field='ConditionState' line=21 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138967: [GX-TRACE] DEBUG-INI: field start field='Model' line=22 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138968: [GX-TRACE] DEBUG-INI: field start field='Animation' line=23 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138969: [GX-TRACE] DEBUG-INI: field start field='AnimationMode' line=24 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138970: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=25 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138971: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=26 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138972: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=27 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138973: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=28 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138974: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=29 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138975: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=30 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138976: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=31 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138977: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=32 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138978: [GX-TRACE] DEBUG-INI: field start field='DisplayName' line=37 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138979: [GX-TRACE] DEBUG-INI: field start field='EditorSorting' line=38 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138980: [GX-TRACE] DEBUG-INI: field start field='ArmorSet' line=39 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138981: [GX-TRACE] DEBUG-INI: field start field='Conditions' line=40 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138982: [GX-TRACE] DEBUG-INI: field start field='Armor' line=41 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138983: [GX-TRACE] DEBUG-INI: field start field='DamageFX' line=42 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138984: [GX-TRACE] DEBUG-INI: field start field='IsBridge' line=46 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138985: [GX-TRACE] DEBUG-INI: field start field='KindOf' line=47 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138986: [GX-TRACE] DEBUG-INI: field start field='Body' line=48 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138987: [GX-TRACE] DEBUG-INI: field start field='MaxHealth' line=49 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138988: [GX-TRACE] DEBUG-INI: field start field='InitialHealth' line=50 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138989: [GX-TRACE] DEBUG-INI: field start field='Behavior' line=53 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138990: [GX-TRACE] DEBUG-INI: field start field='DeathFX' line=54 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138991: [GX-TRACE] DEBUG-INI: field start field='Behavior' line=57 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138992: [GX-TRACE] DEBUG-INI: field start field='LateralScaffoldSpeed' line=58 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138993: [GX-TRACE] DEBUG-INI: field start field='VerticalScaffoldSpeed' line=59 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138994: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=60 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138995: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=61 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138996: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=62 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138997: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=63 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138998: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=64 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138999: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=65 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139000: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=66 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139001: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=67 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139002: [GX-TRACE] DEBUG-INI: field start field='Geometry' line=70 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139003: [GX-TRACE] DEBUG-INI: field start field='GeometryMajorRadius' line=71 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139004: [GX-TRACE] DEBUG-INI: field start field='GeometryMinorRadius' line=72 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139005: [GX-TRACE] DEBUG-INI: field start field='GeometryHeight' line=73 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139006: [GX-TRACE] DEBUG-INI: field start field='GeometryIsSmall' line=74 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139007: [GX-TRACE] DEBUG-INI: field start field='Shadow' line=75 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139009: [INI] load('Data\INI\Object\0generic\specialeffectstraincrashobject.ini') END
+- 296656: [INI] load('Data\INI\Object\civilian\trains\traincaboosefullofterrorists.ini') START
+- 296657: [INI] load - calling prepFile('Data\INI\Object\civilian\trains\traincaboosefullofterrorists.ini') START
+- 296659: [GX-TRACE] DEBUG-INI: block start token='Object' line=2 file='Data\INI\Object\civilian\trains\traincaboosefullofterrorists.ini'
+- 296660: [GX-TRACE] DEBUG-INI: field start field='Draw' line=5 file='Data\INI\Object\civilian\trains\traincaboosefullofterrorists.ini'
+- 296661: [GX-TRACE] DEBUG-INI: field start field='ConditionState' line=6 file='Data\INI\Object\civilian\trains\traincaboosefullofterrorists.ini'
+- 296662: [GX-TRACE] DEBUG-INI: field start field='Model' line=7 file='Data\INI\Object\civilian\trains\traincaboosefullofterrorists.ini'
+- : ... middle matches omitted ...
+- 470833: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 470834: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 470838: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 470839: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 470843: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 470844: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 470848: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 470849: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 470856: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 470857: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 470861: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 470862: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 470866: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 470867: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 470871: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 470872: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 470901: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 470902: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 470937: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 470938: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 471005: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 471006: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 471322: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 471323: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 471330: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 471331: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 473772: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 473773: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 473787: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 473788: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 473792: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 473793: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 473797: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 473798: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 473802: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 473803: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 475541: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 475542: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 475546: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 475547: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 475551: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 475552: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 475556: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 475557: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 475561: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 475562: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 475566: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 475567: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 475571: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 475572: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+### Vulkan: 3,052 matching lines
+- 27810: [GX-TRACE] DEBUG-INI: field start field='TerroristInCarMoveVoice' line=48 file='Data\INI\MiscAudio.ini'
+- 27811: [GX-TRACE] DEBUG-INI: field start field='TerroristInCarAttackVoice' line=50 file='Data\INI\MiscAudio.ini'
+- 27812: [GX-TRACE] DEBUG-INI: field start field='TerroristInCarSelectVoice' line=52 file='Data\INI\MiscAudio.ini'
+- 104297: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2130 file='Data\INI\ObjectCreationList.ini'
+- 104330: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2167 file='Data\INI\ObjectCreationList.ini'
+- 104363: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2204 file='Data\INI\ObjectCreationList.ini'
+- 104396: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2241 file='Data\INI\ObjectCreationList.ini'
+- 104414: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2260 file='Data\INI\ObjectCreationList.ini'
+- 104442: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2292 file='Data\INI\ObjectCreationList.ini'
+- 104460: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2311 file='Data\INI\ObjectCreationList.ini'
+- 104478: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2330 file='Data\INI\ObjectCreationList.ini'
+- 104496: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2349 file='Data\INI\ObjectCreationList.ini'
+- 104524: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2381 file='Data\INI\ObjectCreationList.ini'
+- 104542: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2400 file='Data\INI\ObjectCreationList.ini'
+- 104560: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2419 file='Data\INI\ObjectCreationList.ini'
+- 104578: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2438 file='Data\INI\ObjectCreationList.ini'
+- 104596: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2457 file='Data\INI\ObjectCreationList.ini'
+- 104614: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=2476 file='Data\INI\ObjectCreationList.ini'
+- 105305: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=3386 file='Data\INI\ObjectCreationList.ini'
+- 105338: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=3423 file='Data\INI\ObjectCreationList.ini'
+- 105366: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=3455 file='Data\INI\ObjectCreationList.ini'
+- 105384: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=3474 file='Data\INI\ObjectCreationList.ini'
+- 105412: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=3506 file='Data\INI\ObjectCreationList.ini'
+- 105430: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=3525 file='Data\INI\ObjectCreationList.ini'
+- 106197: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4559 file='Data\INI\ObjectCreationList.ini'
+- 106215: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4578 file='Data\INI\ObjectCreationList.ini'
+- 106243: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4610 file='Data\INI\ObjectCreationList.ini'
+- 106261: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4629 file='Data\INI\ObjectCreationList.ini'
+- 106279: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4648 file='Data\INI\ObjectCreationList.ini'
+- 106297: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4667 file='Data\INI\ObjectCreationList.ini'
+- 106325: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4699 file='Data\INI\ObjectCreationList.ini'
+- 106343: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4718 file='Data\INI\ObjectCreationList.ini'
+- 106361: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4737 file='Data\INI\ObjectCreationList.ini'
+- 106379: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4756 file='Data\INI\ObjectCreationList.ini'
+- 106397: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4775 file='Data\INI\ObjectCreationList.ini'
+- 106415: [GX-TRACE] DEBUG-INI: field start field='WeaponErrorRadius' line=4794 file='Data\INI\ObjectCreationList.ini'
+- 138949: [INI] load('Data\INI\Object\0generic\specialeffectstraincrashobject.ini') START
+- 138950: [INI] load - calling prepFile('Data\INI\Object\0generic\specialeffectstraincrashobject.ini') START
+- 138952: [GX-TRACE] DEBUG-INI: block start token='Object' line=2 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138953: [GX-TRACE] DEBUG-INI: field start field='Draw' line=5 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138954: [GX-TRACE] DEBUG-INI: field start field='ParticlesAttachedToAnimatedBones' line=6 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138955: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=8 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138956: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=9 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138957: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=10 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138958: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=11 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138959: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=12 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138960: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=13 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138961: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=14 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138962: [GX-TRACE] DEBUG-INI: field start field='ExtraPublicBone' line=15 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138963: [GX-TRACE] DEBUG-INI: field start field='DefaultConditionState' line=17 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138964: [GX-TRACE] DEBUG-INI: field start field='Model' line=18 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138965: [GX-TRACE] DEBUG-INI: field start field='ConditionState' line=21 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138966: [GX-TRACE] DEBUG-INI: field start field='Model' line=22 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138967: [GX-TRACE] DEBUG-INI: field start field='Animation' line=23 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138968: [GX-TRACE] DEBUG-INI: field start field='AnimationMode' line=24 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138969: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=25 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138970: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=26 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138971: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=27 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138972: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=28 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138973: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=29 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138974: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=30 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138975: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=31 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138976: [GX-TRACE] DEBUG-INI: field start field='ParticleSysBone' line=32 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138977: [GX-TRACE] DEBUG-INI: field start field='DisplayName' line=37 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138978: [GX-TRACE] DEBUG-INI: field start field='EditorSorting' line=38 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138979: [GX-TRACE] DEBUG-INI: field start field='ArmorSet' line=39 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138980: [GX-TRACE] DEBUG-INI: field start field='Conditions' line=40 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138981: [GX-TRACE] DEBUG-INI: field start field='Armor' line=41 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138982: [GX-TRACE] DEBUG-INI: field start field='DamageFX' line=42 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138983: [GX-TRACE] DEBUG-INI: field start field='IsBridge' line=46 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138984: [GX-TRACE] DEBUG-INI: field start field='KindOf' line=47 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138985: [GX-TRACE] DEBUG-INI: field start field='Body' line=48 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138986: [GX-TRACE] DEBUG-INI: field start field='MaxHealth' line=49 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138987: [GX-TRACE] DEBUG-INI: field start field='InitialHealth' line=50 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138988: [GX-TRACE] DEBUG-INI: field start field='Behavior' line=53 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138989: [GX-TRACE] DEBUG-INI: field start field='DeathFX' line=54 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138990: [GX-TRACE] DEBUG-INI: field start field='Behavior' line=57 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138991: [GX-TRACE] DEBUG-INI: field start field='LateralScaffoldSpeed' line=58 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138992: [GX-TRACE] DEBUG-INI: field start field='VerticalScaffoldSpeed' line=59 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138993: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=60 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138994: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=61 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138995: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=62 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138996: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=63 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138997: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=64 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138998: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=65 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 138999: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=66 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139000: [GX-TRACE] DEBUG-INI: field start field='BridgeDieFX' line=67 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139001: [GX-TRACE] DEBUG-INI: field start field='Geometry' line=70 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139002: [GX-TRACE] DEBUG-INI: field start field='GeometryMajorRadius' line=71 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139003: [GX-TRACE] DEBUG-INI: field start field='GeometryMinorRadius' line=72 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139004: [GX-TRACE] DEBUG-INI: field start field='GeometryHeight' line=73 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139005: [GX-TRACE] DEBUG-INI: field start field='GeometryIsSmall' line=74 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139006: [GX-TRACE] DEBUG-INI: field start field='Shadow' line=75 file='Data\INI\Object\0generic\specialeffectstraincrashobject.ini'
+- 139008: [INI] load('Data\INI\Object\0generic\specialeffectstraincrashobject.ini') END
+- 296655: [INI] load('Data\INI\Object\civilian\trains\traincaboosefullofterrorists.ini') START
+- 296656: [INI] load - calling prepFile('Data\INI\Object\civilian\trains\traincaboosefullofterrorists.ini') START
+- 296658: [GX-TRACE] DEBUG-INI: block start token='Object' line=2 file='Data\INI\Object\civilian\trains\traincaboosefullofterrorists.ini'
+- 296659: [GX-TRACE] DEBUG-INI: field start field='Draw' line=5 file='Data\INI\Object\civilian\trains\traincaboosefullofterrorists.ini'
+- 296660: [GX-TRACE] DEBUG-INI: field start field='ConditionState' line=6 file='Data\INI\Object\civilian\trains\traincaboosefullofterrorists.ini'
+- 296661: [GX-TRACE] DEBUG-INI: field start field='Model' line=7 file='Data\INI\Object\civilian\trains\traincaboosefullofterrorists.ini'
+- : ... middle matches omitted ...
+- 428242: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428243: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428247: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428248: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428252: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428253: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428257: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428258: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428262: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428263: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428267: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428268: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428272: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428273: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428277: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428278: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428282: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428283: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428287: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428288: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428292: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428293: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428297: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428298: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428302: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428303: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428307: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428308: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428312: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428313: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428317: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428318: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428322: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428323: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428327: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428328: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428332: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428333: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428337: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428338: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428342: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428343: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 428553: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 428554: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 429329: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 429330: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 431021: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 431022: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+- 435790: [GX-TRACE] Store_Freetype_Char: FT_Load_Glyph returned error=0
+- 435791: [GX-TRACE] Store_Freetype_Char: FT_Render_Glyph returned error=0
+
+## warnings
+### GLES: 2 matching lines
+- 398832: WARNING: DX8WebBrowser::Initialize() - Linux stub (browser not available)
+- 432484: [d3d8gles] WARN: DXT texture but WEBGL_compressed_texture_s3tc missing; using software BC1-3 decode fallback
+### Vulkan: 6 matching lines
+- 398797: warn:  D3D9: VK_FORMAT_A4R4G4B4_UNORM_PACK16_EXT -> VK_FORMAT_B4G4R4A4_UNORM_PACK16
+- 398895: warn:  DXVK: No state cache file found
+- 398896: warn:  DXVK: Creating new state cache file
+- 398900: warn:  D3D9DeviceEx::SetupFPU: not supported on this arch.
+- 398974: WARNING: DX8WebBrowser::Initialize() - Linux stub (browser not available)
+- 426900: warn:  D3D9DeviceEx::SetRenderState: Unhandled render state 136
