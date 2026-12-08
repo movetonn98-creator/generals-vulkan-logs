@@ -1,0 +1,31 @@
+name: Read RPG PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".rpg-pdf-read-request"
+
+permissions:
+  contents: read
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Install PDF text extractor
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+      - name: Extract and print PDF text
+        run: |
+          python3 scripts/read-rpg-pdf.py | tee rpg_pdf_extracted.txt
+      - name: Save extracted text as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: rpg-pdf-extracted-text
+          path: rpg_pdf_extracted.txt
+          if-no-files-found: error
+          retention-days: 7
