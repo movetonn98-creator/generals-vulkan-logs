@@ -1,0 +1,32 @@
+name: Build RPG concept DOCX
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".rpg-pdf-read-request"
+
+permissions:
+  contents: read
+
+jobs:
+  build-docx:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install document generator
+        run: pip install python-docx
+      - name: Generate concept document
+        run: python scripts/build-rpg-docx.py
+      - name: Upload DOCX
+        uses: actions/upload-artifact@v4
+        with:
+          name: dark-fantasy-rpg-concept
+          path: Dark_Fantasy_RPG_Concept_Google_Docs.docx
+          if-no-files-found: error
+          retention-days: 30
