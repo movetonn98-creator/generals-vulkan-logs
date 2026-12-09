@@ -1,0 +1,211 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; media-src data: blob:; connect-src 'none'; frame-src 'none'; object-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'none'"><style>
+            :root{color-scheme:dark;--background:#000000;--foreground:#E1E2EC;--muted:#C5C6D0;--surface:#101014;--surface-2:#1D1D22;--border:#2C2C31;--accent:#ACC6FF;--accent-fg:#062E67;--accent-soft:#25457F;--success:#83D69F;--warning:#F0C36B;--danger:#F2B8B5;--c1:#ACC6FF;--c2:#E6B7E9;--c3:#83D69F;--c4:#F0C36B;--c5:#BFC6DC;--c6:#F2B8B5;--radius:14px;--radius-sm:10px;--mono:ui-monospace,SFMono-Regular,Menlo,monospace;font:14px/1.55 system-ui,sans-serif;background:#000000;color:#E1E2EC}
+            *{box-sizing:border-box}body{margin:0;padding:16px;overflow-wrap:anywhere}img,svg,canvas,video{max-width:100%}button,input,select,textarea{font:inherit}button{min-height:44px;padding:8px 14px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--foreground)}input,select,textarea{max-width:100%;min-height:44px}button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+            .hx-stack{display:flex;flex-direction:column;gap:12px}.hx-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.hx-spread{display:flex;align-items:center;justify-content:space-between;gap:12px}.hx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.hx-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px}.hx-card-accent{background:var(--accent-soft);border:1px solid var(--accent);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:var(--radius);padding:14px}
+.hx-title{font-size:17px;font-weight:600;line-height:1.3;margin:0}.hx-subtitle{font-size:15px;font-weight:600;margin:0}.hx-muted{color:var(--muted);font-size:13px}.hx-label{color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}.hx-stat{font-size:26px;font-weight:650;line-height:1.1;font-variant-numeric:tabular-nums}.hx-mono{font-family:var(--mono);font-size:13px}
+.hx-chip{display:inline-flex;align-items:center;gap:4px;padding:3px 10px;border-radius:999px;background:var(--surface-2);font-size:12px;font-weight:600}.hx-chip[data-tone=accent]{background:var(--accent-soft);color:var(--accent)}.hx-chip[data-tone=success]{background:var(--surface-2);background:color-mix(in srgb,var(--success) 18%,transparent);color:var(--success)}.hx-chip[data-tone=warning]{background:var(--surface-2);background:color-mix(in srgb,var(--warning) 20%,transparent);color:var(--warning)}.hx-chip[data-tone=danger]{background:var(--surface-2);background:color-mix(in srgb,var(--danger) 18%,transparent);color:var(--danger)}
+.hx-btn{min-height:44px;padding:8px 16px;border-radius:999px;border:0;background:var(--accent);color:var(--accent-fg);font-weight:600;cursor:pointer}.hx-btn-ghost{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--border);background:transparent;color:var(--foreground);cursor:pointer}.hx-btn[aria-pressed=true],.hx-btn-ghost[aria-pressed=true]{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.hx-segment{display:inline-flex;padding:3px;gap:3px;border-radius:999px;background:var(--surface-2)}.hx-segment button{min-height:36px;border:0;border-radius:999px;background:transparent;padding:6px 14px}.hx-segment button[aria-pressed=true]{background:var(--background);color:var(--accent);font-weight:600}
+.hx-divider{height:1px;background:var(--border);border:0;margin:4px 0}.hx-bar{height:8px;border-radius:999px;background:var(--surface-2);overflow:hidden}.hx-bar>span{display:block;height:100%;border-radius:inherit;background:var(--accent)}
+.hx-table{width:100%;border-collapse:collapse;font-size:13px}.hx-table th{color:var(--muted);font-weight:600;text-align:left}.hx-table th,.hx-table td{padding:8px 6px;border-bottom:1px solid var(--border)}.hx-table td.num,.hx-table th.num{text-align:right;font-variant-numeric:tabular-nums}
+.hx-range{width:100%;accent-color:var(--accent)}.hx-fade{animation:hx-in .35s ease-out both}@keyframes hx-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.hx-svg{display:flex;justify-content:center}.hx-svg svg{width:100%;height:auto}svg .hx-text{fill:var(--foreground);font:13px system-ui,sans-serif}svg .hx-text-muted{fill:var(--muted);font:12px system-ui,sans-serif}svg .hx-node{fill:var(--surface);stroke:var(--border);stroke-width:1.5}svg .hx-node-accent{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5}svg .hx-edge{fill:none;stroke:var(--muted);stroke-width:1.5}svg .hx-edge-accent{fill:none;stroke:var(--accent);stroke-width:2}svg .hx-grid-line{stroke:var(--border);stroke-width:1}
+            </style><script>window.aether={palette:function(){var s=getComputedStyle(document.documentElement),r=[];for(var i=1;i<=8;i++){var v=s.getPropertyValue('--c'+i).trim();if(v)r.push(v)}return r},color:function(name){return getComputedStyle(document.documentElement).getPropertyValue('--'+name).trim()},state:function(summary){try{parent.postMessage({type:'aether:state',summary:String(summary).slice(0,1500)},'*')}catch(e){}}};</script></head><body><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GeneralsZH-Q92 CI Audit Report — Phase 2 Verified</title>
+<style>
+  :root { --bg:#0d1117; --fg:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --accent2:#f78166; --card:#161b22; --border:#30363d; --ok:#3fb950; --warn:#d29922; --err:#f85149; }
+  @media (prefers-color-scheme: light) { :root { --bg:#ffffff; --fg:#24292f; --muted:#656d76; --accent:#0969da; --accent2:#cf222e; --card:#f6f8fa; --border:#d0d7de; --ok:#2da44e; --warn:#9a6700; --err:#cf222e; } }
+  body { font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; margin:0; padding:24px; max-width:900px; margin:0 auto; }
+  h1,h2,h3 { color:var(--fg); border-bottom:1px solid var(--border); padding-bottom:4px; }
+  h1 { font-size:1.8rem; margin-bottom:8px; }
+  h2 { font-size:1.4rem; margin-top:32px; }
+  h3 { font-size:1.1rem; margin-top:24px; }
+  code { background:var(--card); color:var(--accent2); padding:2px 6px; border-radius:4px; font-size:0.9em; }
+  pre { background:var(--card); border:1px solid var(--border); border-radius:6px; padding:16px; overflow:auto; font-size:0.85rem; line-height:1.5; }
+  pre code { background:none; color:var(--fg); padding:0; }
+  table { width:100%; border-collapse:collapse; margin:16px 0; font-size:0.9rem; }
+  th,td { border:1px solid var(--border); padding:8px 12px; text-align:left; }
+  th { background:var(--card); color:var(--fg); }
+  tr:nth-child(even) td { background:var(--card); }
+  .badge { display:inline-block; padding:2px 8px; border-radius:12px; font-size:0.75rem; font-weight:600; }
+  .p0 { background:var(--err); color:#fff; }
+  .p1 { background:var(--warn); color:#000; }
+  .p2 { background:var(--accent); color:#fff; }
+  .ok { color:var(--ok); }
+  .warn { color:var(--warn); }
+  .err { color:var(--err); }
+  a { color:var(--accent); }
+  .section { margin-bottom:32px; }
+  .source { font-size:0.8rem; color:var(--muted); font-family:monospace; }
+  .log { background:#0d1117; color:#8b949e; padding:12px; border-radius:6px; font-family:monospace; font-size:0.75rem; overflow:auto; max-height:200px; }
+</style>
+</head>
+<body>
+
+<h1>GeneralsZH-Q92 CI Audit Report — Phase 2 Verified</h1>
+<p class="source">Repository: <a href="https://github.com/movetonn98-creator/GeneralsZH-Q92">movetonn98-creator/GeneralsZH-Q92</a> | Branch: <code>experimental-dxvk-update</code> | Date: 2026-12-09 | Auditor: generals-ci-engineer</p>
+
+<hr>
+
+<h2>Executive Summary</h2>
+<p><strong>Root cause</strong>: The "DXVK 2.7.1" target is a mirage. The pinned submodule commit <code>8703715</code> (branch <code>generalsx-macos-v2.6</code>) is <strong>DXVK 2.6.0</strong>. All "2.7.1 features" (<code>enableSubmissionThread</code>, <code>maxFrameLatency</code>, <code>asyncShaderCompile</code>, <code>deviceLostWorkaround</code>) are <strong>absent</strong>. Three patches fail to apply because they target a different codebase. CI cache restored stale 2.6.0 build despite version file changes. Verify artifacts failed due to path mismatch.</p>
+
+<p><strong>Last known good build</strong>: Run <a href="https://github.com/movetonn98-creator/GeneralsZH-Q92/actions/runs/48150778186">#98</a> on branch <code>enchance-dxvk-native-1.9.2b</code> (commit <code>a62c1a0</code>, 2026-12-08).</p>
+
+<hr>
+
+<h2>1. DXVK Submodule — Reality Check</h2>
+
+<table>
+<thead><tr><th>Property</th><th>Value</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Submodule path</td><td><code>references/fbraz3-dxvk</code></td><td>.gitmodules</td></tr>
+<tr><td>Remote URL</td><td><code>https://github.com/fbraz3/dxvk.git</code> (redirects to <code>generalsx-project/dxvk</code>)</td><td>.gitmodules</td></tr>
+<tr><td>Branch</td><td><code>generalsx-macos-v2.6</code></td><td>.gitmodules</td></tr>
+<tr><td>Pinned commit</td><td><code>870371520577d3781690f167ec33c45a0f17fd43</code></td><td>gitlink <code>git ls-files -s</code></td></tr>
+<tr><td>meson.build version</td><td><strong>2.6.0</strong></td><td><a href="https://raw.githubusercontent.com/generalsx-project/dxvk/870371520577d3781690f167ec33c45a0f17fd43/meson.build">meson.build:1</a></td></tr>
+<tr><td>GeneralsX patches in commit</td><td>Only <code>Copy_Image</code> SIGSEGV guard (6 commits)</td><td>History <code>8703715</code>..<code>4a55e79</code></td></tr>
+</tbody>
+</table>
+
+<h3>Missing DXVK 2.7.1 Features (verified absent in 8703715)</h3>
+<table>
+<thead><tr><th>Feature</th><th>Upstream PR</th><th>Status in 8703715</th></tr></thead>
+<tbody>
+<tr><td><code>enableSubmissionThread</code></td><td>#4482</td><td class="err">❌ Absent</td></tr>
+<tr><td><code>maxFrameLatency</code></td><td>#4482</td><td class="err">❌ Absent</td></tr>
+<tr><td><code>asyncShaderCompile</code></td><td>#4482</td><td class="err">❌ Absent</td></tr>
+<tr><td><code>deviceLostWorkaround</code></td><td>#4512</td><td class="err">❌ Absent</td></tr>
+</tbody>
+</table>
+<p class="source">Verified via <code>grep -r</code> on <code>generalsx-project/dxvk@8703715</code> — 0 matches for all.</p>
+
+<hr>
+
+<h2>2. Three Incompatible Patches — Exact Failures</h2>
+
+<table>
+<thead><tr><th>Patch</th><th>File</th><th>Failure Log (Run #101/102/103)</th><th>Root Cause</th></tr></thead>
+<tbody>
+<tr><td><code>dxvk-android.patch</code></td><td><code>Patches/dxvk-android.patch</code></td><td><pre class="log">patch failed: src/vulkan/vulkan_loader.cpp:18</pre></td><td>Context at line 18 changed in DXVK 2.6.0; patch written for different base</td></tr>
+<tr><td><code>dxvk-ios.patch</code></td><td><code>Patches/dxvk-ios.patch</code></td><td><pre class="log">patch failed: src/wsi/sdl3/wsi_platform_sdl3_funcs.h:9
+patch failed: src/wsi/sdl3/wsi_window_sdl3.cpp:22</pre></td><td>SDL3 WSI refactored in 2.6.0; Apple-specific code not needed for Android</td></tr>
+<tr><td><code>dxvk-android-turnip-loader.patch</code></td><td><code>Patches/dxvk-android-turnip-loader.patch</code></td><td><pre class="log">patch failed: src/vulkan/vulkan_loader.cpp:18</pre></td><td>Same file as dxvk-android.patch; context mismatch</td></tr>
+</tbody>
+</table>
+<p class="source">Logs: Run <a href="https://github.com/movetonn98-creator/GeneralsZH-Q92/actions/runs/48173598141">#101</a>, <a href="https://github.com/movetonn98-creator/GeneralsZH-Q92/actions/runs/48177433882">#102</a>, <a href="https://github.com/movetonn98-creator/GeneralsZH-Q92/actions/runs/48279205094">#103</a>.</p>
+
+<h3>Resolution Applied</h3>
+<p>All three removed from Android patch set in <a href="https://github.com/movetonn98-creator/GeneralsZH-Q92/commit/66b1276">commit 66b1276</a> (Run #107+). Mali/Adreno patches apply cleanly.</p>
+
+<hr>
+
+<h2>3. CI Cache — Why Run #107 Got DXVK 2.6.0</h2>
+
+<h3>Cache Configuration (pre-Run #108)</h3>
+<pre><code># Restore step
+key: dxvk-android-${{ runner.os }}-${{ github.repository }}-${{ env.DXVK_REF }}-${{ hashFiles('Patches/dxvk-resource-pool-locking.patch', 'cmake/dx8.cmake', 'cmake/meson-arm64-android-cross.ini.in', 'dxvk-version.txt') }}
+# restore-keys: ABSENT
+
+# Save step
+if: always() && steps.cache-dxvk.outputs.cache-hit != 'true'
+key: (same as restore)
+</code></pre>
+
+<h3>Why Cache HIT on Run #107</h3>
+<ol>
+<li><code>DXVK_REF</code> = <code>8703715</code> (unchanged since Run #101)</li>
+<li><code>dxvk-version.txt</code> committed in repo (Run #105) → part of <code>hashFiles</code></li>
+<li><code>hashFiles</code> produced <strong>identical hash</code> to Run #101–106</li>
+<li>No <code>restore-keys</code> → GitHub Actions only matches <strong>exact key</code></li>
+<li>Exact key matched → <strong>Cache HIT</code> → restored Run #101 build (DXVK 2.6.0)</li>
+<li>Meson log confirms: <code>dxvk 2.6.0</code></li>
+</ol>
+
+<h3>Fix Applied (Run #108)</h3>
+<p>Cache <strong>completely disabled</code> (both restore and save steps commented out). Guarantees fresh build every run. Cost: +3 min.</p>
+<pre><code># Disabled in .github/workflows/build-android.yml (commit 4756df8)
+# - name: Restore DXVK build cache
+# - name: Save DXVK build cache
+</code></pre>
+
+<hr>
+
+<h2>4. Verify Artifacts — Path Mismatch</h2>
+
+<table>
+<thead><tr><th>Issue</th><th>Log</th><th>Root Cause</th><th>Fix</th></tr></thead>
+<tbody>
+<tr><td><code>libdxvk_d3d8.so missing</code></td><td><pre class="log">##[error]libdxvk_d3d8.so missing</pre></td><td>Meson outputs to <code>_deps/dxvk-build-android/src/d3d8/</code>; Verify checks <code>build/${PRESET}/</code></td><td>Copy step added in Verify artifacts (Run #107+)</td></tr>
+</tbody>
+</table>
+
+<h3>Fix (Run #107+, commit 729eab0)</h3>
+<pre><code>PRESET_DIR="build/${{ env.PRESET }}"
+DXVK_BUILD_DIR="${PRESET_DIR}/_deps/dxvk-build-android"
+for lib in d3d8 d3d9; do
+  SRC="${DXVK_BUILD_DIR}/src/${lib}/libdxvk_${lib}.so"
+  if [ -f "${SRC}" ]; then cp -f "${SRC}" "${PRESET_DIR}/libdxvk_${lib}.so"
+  elif [ -f "${SRC}.0" ]; then cp -f "${SRC}.0" "${PRESET_DIR}/libdxvk_${lib}.so"
+  elif [ -f "${SRC}."* ]; then cp -f "${SRC}."* "${PRESET_DIR}/libdxvk_${lib}.so"
+  else exit 1; fi
+done
+</code></pre>
+
+<hr>
+
+<h2>5. Consolidated Defect List (Deduplicated)</h2>
+
+<table>
+<thead><tr><th>P</th><th>Defect</th><th>File / Commit</th><th>Evidence</th><th>Root Cause</th></tr></thead>
+<tbody>
+<tr><td><span class="badge p0">P0</span></td><td>DXVK is 2.6.0, not 2.7.1</td><td><code>references/fbraz3-dxvk@8703715</code>; <code>meson.build: version: '2.6.0'</code></td><td>meson.build:1; grep = 0 for all 2.7.1 features</td><td>Branch <code>generalsx-macos-v2.6</code> = DXVK 2.6.0 base</td></tr>
+<tr><td><span class="badge p0">P0</span></td><td>3 patches fail to apply</td><td><code>Patches/dxvk-android.patch</code>, <code>dxvk-ios.patch</code>, <code>dxvk-android-turnip-loader.patch</code></td><td>Run #101/102/103: <code>patch failed: src/vulkan/vulkan_loader.cpp:18</code> etc.</td><td>Patches target different codebase; context mismatch in 2.6.0</td></tr>
+<tr><td><span class="badge p0">P0</span></td><td>CI cache restored stale 2.6.0</td><td><code>.github/workflows/build-android.yml</code> (pre-#108)</td><td>Run #107: <code>dxvk 2.6.0</code> in meson log despite <code>dxvk-version.txt=2.7.1</code></td><td>Cache key matched (DXVK_REF same, hashFiles same); no restore-keys</td></tr>
+<tr><td><span class="badge p0">P0</span></td><td>Verify artifacts: libdxvk_d3d8.so missing</td><td><code>.github/workflows/build-android.yml</code> Verify step</td><td>Run #104/106/107: <code>##[error]libdxvk_d3d8.so missing</code></td><td>Meson outputs to <code>_deps/</code>; Verify checks preset root</td></tr>
+<tr><td><span class="badge p1">P1</span></td><td>Missing 2.7.1 features for Adreno 620</td><td>Commit <code>8703715</code></td><td><code>grep</code> = 0 for <code>enableSubmissionThread</code> etc.</td><td>DXVK 2.6.0 base lacks PR #4482/#4512</td></tr>
+<tr><td><span class="badge p1">P1</span></td><td>Submodule not initialized locally</td><td><code>references/fbraz3-dxvk</code></td><td>Empty folder; <code>git submodule update --init</code> fails</td><td>Local env lacks git-submodule; CI initializes automatically</td></tr>
+<tr><td><span class="badge p2">P2</span></td><td>Mali/Adreno patches not verified on 2.6.0</td><td><code>Patches/dxvk-mali-*.patch</code> (20+)</td><td>Apply cleanly but relevance unconfirmed</td><td>May be stale for 2.6.0 base</td></tr>
+<tr><td><span class="badge p2">P2</span></td><td>Cache key design flawed</td><td><code>.github/workflows/build-android.yml</code></td><td>No <code>restore-keys</code>; key doesn't include <code>github.run_id</code></td><td>Exact-key-only matching caused stale restore</td></tr>
+</tbody>
+</table>
+
+<hr>
+
+<h2>6. Actionable Repair Plan</h2>
+
+<table>
+<thead><tr><th>Priority</th><th>Action</th><th>Files</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td class="badge p0">P0</td><td>Decide DXVK strategy: stay on 2.6.0 + backport, or upgrade submodule to real 2.7.1+GeneralsX branch</td><td><code>.gitmodules</code>, <code>references/fbraz3-dxvk</code></td><td>☐ Pending decision</td></tr>
+<tr><td class="badge p0">P0</td><td>Keep 3 incompatible patches removed</td><td><code>cmake/dx8.cmake</code> (patch list)</td><td>✅ Done (commit 66b1276)</td></tr>
+<tr><td class="badge p0">P0</td><td>Verify artifacts copy step</td><td><code>.github/workflows/build-android.yml</code></td><td>✅ Done (commit 729eab0)</td></tr>
+<tr><td class="badge p1">P1</td><td>Backport 2.7.1 config options to 2.6.0 OR upgrade submodule</td><td><code>references/fbraz3-dxvk</code> (local patches)</td><td>☐ Pending DXVK strategy</td></tr>
+<tr><td class="badge p1">P1</td><td>Re-enable cache with correct key</td><td><code>.github/workflows/build-android.yml</code></td><td>☐ After strategy decided</td></tr>
+<tr><td class="badge p2">P2</td><td>Audit 20+ Mali/Adreno patches for 2.6.0 relevance</td><td><code>Patches/dxvk-mali-*.patch</code></td><td>☐ Not started</td></tr>
+<tr><td class="badge p2">P2</td><td>Fix cache key: add <code>restore-keys</code> or <code>github.run_id</code></td><td><code>.github/workflows/build-android.yml</code></td><td>☐ After cache re-enabled</td></tr>
+</tbody>
+</table>
+
+<hr>
+
+<h2>7. References</h2>
+<ul>
+<li>Repository: <a href="https://github.com/movetonn98-creator/GeneralsZH-Q92">movetonn98-creator/GeneralsZH-Q92</a></li>
+<li>DXVK Submodule Fork: <a href="https://github.com/generalsx-project/dxvk">generalsx-project/dxvk</a></li>
+<li>Pinned Commit: <a href="https://github.com/generalsx-project/dxvk/commit/870371520577d3781690f167ec33c45a0f17fd43">870371520577d3781690f167ec33c45a0f17fd43</a></li>
+<li>Run #98 (Last Success): <a href="https://github.com/movetonn98-creator/GeneralsZH-Q92/actions/runs/48150778186">#98</a></li>
+<li>Run #108 (Latest): <a href="https://github.com/movetonn98-creator/GeneralsZH-Q92/actions/runs/48308857976">#108</a></li>
+<li>Upstream DXVK 2.7.1: <a href="https://github.com/doitsujin/dxvk/releases/tag/v2.7.1">v2.7.1</a></li>
+</ul>
+
+<hr>
+<p class="source">Report generated by generals-ci-engineer | Phase 2 Verified | Read-only audit | No modifications made</p>
+
+</body>
+</html></body></html>
