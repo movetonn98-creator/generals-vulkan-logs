@@ -1,0 +1,819 @@
+$ adb shell dumpsys input
+INPUT MANAGER (dumpsys input)
+
+Input Manager State:
+  Interactive: true
+  Sub Interactive: false
+  External Interactive: false
+  DesktopMode Interactive: false
+  System UI Lights Out: true
+  Pointer Speed: 0
+  Pointer Gestures Enabled: true
+  Show Touches: false
+  Pointer Capture Enabled: false
+
+Event Hub State:
+  BuiltInKeyboardId: -2
+  Devices:
+    23: gpio-keys
+      Classes: KEYBOARD
+      Path: /dev/input/event6
+      Enabled: true
+      Descriptor: d2c52ff0f656fac4cd7b7a118d575e0109a9fe1c
+      Location: 
+      ControllerNumber: 0
+      UniqueId: 
+      Identifier: bus=0x0019, vendor=0x0001, product=0x0001, version=0x0100
+      KeyLayoutFile: /vendor/usr/keylayout/gpio-keys.kl
+      KeyCharacterMapFile: /system/usr/keychars/Generic.kcm
+      ConfigurationFile: 
+      HaveKeyboardLayoutOverlay: false
+      VideoDevice: <none>
+    1: lito-mtp-snd-card Button Jack
+      Classes: KEYBOARD
+      Path: /dev/input/event5
+      Enabled: true
+      Descriptor: 0599b6381d11dd5570316c2f98fd9c7e6fa13e9d
+      Location: ALSA
+      ControllerNumber: 0
+      UniqueId: 
+      Identifier: bus=0x0000, vendor=0x0000, product=0x0000, version=0x0000
+      KeyLayoutFile: /system/usr/keylayout/Generic.kl
+      KeyCharacterMapFile: /system/usr/keychars/Generic.kcm
+      ConfigurationFile: 
+      HaveKeyboardLayoutOverlay: false
+      VideoDevice: <none>
+    2: lito-mtp-snd-card Headset Jack
+      Classes: SWITCH
+      Path: /dev/input/event4
+      Enabled: true
+      Descriptor: f1dc3382ac40c5e417e4c461150a1f8dd54d49cf
+      Location: ALSA
+      ControllerNumber: 0
+      UniqueId: 
+      Identifier: bus=0x0000, vendor=0x0000, product=0x0000, version=0x0000
+      KeyLayoutFile: 
+      KeyCharacterMapFile: 
+      ConfigurationFile: 
+      HaveKeyboardLayoutOverlay: false
+      VideoDevice: <none>
+    3: touch_dev
+      Classes: KEYBOARD | TOUCH | TOUCH_MT
+      Path: /dev/input/event3
+      Enabled: true
+      Descriptor: 4e2720e99bd2b59adae8529881343531fff7c98e
+      Location: devices/virtual/input
+      ControllerNumber: 0
+      UniqueId: 
+      Identifier: bus=0x0000, vendor=0x0000, product=0x0000, version=0x0000
+      KeyLayoutFile: /system/usr/keylayout/Generic.kl
+      KeyCharacterMapFile: /system/usr/keychars/Generic.kcm
+      ConfigurationFile: 
+      HaveKeyboardLayoutOverlay: false
+      VideoDevice: <none>
+    -1: Virtual
+      Classes: KEYBOARD | ALPHAKEY | DPAD | VIRTUAL
+      Path: <virtual>
+      Enabled: true
+      Descriptor: a718a782d34bc767f4689c232d64d527998ea7fd
+      Location: 
+      ControllerNumber: 0
+      UniqueId: <virtual>
+      Identifier: bus=0x0000, vendor=0x0000, product=0x0000, version=0x0000
+      KeyLayoutFile: /system/usr/keylayout/Generic.kl
+      KeyCharacterMapFile: /system/usr/keychars/Virtual.kcm
+      ConfigurationFile: 
+      HaveKeyboardLayoutOverlay: false
+      VideoDevice: <none>
+    4: gpio-keys
+      Classes: KEYBOARD
+      Path: /dev/input/event2
+      Enabled: true
+      Descriptor: 485d69228e24f5e46da1598745890b214130dbc4
+      Location: gpio-keys/input0
+      ControllerNumber: 0
+      UniqueId: 
+      Identifier: bus=0x0019, vendor=0x0001, product=0x0001, version=0x0100
+      KeyLayoutFile: /vendor/usr/keylayout/gpio-keys.kl
+      KeyCharacterMapFile: /system/usr/keychars/Generic.kcm
+      ConfigurationFile: 
+      HaveKeyboardLayoutOverlay: false
+      VideoDevice: <none>
+    5: qpnp_pon
+      Classes: KEYBOARD
+      Path: /dev/input/event0
+      Enabled: true
+      Descriptor: fb60d4f4370f5dbe8267b63d38dea852987571ab
+      Location: qpnp_pon/input0
+      ControllerNumber: 0
+      UniqueId: 
+      Identifier: bus=0x0000, vendor=0x0000, product=0x0000, version=0x0000
+      KeyLayoutFile: /system/usr/keylayout/Generic.kl
+      KeyCharacterMapFile: /system/usr/keychars/Generic.kcm
+      ConfigurationFile: 
+      HaveKeyboardLayoutOverlay: false
+      VideoDevice: <none>
+  Unattached video devices:
+    <none>
+
+Input Reader State (Nums of device: 7):
+  Device 6: lito-mtp-snd-card Button Jack
+    EventHub Devices: [ 1 ] 
+    Generation: 18
+    IsExternal: false
+    AssociatedDisplayPort: <none>
+    AssociatedDisplayUniqueId: <none>
+    HasMic:     false
+    Sources: 0x00000101
+    KeyboardType: 1
+    ControllerNum: 0
+    Keyboard Input Mapper:
+      Parameters:
+        OrientationAware: false
+        HandlesKeyRepeat: false
+      KeyboardType: 1
+      Orientation: 0
+      KeyDowns: 0 keys currently down
+      MetaState: 0x0
+      DownTime: 0
+    KeyboardAccessibility:
+      RepeatKeyMode: 1
+      StickyKeysMode: 0
+      StickyShortcutMode: 0
+      SlowKeyMode: 0
+  Device 5: lito-mtp-snd-card Headset Jack
+    EventHub Devices: [ 2 ] 
+    Generation: 15
+    IsExternal: false
+    AssociatedDisplayPort: <none>
+    AssociatedDisplayUniqueId: <none>
+    HasMic:     false
+    Sources: 0x80000000
+    KeyboardType: 0
+    ControllerNum: 0
+    Switch Input Mapper:
+      SwitchValues: 0
+  Device 4: touch_dev
+    EventHub Devices: [ 3 ] 
+    Generation: 1223
+    IsExternal: false
+    AssociatedDisplayPort: <none>
+    AssociatedDisplayUniqueId: <none>
+    HasMic:     false
+    Sources: 0x00001103
+    KeyboardType: 1
+    ControllerNum: 0
+    Motion Ranges:
+      X: source=0x00001002, min=0.000, max=1079.000, flat=0.000, fuzz=0.000, resolution=0.000
+      Y: source=0x00001002, min=0.000, max=2399.000, flat=0.000, fuzz=0.000, resolution=0.000
+      PRESSURE: source=0x00001002, min=0.000, max=1.000, flat=0.000, fuzz=0.000, resolution=0.000
+      SIZE: source=0x00001002, min=0.000, max=1.000, flat=0.000, fuzz=0.000, resolution=0.000
+      TOUCH_MAJOR: source=0x00001002, min=0.000, max=2631.805, flat=0.000, fuzz=0.000, resolution=0.000
+      TOUCH_MINOR: source=0x00001002, min=0.000, max=2631.805, flat=0.000, fuzz=0.000, resolution=0.000
+      TOOL_MAJOR: source=0x00001002, min=0.000, max=2631.805, flat=0.000, fuzz=0.000, resolution=0.000
+      TOOL_MINOR: source=0x00001002, min=0.000, max=2631.805, flat=0.000, fuzz=0.000, resolution=0.000
+      ORIENTATION: source=0x00001002, min=-1.571, max=1.571, flat=0.000, fuzz=0.000, resolution=0.000
+    Keyboard Input Mapper:
+      Parameters:
+        OrientationAware: false
+        HandlesKeyRepeat: false
+      KeyboardType: 1
+      Orientation: 0
+      KeyDowns: 0 keys currently down
+      MetaState: 0x0
+      DownTime: 0
+    KeyboardAccessibility:
+      RepeatKeyMode: 1
+      StickyKeysMode: 0
+      StickyShortcutMode: 0
+      SlowKeyMode: 0
+    Touch Input Mapper (mode - DIRECT):
+      Parameters:
+        GestureMode: MULTI_TOUCH
+        DeviceType: TOUCH_SCREEN
+        AssociatedDisplay: hasAssociatedDisplay=true, isExternal=false, displayId=''
+        OrientationAware: true
+      Raw Touch Axes:
+        X: min=0, max=1080, flat=0, fuzz=0, resolution=0
+        Y: min=0, max=2400, flat=0, fuzz=0, resolution=0
+        Pressure: min=0, max=255, flat=0, fuzz=0, resolution=0
+        TouchMajor: unknown range
+        TouchMinor: unknown range
+        ToolMajor: min=0, max=2400, flat=0, fuzz=0, resolution=0
+        ToolMinor: min=0, max=2400, flat=0, fuzz=0, resolution=0
+        Orientation: min=0, max=90, flat=0, fuzz=0, resolution=0
+        Distance: unknown range
+        TiltX: unknown range
+        TiltY: unknown range
+        TrackingId: min=0, max=65535, flat=0, fuzz=0, resolution=0
+        Slot: min=0, max=9, flat=0, fuzz=0, resolution=0
+      Calibration:
+        touch.size.calibration: geometric
+        touch.pressure.calibration: physical
+        touch.orientation.calibration: interpolated
+        touch.distance.calibration: none
+        touch.coverage.calibration: none
+      Affine Transformation:
+        X scale: 1.000
+        X ymix: 0.000
+        X offset: 0.000
+        Y xmix: 0.000
+        Y scale: 1.000
+        Y offset: 0.000
+      Viewport INTERNAL: displayId=0, uniqueId=local:4630946747765479041, port=129, orientation=0, logicalFrame=[0, 0, 1080, 2400], physicalFrame=[0, 0, 1080, 2400], deviceSize=[1080, 2400], isActive=[1]
+      RawSurfaceWidth: 1080px
+      RawSurfaceHeight: 2400px
+      SurfaceLeft: 0
+      SurfaceTop: 0
+      SurfaceRight: 1080
+      SurfaceBottom: 2400
+      PhysicalWidth: 1080px
+      PhysicalHeight: 2400px
+      PhysicalLeft: 0
+      PhysicalTop: 0
+      SurfaceOrientation: 0
+      Translation and Scaling Factors:
+        XTranslate: 0.000
+        YTranslate: 0.000
+        XScale: 0.999
+        YScale: 1.000
+        XPrecision: 1.001
+        YPrecision: 1.000
+        GeometricScale: 0.999
+        PressureScale: 0.004
+        SizeScale: 0.000
+        OrientationScale: 0.017
+        DistanceScale: 0.000
+        HaveTilt: false
+        TiltXCenter: 0.000
+        TiltXScale: 0.000
+        TiltYCenter: 0.000
+        TiltYScale: 0.000
+      Last Raw Button State: 0x00000000
+      Last Raw Touch: pointerCount=0
+      Last Cooked Button State: 0x00000000
+      Last Cooked Touch: pointerCount=0
+      Stylus Fusion:
+        ExternalStylusConnected: false
+        External Stylus ID: -1
+        External Stylus Data Timeout: 9223372036854775807
+      External Stylus State:
+        When: 9223372036854775807
+        Pressure: 0.000000
+        Button State: 0x00000000
+        Tool Type: 0
+  Device 23: gpio-keys
+    EventHub Devices: [ 23 ] 
+    Generation: 974
+    IsExternal: false
+    AssociatedDisplayPort: <none>
+    AssociatedDisplayUniqueId: <none>
+    HasMic:     false
+    Sources: 0x00000101
+    KeyboardType: 1
+    ControllerNum: 0
+    Keyboard Input Mapper:
+      Parameters:
+        OrientationAware: false
+        HandlesKeyRepeat: false
+      KeyboardType: 1
+      Orientation: 0
+      KeyDowns: 0 keys currently down
+      MetaState: 0x0
+      DownTime: 721250635965000
+    KeyboardAccessibility:
+      RepeatKeyMode: 1
+      StickyKeysMode: 0
+      StickyShortcutMode: 0
+      SlowKeyMode: 0
+  Device 3: gpio-keys
+    EventHub Devices: [ 4 ] 
+    Generation: 9
+    IsExternal: false
+    AssociatedDisplayPort: <none>
+    AssociatedDisplayUniqueId: <none>
+    HasMic:     false
+    Sources: 0x00000101
+    KeyboardType: 1
+    ControllerNum: 0
+    Keyboard Input Mapper:
+      Parameters:
+        OrientationAware: false
+        HandlesKeyRepeat: false
+      KeyboardType: 1
+      Orientation: 0
+      KeyDowns: 0 keys currently down
+      MetaState: 0x0
+      DownTime: 0
+    KeyboardAccessibility:
+      RepeatKeyMode: 1
+      StickyKeysMode: 0
+      StickyShortcutMode: 0
+      SlowKeyMode: 0
+  Device 2: qpnp_pon
+    EventHub Devices: [ 5 ] 
+    Generation: 6
+    IsExternal: false
+    AssociatedDisplayPort: <none>
+    AssociatedDisplayUniqueId: <none>
+    HasMic:     false
+    Sources: 0x00000101
+    KeyboardType: 1
+    ControllerNum: 0
+    Keyboard Input Mapper:
+      Parameters:
+        OrientationAware: false
+        HandlesKeyRepeat: false
+      KeyboardType: 1
+      Orientation: 0
+      KeyDowns: 0 keys currently down
+      MetaState: 0x0
+      DownTime: 722348396361000
+    KeyboardAccessibility:
+      RepeatKeyMode: 1
+      StickyKeysMode: 0
+      StickyShortcutMode: 0
+      SlowKeyMode: 0
+  Device -1: Virtual
+    EventHub Devices: [ -1 ] 
+    Generation: 3
+    IsExternal: false
+    AssociatedDisplayPort: <none>
+    AssociatedDisplayUniqueId: <none>
+    HasMic:     false
+    Sources: 0x00000301
+    KeyboardType: 2
+    ControllerNum: 0
+    Keyboard Input Mapper:
+      Parameters:
+        OrientationAware: false
+        HandlesKeyRepeat: false
+      KeyboardType: 2
+      Orientation: 0
+      KeyDowns: 0 keys currently down
+      MetaState: 0x0
+      DownTime: 0
+    KeyboardAccessibility:
+      RepeatKeyMode: 1
+      StickyKeysMode: 0
+      StickyShortcutMode: 0
+      SlowKeyMode: 0
+  Configuration:
+    ExcludedDeviceNames: [qti-haptics, qcom-hv-haptics]
+    VirtualKeyQuietTime: 0.0ms
+    PointerVelocityControlParameters: scale=1.000, lowThreshold=500.000, highThreshold=3000.000, acceleration=3.000
+    WheelVelocityControlParameters: scale=1.000, lowThreshold=15.000, highThreshold=50.000, acceleration=4.000
+    PointerGesture:
+      Enabled: true
+      QuietInterval: 100.0ms
+      DragMinSwitchSpeed: 50.0px/s
+      TapInterval: 150.0ms
+      TapDragInterval: 300.0ms
+      TapSlop: 20.0px
+      MultitouchSettleInterval: 100.0ms
+      MultitouchMinDistance: 15.0px
+      SwipeTransitionAngleCosine: 0.3
+      SwipeMaxWidthRatio: 0.2
+      MovementSpeedRatio: 0.8
+      ZoomSpeedRatio: 0.3
+      Viewports:
+        Viewport INTERNAL: displayId=0, uniqueId=local:4630946747765479041, port=129, orientation=0, logicalFrame=[0, 0, 1080, 2400], physicalFrame=[0, 0, 1080, 2400], deviceSize=[1080, 2400], isActive=[1]
+
+Input Classifier State:
+  Motion Classifier:
+    <nullptr>
+
+Input Dispatcher State:
+  DispatchEnabled: true
+  DispatchFrozen: false
+  InputFilterEnabled: true
+  FocusedDisplayId: 0
+  FocusedApplications:
+    displayId=0, name='ActivityRecord{126c2e0 u0 in.hridayan.ashell/.activities.MainActivity t7751}', dispatchingTimeout=9990ms
+  FocusedWindows:
+    displayId=0, name='5652434 in.hridayan.ashell/in.hridayan.ashell.activities.MainActivity'
+  FocusRequests:
+    displayId=0, name='5652434 in.hridayan.ashell/in.hridayan.ashell.activities.MainActivity' result='OK'
+  FocusedWindowRequestedPointerCapture: false
+  CurrentWindowWithPointerCapture: None
+  TouchStates: <no displays touched>
+  Display: 0
+    Windows:
+      0: name='a8626f0 ScreenDecorOverlayBottom', id=379224, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=true, alpha=1.00, flags=NOT_FOCUSABLE | NOT_TOUCH_MODAL | LAYOUT_IN_SCREEN | SPLIT_TOUCH | SLIPPERY, type=2024, frame=[0,2268][1080,2400], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=<empty>, inputFeatures=0x0, ownerPid=3452, ownerUid=10239, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (TRANSLATE)
+            1.0000  -0.0000  0.0000
+            -0.0000  1.0000  -2268.0000
+            0.0000  0.0000  1.0000
+      1: name='73805ec ScreenDecorOverlay', id=379221, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=true, alpha=1.00, flags=NOT_FOCUSABLE | NOT_TOUCH_MODAL | LAYOUT_IN_SCREEN | SPLIT_TOUCH | SLIPPERY, type=2024, frame=[0,0][1080,117], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=[502,0][578,102], inputFeatures=0x0, ownerPid=3452, ownerUid=10239, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+      2: name='72d3b50 Round_Corner_Mask_Notch_Land', id=75, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=true, alpha=0.00, flags=NOT_FOCUSABLE | NOT_TOUCHABLE | LAYOUT_IN_SCREEN | LAYOUT_NO_LIMITS | LAYOUT_INSET_DECOR | HARDWARE_ACCELERATED, type=2015, frame=[0,0][177,1080], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=[-48,0][177,1080], inputFeatures=0x0, ownerPid=2712, ownerUid=1000, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (TRANSLATE)
+            1.0000  -0.0000  48.0000
+            -0.0000  1.0000  0.0000
+            0.0000  0.0000  1.0000
+      3: name='1fc1e8a NavigationBar0', id=451993, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=true, alpha=1.00, flags=NOT_FOCUSABLE | NOT_TOUCH_MODAL | TOUCHABLE_WHEN_WAKING | WATCH_OUTSIDE_TOUCH | SPLIT_TOUCH | HARDWARE_ACCELERATED, type=2019, frame=[0,2274][1080,2400], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=<empty>, inputFeatures=0x0, ownerPid=3452, ownerUid=10239, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (TRANSLATE)
+            1.0000  -0.0000  0.0000
+            -0.0000  1.0000  -2274.0000
+            0.0000  0.0000  1.0000
+      4: name='44b962b StatusBar', id=379240, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=true, alpha=1.00, flags=NOT_FOCUSABLE | SPLIT_TOUCH | HARDWARE_ACCELERATED | DRAWS_SYSTEM_BAR_BACKGROUNDS, type=2000, frame=[0,0][1080,102], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=[0,0][1080,102], inputFeatures=0x0, ownerPid=3452, ownerUid=10239, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+      5: name='4b2bc7c Round_Corner_Mask_Notch', id=76, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=true, alpha=0.00, flags=NOT_FOCUSABLE | NOT_TOUCHABLE | LAYOUT_NO_LIMITS | LAYOUT_INSET_DECOR | HARDWARE_ACCELERATED, type=2022, frame=[0,102][1080,177], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=[0,102][1080,177], inputFeatures=0x0, ownerPid=2712, ownerUid=1000, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (TRANSLATE)
+            1.0000  -0.0000  0.0000
+            -0.0000  1.0000  -102.0000
+            0.0000  0.0000  1.0000
+      6: name='recents_animation_input_consumer', id=452012, displayId=0, portalToDisplayId=-1, paused=false, focusable=true, hasWallpaper=false, visible=false, alpha=1.00, flags=0x0, type=2022, frame=[0,0][1080,2400], globalScale=1.000000, applicationInfo.name=recents_animation_input_consumer, applicationInfo.token=0xb400006fa644bd70, touchableRegion=[0,0][1080,2400], inputFeatures=0x0, ownerPid=1414, ownerUid=1000, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+      7: name='1f85253 InputMethod', id=481060, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=true, alpha=1.00, flags=NOT_FOCUSABLE | LAYOUT_IN_SCREEN | SPLIT_TOUCH | HARDWARE_ACCELERATED | DRAWS_SYSTEM_BAR_BACKGROUNDS, type=2011, frame=[0,102][1080,2400], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=[0,1517][1080,2274], inputFeatures=0x0, ownerPid=17316, ownerUid=10298, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (TRANSLATE)
+            1.0000  -0.0000  0.0000
+            -0.0000  1.0000  -102.0000
+            0.0000  0.0000  1.0000
+      8: name='5652434 in.hridayan.ashell/in.hridayan.ashell.activities.MainActivity', id=481054, displayId=0, portalToDisplayId=-1, paused=false, focusable=true, hasWallpaper=false, visible=true, alpha=1.00, flags=NOT_TOUCH_MODAL | LAYOUT_IN_SCREEN | LAYOUT_INSET_DECOR | SPLIT_TOUCH | HARDWARE_ACCELERATED | DRAWS_SYSTEM_BAR_BACKGROUNDS, type=FIRST_APPLICATION_WINDOW, frame=[0,0][1080,2400], globalScale=1.000000, applicationInfo.name=ActivityRecord{126c2e0 u0 in.hridayan.ashell/.activities.MainActivity t7751}, applicationInfo.token=0xb400006fa63a0410, touchableRegion=[0,0][1080,2400], inputFeatures=0x0, ownerPid=4414, ownerUid=10612, dispatchingTimeout=9990ms, trustedOverlay=false, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+      9: name='Wallpaper BBQ wrapper#0', id=463002, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=false, alpha=1.00, flags=NOT_TOUCH_MODAL, type=UNKNOWN, frame=[0,0][1080,2400], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=<empty>, inputFeatures=NO_INPUT_CHANNEL, ownerPid=3452, ownerUid=10239, dispatchingTimeout=5000ms, trustedOverlay=false, hasToken=false, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+      10: name='7667fce com.android.systemui.ImageWallpaper', id=462999, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=false, alpha=1.00, flags=NOT_FOCUSABLE | NOT_TOUCHABLE | LAYOUT_IN_SCREEN | LAYOUT_NO_LIMITS | SCALED | LAYOUT_INSET_DECOR, type=2013, frame=[0,0][0,0], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=[0,0][1080,2400], inputFeatures=0x0, ownerPid=3452, ownerUid=10239, dispatchingTimeout=9990ms, trustedOverlay=false, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+  Global monitors in display 0:
+    0: 'PointerEventDispatcher0 (server)', 
+  Gesture monitors in display 0:
+    0: 'edge-swipe (server)', 
+    1: 'swipe-up (server)', 
+    2: 'swipe-up (server)', 
+    3: 'swipe-up (server)', 
+    4: 'swipe-up (server)', 
+  RecentQueue: length=10
+    MotionEvent, age=144ms
+    MotionEvent, age=135ms
+    MotionEvent, age=127ms
+    MotionEvent, age=118ms
+    MotionEvent, age=111ms
+    MotionEvent, age=102ms
+    MotionEvent, age=93ms
+    MotionEvent, age=85ms
+    MotionEvent, age=76ms
+    MotionEvent, age=68ms
+  PendingEvent: <none>
+  InboundQueue: <empty>
+  ReplacedKeys: <empty>
+  Connections:
+    517: channelName='5652434 in.hridayan.ashell/in.hridayan.ashell.activities.MainActivity (server)', windowName='5652434 in.hridayan.ashell/in.hridayan.ashell.activities.MainActivity (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    406: channelName='e39a717 com.openai.chatgpt/com.openai.chatgpt.MainActivity (server)', windowName='e39a717 com.openai.chatgpt/com.openai.chatgpt.MainActivity (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    800: channelName='62a118a com.lge.launcher3/com.lge.launcher3.LauncherExtension (server)', windowName='62a118a com.lge.launcher3/com.lge.launcher3.LauncherExtension (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    575: channelName='7667fce com.android.systemui.ImageWallpaper (server)', windowName='7667fce com.android.systemui.ImageWallpaper (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    785: channelName='232699b pip-dismiss-overlay (server)', windowName='232699b pip-dismiss-overlay (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    727: channelName='swipe-up (server)', windowName='swipe-up (server)', status=NORMAL, monitor=true, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    723: channelName='swipe-up (server)', windowName='swipe-up (server)', status=NORMAL, monitor=true, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    570: channelName='4e125b ClipTray (server)', windowName='4e125b ClipTray (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    574: channelName='recents_animation_input_consumer (server)', windowName='recents_animation_input_consumer (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    704: channelName='edge-swipe (server)', windowName='edge-swipe (server)', status=NORMAL, monitor=true, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    217: channelName='1fc1e8a NavigationBar0 (server)', windowName='1fc1e8a NavigationBar0 (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    371: channelName='ed1282e SecondaryHomeHandle0 (server)', windowName='ed1282e SecondaryHomeHandle0 (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    359: channelName='1f85253 InputMethod (server)', windowName='1f85253 InputMethod (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    713: channelName='swipe-up (server)', windowName='swipe-up (server)', status=NORMAL, monitor=true, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    705: channelName='a5cc4ea EdgeBackGestureHandler0 (server)', windowName='a5cc4ea EdgeBackGestureHandler0 (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    839: channelName='8683a41 RightContextualNavi#0/u0 (server)', windowName='8683a41 RightContextualNavi#0/u0 (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    837: channelName='89aa90e LeftContextualNavi#0/u0 (server)', windowName='89aa90e LeftContextualNavi#0/u0 (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    597: channelName='2db7eac ShellDropTarget (server)', windowName='2db7eac ShellDropTarget (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    318: channelName='swipe-up (server)', windowName='swipe-up (server)', status=NORMAL, monitor=true, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    392: channelName='73805ec ScreenDecorOverlay (server)', windowName='73805ec ScreenDecorOverlay (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    380: channelName='44b962b StatusBar (server)', windowName='44b962b StatusBar (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    338: channelName='99d191f NotificationShade (server)', windowName='99d191f NotificationShade (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    399: channelName='a8626f0 ScreenDecorOverlayBottom (server)', windowName='a8626f0 ScreenDecorOverlayBottom (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    411: channelName='4b2bc7c Round_Corner_Mask_Notch (server)', windowName='4b2bc7c Round_Corner_Mask_Notch (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    222: channelName='PointerEventDispatcher0 (server)', windowName='PointerEventDispatcher0 (server)', status=NORMAL, monitor=true, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    409: channelName='72d3b50 Round_Corner_Mask_Notch_Land (server)', windowName='72d3b50 Round_Corner_Mask_Notch_Land (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+  AppSwitch: not pending
+  Configuration:
+    KeyRepeatDelay: 50ms
+    KeyRepeatTimeout: 500ms
+    LatencyTracker:
+      mTimelines.size() = 0
+      mEventTimes.size() = 0
+    LatencyAggregator:
+      Sketches:
+        mDownSketches[0]->num_values = 0 size = 0.0KB mMoveSketches[0]->num_values = 0 size = 0.0KB
+        mDownSketches[1]->num_values = 0 size = 0.0KB mMoveSketches[1]->num_values = 0 size = 0.0KB
+        mDownSketches[2]->num_values = 0 size = 0.0KB mMoveSketches[2]->num_values = 0 size = 0.0KB
+        mDownSketches[3]->num_values = 0 size = 0.0KB mMoveSketches[3]->num_values = 0 size = 0.0KB
+        mDownSketches[4]->num_values = 0 size = 0.0KB mMoveSketches[4]->num_values = 0 size = 0.0KB
+        mDownSketches[5]->num_values = 0 size = 0.0KB mMoveSketches[5]->num_values = 0 size = 0.0KB
+        mDownSketches[6]->num_values = 0 size = 0.0KB mMoveSketches[6]->num_values = 0 size = 0.0KB
+      mNumSketchEventsProcessed=0
+      mLastSlowEventTime=0
+      mNumEventsSinceLastSlowEventReport = 0
+      mNumSkippedSlowEvents = 0
+
+Input Dispatcher State at time of last ANR:
+  ANR:
+    Time: 2026-12-09 14:40:43
+    Reason: 9c6feb9 com.aether.app.debug/com.aether.app.MainActivity (server) is not responding. Waited 9990ms for MotionEvent
+    Window: <unknown application or window>
+  DispatchEnabled: true
+  DispatchFrozen: false
+  InputFilterEnabled: true
+  FocusedDisplayId: 0
+  FocusedApplications:
+    displayId=0, name='ActivityRecord{6e7aa00 u0 com.instagram.android/.activity.MainTabActivity t6569}', dispatchingTimeout=9990ms
+  FocusedWindows:
+    displayId=0, name='5cef4cc com.instagram.android/com.instagram.android.activity.MainTabActivity'
+  FocusRequests:
+    displayId=0, name='5cef4cc com.instagram.android/com.instagram.android.activity.MainTabActivity' result='OK'
+  FocusedWindowRequestedPointerCapture: false
+  CurrentWindowWithPointerCapture: None
+  TouchStates: <no displays touched>
+  Display: 0
+    Windows:
+      0: name='f7187f4 ScreenDecorOverlayBottom', id=88, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=true, alpha=1.00, flags=NOT_FOCUSABLE | NOT_TOUCH_MODAL | LAYOUT_IN_SCREEN | SPLIT_TOUCH | SLIPPERY, type=2024, frame=[0,2268][1080,2400], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=<empty>, inputFeatures=0x0, ownerPid=2384, ownerUid=10239, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (TRANSLATE)
+            1.0000  -0.0000  0.0000
+            -0.0000  1.0000  -2268.0000
+            0.0000  0.0000  1.0000
+      1: name='b57ccdf ScreenDecorOverlay', id=87, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=true, alpha=1.00, flags=NOT_FOCUSABLE | NOT_TOUCH_MODAL | LAYOUT_IN_SCREEN | SPLIT_TOUCH | SLIPPERY, type=2024, frame=[0,0][1080,117], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=[502,0][578,102], inputFeatures=0x0, ownerPid=2384, ownerUid=10239, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+      2: name='72d3b50 Round_Corner_Mask_Notch_Land', id=75, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=true, alpha=0.00, flags=NOT_FOCUSABLE | NOT_TOUCHABLE | LAYOUT_IN_SCREEN | LAYOUT_NO_LIMITS | LAYOUT_INSET_DECOR | HARDWARE_ACCELERATED, type=2015, frame=[0,0][177,1080], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=[-48,0][177,1080], inputFeatures=0x0, ownerPid=2712, ownerUid=1000, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (TRANSLATE)
+            1.0000  -0.0000  48.0000
+            -0.0000  1.0000  0.0000
+            0.0000  0.0000  1.0000
+      3: name='6e196ba NavigationBar0', id=115, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=true, alpha=1.00, flags=NOT_FOCUSABLE | NOT_TOUCH_MODAL | TOUCHABLE_WHEN_WAKING | WATCH_OUTSIDE_TOUCH | SPLIT_TOUCH | HARDWARE_ACCELERATED, type=2019, frame=[0,2274][1080,2400], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=<empty>, inputFeatures=0x0, ownerPid=2384, ownerUid=10239, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (TRANSLATE)
+            1.0000  -0.0000  0.0000
+            -0.0000  1.0000  -2274.0000
+            0.0000  0.0000  1.0000
+      4: name='c2e9e51 StatusBar', id=93, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=true, alpha=1.00, flags=NOT_FOCUSABLE | SPLIT_TOUCH | HARDWARE_ACCELERATED | DRAWS_SYSTEM_BAR_BACKGROUNDS, type=2000, frame=[0,0][1080,102], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=[0,0][1080,102], inputFeatures=0x0, ownerPid=2384, ownerUid=10239, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+      5: name='4b2bc7c Round_Corner_Mask_Notch', id=76, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=true, alpha=0.00, flags=NOT_FOCUSABLE | NOT_TOUCHABLE | LAYOUT_NO_LIMITS | LAYOUT_INSET_DECOR | HARDWARE_ACCELERATED, type=2022, frame=[0,102][1080,177], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=[0,102][1080,177], inputFeatures=0x0, ownerPid=2712, ownerUid=1000, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (TRANSLATE)
+            1.0000  -0.0000  0.0000
+            -0.0000  1.0000  -102.0000
+            0.0000  0.0000  1.0000
+      6: name='5cef4cc com.instagram.android/com.instagram.android.activity.MainTabActivity', id=249307, displayId=0, portalToDisplayId=-1, paused=false, focusable=true, hasWallpaper=false, visible=true, alpha=1.00, flags=NOT_TOUCH_MODAL | LAYOUT_IN_SCREEN | LAYOUT_INSET_DECOR | SPLIT_TOUCH | HARDWARE_ACCELERATED | DRAWS_SYSTEM_BAR_BACKGROUNDS, type=FIRST_APPLICATION_WINDOW, frame=[0,0][1080,2400], globalScale=1.000000, applicationInfo.name=ActivityRecord{6e7aa00 u0 com.instagram.android/.activity.MainTabActivity t6569}, applicationInfo.token=0xb400006fa63d75b0, touchableRegion=[0,0][1080,2400], inputFeatures=0x0, ownerPid=3845, ownerUid=10318, dispatchingTimeout=9990ms, trustedOverlay=false, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+      7: name='SurfaceView[com.instagram.android/com.instagram.android.activity.MainTabActivity]@3845(BLAST)#0', id=249316, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=false, alpha=1.00, flags=NOT_TOUCH_MODAL, type=UNKNOWN, frame=[0,0][0,0], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=<empty>, inputFeatures=NO_INPUT_CHANNEL, ownerPid=3845, ownerUid=10318, dispatchingTimeout=5000ms, trustedOverlay=false, hasToken=false, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+      8: name='bbq-wrapper#0', id=249318, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=true, alpha=1.00, flags=NOT_TOUCH_MODAL, type=UNKNOWN, frame=[0,387][1080,2306], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=<empty>, inputFeatures=NO_INPUT_CHANNEL, ownerPid=3845, ownerUid=10318, dispatchingTimeout=5000ms, trustedOverlay=false, hasToken=false, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (TRANSLATE)
+            1.0000  -0.0000  0.0000
+            -0.0000  1.0000  -387.0000
+            0.0000  0.0000  1.0000
+      9: name='4210509#0', id=249313, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=false, alpha=1.00, flags=NOT_TOUCH_MODAL, type=UNKNOWN, frame=[0,0][0,0], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=<empty>, inputFeatures=NO_INPUT_CHANNEL, ownerPid=3845, ownerUid=10318, dispatchingTimeout=5000ms, trustedOverlay=false, hasToken=false, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+      10: name='recents_animation_input_consumer', id=200, displayId=0, portalToDisplayId=-1, paused=false, focusable=true, hasWallpaper=false, visible=false, alpha=1.00, flags=0x0, type=2022, frame=[0,0][1080,2400], globalScale=1.000000, applicationInfo.name=recents_animation_input_consumer, applicationInfo.token=0xb400006fa63b6b50, touchableRegion=[0,0][1080,2400], inputFeatures=0x0, ownerPid=1414, ownerUid=1000, dispatchingTimeout=9990ms, trustedOverlay=true, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+      11: name='com.aether.app.debug/com.aether.app.MainActivity@2255#0', id=249230, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=true, visible=false, alpha=1.00, flags=NOT_TOUCH_MODAL, type=FIRST_APPLICATION_WINDOW, frame=[0,0][1080,2400], globalScale=1.000000, applicationInfo.name=ActivityRecord{48e3845 u0 com.aether.app.debug/com.aether.app.MainActivity t6567}, applicationInfo.token=0xb400006fa640fd10, touchableRegion=<empty>, inputFeatures=NO_INPUT_CHANNEL, ownerPid=2255, ownerUid=10842, dispatchingTimeout=0ms, trustedOverlay=false, hasToken=false, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+      12: name='Wallpaper BBQ wrapper#0', id=715, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=false, alpha=1.00, flags=NOT_TOUCH_MODAL, type=UNKNOWN, frame=[0,0][1080,2400], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=<empty>, inputFeatures=NO_INPUT_CHANNEL, ownerPid=2384, ownerUid=10239, dispatchingTimeout=5000ms, trustedOverlay=false, hasToken=false, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+      13: name='87cc6c0 com.android.systemui.ImageWallpaper', id=711, displayId=0, portalToDisplayId=-1, paused=false, focusable=false, hasWallpaper=false, visible=false, alpha=1.00, flags=NOT_FOCUSABLE | NOT_TOUCHABLE | LAYOUT_IN_SCREEN | LAYOUT_NO_LIMITS | SCALED | LAYOUT_INSET_DECOR, type=2013, frame=[0,0][0,0], globalScale=1.000000, applicationInfo.name=, applicationInfo.token=<null>, touchableRegion=[0,0][1080,2400], inputFeatures=0x0, ownerPid=2384, ownerUid=10239, dispatchingTimeout=9990ms, trustedOverlay=false, hasToken=true, touchOcclusionMode=BLOCK_UNTRUSTED
+        transform (ROT_0) (IDENTITY)
+  Global monitors in display 0:
+    0: 'PointerEventDispatcher0 (server)', 
+  Gesture monitors in display 0:
+    0: 'edge-swipe (server)', 
+    1: 'swipe-up (server)', 
+    2: 'swipe-up (server)', 
+    3: 'swipe-up (server)', 
+    4: 'swipe-up (server)', 
+  RecentQueue: length=10
+    MotionEvent, age=249ms
+    MotionEvent, age=241ms
+    MotionEvent, age=233ms
+    MotionEvent, age=225ms
+    MotionEvent, age=216ms
+    MotionEvent, age=208ms
+    MotionEvent, age=200ms
+    MotionEvent, age=191ms
+    MotionEvent, age=182ms
+    MotionEvent, age=174ms
+  PendingEvent: <none>
+  InboundQueue: <empty>
+  ReplacedKeys: <empty>
+  Connections:
+    646: channelName='5cef4cc com.instagram.android/com.instagram.android.activity.MainTabActivity (server)', windowName='5cef4cc com.instagram.android/com.instagram.android.activity.MainTabActivity (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    383: channelName='9c6feb9 com.aether.app.debug/com.aether.app.MainActivity (server)', windowName='9c6feb9 com.aether.app.debug/com.aether.app.MainActivity (server)', status=NORMAL, monitor=false, responsive=false
+      OutboundQueue: length=9
+        MotionEvent, seq=16915290, targetFlags=0x00000105, resolvedAction=2, age=5679ms, wait=5623ms
+        MotionEvent, seq=16915297, targetFlags=0x00000105, resolvedAction=2, age=5671ms
+        MotionEvent, seq=16915304, targetFlags=0x00000105, resolvedAction=2, age=5663ms
+        MotionEvent, seq=16915311, targetFlags=0x00000105, resolvedAction=2, age=5654ms
+        MotionEvent, seq=16915318, targetFlags=0x00000105, resolvedAction=2, age=5646ms
+        MotionEvent, seq=16915325, targetFlags=0x00000105, resolvedAction=2, age=5637ms
+        MotionEvent, seq=16915332, targetFlags=0x00000105, resolvedAction=2, age=5629ms
+        MotionEvent, seq=16915339, targetFlags=0x00000100, resolvedAction=3, age=5623ms
+        FocusEvent(hasFocus=false), seq=16915364, targetFlags=0x00000100, resolvedAction=0, age=5588ms
+      WaitQueue: length=79
+        MotionEvent, seq=16914735, targetFlags=0x00000105, resolvedAction=2, age=10140ms, wait=9994ms
+        MotionEvent, seq=16914742, targetFlags=0x00000105, resolvedAction=2, age=10132ms, wait=9994ms
+        MotionEvent, seq=16914749, targetFlags=0x00000105, resolvedAction=2, age=10123ms, wait=9994ms
+        MotionEvent, seq=16914756, targetFlags=0x00000105, resolvedAction=2, age=10115ms, wait=9994ms
+        MotionEvent, seq=16914763, targetFlags=0x00000105, resolvedAction=2, age=10107ms, wait=9994ms
+        MotionEvent, seq=16914770, targetFlags=0x00000105, resolvedAction=2, age=10098ms, wait=9994ms
+        MotionEvent, seq=16914777, targetFlags=0x00000105, resolvedAction=2, age=10090ms, wait=9994ms
+        MotionEvent, seq=16914784, targetFlags=0x00000105, resolvedAction=2, age=10082ms, wait=9994ms
+        MotionEvent, seq=16914791, targetFlags=0x00000105, resolvedAction=2, age=10073ms, wait=9994ms
+        MotionEvent, seq=16914798, targetFlags=0x00000105, resolvedAction=2, age=10065ms, wait=9994ms
+        MotionEvent, seq=16914805, targetFlags=0x00000105, resolvedAction=2, age=10056ms, wait=9994ms
+        MotionEvent, seq=16914812, targetFlags=0x00000105, resolvedAction=2, age=10048ms, wait=9994ms
+        MotionEvent, seq=16914819, targetFlags=0x00000105, resolvedAction=2, age=10040ms, wait=9994ms
+        MotionEvent, seq=16914826, targetFlags=0x00000105, resolvedAction=2, age=10031ms, wait=9994ms
+        MotionEvent, seq=16914833, targetFlags=0x00000105, resolvedAction=2, age=10023ms, wait=9994ms
+        MotionEvent, seq=16914840, targetFlags=0x00000105, resolvedAction=2, age=10015ms, wait=9994ms
+        MotionEvent, seq=16914847, targetFlags=0x00000105, resolvedAction=2, age=10006ms, wait=9994ms
+        MotionEvent, seq=16914854, targetFlags=0x00000105, resolvedAction=2, age=9998ms, wait=9994ms
+        MotionEvent, seq=16914861, targetFlags=0x00000105, resolvedAction=2, age=9990ms, wait=9988ms
+        MotionEvent, seq=16914868, targetFlags=0x00000105, resolvedAction=2, age=9981ms, wait=9980ms
+        MotionEvent, seq=16914875, targetFlags=0x00000105, resolvedAction=2, age=9973ms, wait=9972ms
+        MotionEvent, seq=16914882, targetFlags=0x00000105, resolvedAction=2, age=9965ms, wait=9964ms
+        MotionEvent, seq=16914889, targetFlags=0x00000105, resolvedAction=2, age=9956ms, wait=9955ms
+        MotionEvent, seq=16914896, targetFlags=0x00000105, resolvedAction=2, age=9948ms, wait=9947ms
+        MotionEvent, seq=16914903, targetFlags=0x00000105, resolvedAction=2, age=9939ms, wait=9939ms
+        <skipped 29 entries>
+        MotionEvent, seq=16915114, targetFlags=0x00000105, resolvedAction=2, age=8728ms, wait=8727ms
+        MotionEvent, seq=16915121, targetFlags=0x00000105, resolvedAction=2, age=8720ms, wait=8719ms
+        MotionEvent, seq=16915128, targetFlags=0x00000105, resolvedAction=2, age=8712ms, wait=8710ms
+        MotionEvent, seq=16915135, targetFlags=0x00000105, resolvedAction=2, age=8703ms, wait=8702ms
+        MotionEvent, seq=16915142, targetFlags=0x00000105, resolvedAction=2, age=8695ms, wait=8694ms
+        MotionEvent, seq=16915149, targetFlags=0x00000105, resolvedAction=2, age=8686ms, wait=8685ms
+        MotionEvent, seq=16915156, targetFlags=0x00000105, resolvedAction=2, age=8678ms, wait=8677ms
+        MotionEvent, seq=16915163, targetFlags=0x00000105, resolvedAction=2, age=8670ms, wait=8669ms
+        MotionEvent, seq=16915170, targetFlags=0x00000105, resolvedAction=2, age=8662ms, wait=8660ms
+        MotionEvent, seq=16915177, targetFlags=0x00000105, resolvedAction=2, age=8653ms, wait=8652ms
+        MotionEvent, seq=16915184, targetFlags=0x00000105, resolvedAction=2, age=8645ms, wait=8644ms
+        MotionEvent, seq=16915191, targetFlags=0x00000105, resolvedAction=2, age=8636ms, wait=8635ms
+        MotionEvent, seq=16915198, targetFlags=0x00000105, resolvedAction=2, age=8628ms, wait=8627ms
+        MotionEvent, seq=16915205, targetFlags=0x00000105, resolvedAction=2, age=8620ms, wait=8619ms
+        MotionEvent, seq=16915212, targetFlags=0x00000105, resolvedAction=2, age=8611ms, wait=8610ms
+        MotionEvent, seq=16915219, targetFlags=0x00000105, resolvedAction=2, age=8603ms, wait=8601ms
+        MotionEvent, seq=16915226, targetFlags=0x00000105, resolvedAction=1, age=8594ms, wait=8593ms
+        MotionEvent, seq=16915234, targetFlags=0x00000105, resolvedAction=0, age=5744ms, wait=5742ms
+        MotionEvent, seq=16915241, targetFlags=0x00000105, resolvedAction=2, age=5738ms, wait=5737ms
+        MotionEvent, seq=16915248, targetFlags=0x00000105, resolvedAction=2, age=5729ms, wait=5726ms
+        MotionEvent, seq=16915255, targetFlags=0x00000105, resolvedAction=2, age=5721ms, wait=5721ms
+        MotionEvent, seq=16915262, targetFlags=0x00000105, resolvedAction=2, age=5713ms, wait=5712ms
+        MotionEvent, seq=16915269, targetFlags=0x00000105, resolvedAction=2, age=5704ms, wait=5700ms
+        MotionEvent, seq=16915276, targetFlags=0x00000105, resolvedAction=2, age=5696ms, wait=5695ms
+        MotionEvent, seq=16915283, targetFlags=0x00000105, resolvedAction=2, age=5688ms, wait=5687ms
+    560: channelName='swipe-up (server)', windowName='swipe-up (server)', status=NORMAL, monitor=true, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    847: channelName='e6351ac pip-dismiss-overlay (server)', windowName='e6351ac pip-dismiss-overlay (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    741: channelName='2323244 com.lge.launcher3/com.lge.launcher3.LauncherExtension (server)', windowName='2323244 com.lge.launcher3/com.lge.launcher3.LauncherExtension (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    430: channelName='479df68 ClipTray (server)', windowName='479df68 ClipTray (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    358: channelName='87cc6c0 com.android.systemui.ImageWallpaper (server)', windowName='87cc6c0 com.android.systemui.ImageWallpaper (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    411: channelName='4b2bc7c Round_Corner_Mask_Notch (server)', windowName='4b2bc7c Round_Corner_Mask_Notch (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    392: channelName='b90408b ShellDropTarget (server)', windowName='b90408b ShellDropTarget (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    397: channelName='swipe-up (server)', windowName='swipe-up (server)', status=NORMAL, monitor=true, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    217: channelName='6e196ba NavigationBar0 (server)', windowName='6e196ba NavigationBar0 (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    637: channelName='swipe-up (server)', windowName='swipe-up (server)', status=NORMAL, monitor=true, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    352: channelName='a5b2ac9 SecondaryHomeHandle0 (server)', windowName='a5b2ac9 SecondaryHomeHandle0 (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    630: channelName='2fce98b RightContextualNavi#0/u0 (server)', windowName='2fce98b RightContextualNavi#0/u0 (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    222: channelName='PointerEventDispatcher0 (server)', windowName='PointerEventDispatcher0 (server)', status=NORMAL, monitor=true, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    635: channelName='3d2132 EdgeBackGestureHandler0 (server)', windowName='3d2132 EdgeBackGestureHandler0 (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    334: channelName='b57ccdf ScreenDecorOverlay (server)', windowName='b57ccdf ScreenDecorOverlay (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    337: channelName='f7187f4 ScreenDecorOverlayBottom (server)', windowName='f7187f4 ScreenDecorOverlayBottom (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    401: channelName='swipe-up (server)', windowName='swipe-up (server)', status=NORMAL, monitor=true, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    676: channelName='609dea0 InputMethod (server)', windowName='609dea0 InputMethod (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    624: channelName='6b12b4d LeftContextualNavi#0/u0 (server)', windowName='6b12b4d LeftContextualNavi#0/u0 (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    409: channelName='72d3b50 Round_Corner_Mask_Notch_Land (server)', windowName='72d3b50 Round_Corner_Mask_Notch_Land (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    301: channelName='c2e9e51 StatusBar (server)', windowName='c2e9e51 StatusBar (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    265: channelName='3a5465c NotificationShade (server)', windowName='3a5465c NotificationShade (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    367: channelName='recents_animation_input_consumer (server)', windowName='recents_animation_input_consumer (server)', status=NORMAL, monitor=false, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+    634: channelName='edge-swipe (server)', windowName='edge-swipe (server)', status=NORMAL, monitor=true, responsive=true
+      OutboundQueue: <empty>
+      WaitQueue: <empty>
+  AppSwitch: not pending
+  Configuration:
+    KeyRepeatDelay: 50ms
+    KeyRepeatTimeout: 500ms
+    LatencyTracker:
+      mTimelines.size() = 0
+      mEventTimes.size() = 0
+    LatencyAggregator:
+      Sketches:
+        mDownSketches[0]->num_values = 0 size = 0.0KB mMoveSketches[0]->num_values = 0 size = 0.0KB
+        mDownSketches[1]->num_values = 0 size = 0.0KB mMoveSketches[1]->num_values = 0 size = 0.0KB
+        mDownSketches[2]->num_values = 0 size = 0.0KB mMoveSketches[2]->num_values = 0 size = 0.0KB
+        mDownSketches[3]->num_values = 0 size = 0.0KB mMoveSketches[3]->num_values = 0 size = 0.0KB
+        mDownSketches[4]->num_values = 0 size = 0.0KB mMoveSketches[4]->num_values = 0 size = 0.0KB
+        mDownSketches[5]->num_values = 0 size = 0.0KB mMoveSketches[5]->num_values = 0 size = 0.0KB
+        mDownSketches[6]->num_values = 0 size = 0.0KB mMoveSketches[6]->num_values = 0 size = 0.0KB
+      mNumSketchEventsProcessed=0
+      mLastSlowEventTime=0
+      mNumEventsSinceLastSlowEventReport = 0
+      mNumSkippedSlowEvents = 0
+
+
+
+$ adb shell dumpsys input > /sdcard/input.txt
+
+$ adb shell getprop | grep -i -E 'touch|input|game'
+[init.svc.vendor.lge-touch-hal-1-2]: [running]
+[ro.product.lge.game_auto_mode]: [1]
+[ro.surface_flinger.set_touch_timer_ms]: [200]
+[ro.vendor.lge.feature.not_support_input_current_max]: [false]
+[ro.vendor.lge.feature.not_support_input_current_settled]: [false]
+[ro.vendor.lge.feature.not_support_input_suspend]: [true]
+[ro.vendor.lge.feature.not_support_input_voltage_now]: [false]
+[ro.vendor.lge.feature.touchcontrol]: [true]
+
